@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:25:00Z",
+ "updated": "2026-11-28T23:51:14Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -8384,7 +8384,7 @@
    "venue": "Hagley Oval, Christchurch",
    "state": "in",
    "statusDetail": "Live",
-   "statusDesc": "Stumps",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "New Zealand",
@@ -8395,11 +8395,11 @@
     {
      "name": "India",
      "abbr": "IND",
-     "score": "116/6 (46 ov)",
+     "score": "204/8 (67.6 ov)",
      "winner": false
     }
    ],
-   "result": "India trail by 240 runs",
+   "result": "India trail by 152 runs",
    "india": "",
    "xi": {
     "New Zealand": [
@@ -8423,10 +8423,10 @@
      "Rishabh Pant",
      "Washington Sundar",
      "Dhruv Jurel",
-     "Akash Deep",
      "Anshul Kamboj",
-     "Jasprit Bumrah",
-     "Gurnoor Brar"
+     "Akash Deep",
+     "Gurnoor Brar",
+     "Jasprit Bumrah"
     ]
    },
    "innings": [
@@ -8510,15 +8510,21 @@
        1
       ],
       [
+       "Anshul Kamboj",
+       "22",
+       79,
+       2
+      ],
+      [
        "Akash Deep",
        "31.3",
        99,
        5
       ],
       [
-       "Anshul Kamboj",
-       "22",
-       79,
+       "Gurnoor Brar",
+       "28",
+       78,
        2
       ],
       [
@@ -8526,18 +8532,12 @@
        "26",
        49,
        0
-      ],
-      [
-       "Gurnoor Brar",
-       "28",
-       78,
-       2
       ]
      ]
     },
     {
      "t": "India",
-     "total": "116/6",
+     "total": "204/8",
      "bat": [
       [
        "Yashasvi Jaiswal",
@@ -8577,40 +8577,55 @@
       ],
       [
        "Dhruv Jurel",
+       55,
+       106,
+       "not out"
+      ],
+      [
+       "Anshul Kamboj",
+       0,
+       5,
+       "c"
+      ],
+      [
+       "Akash Deep",
+       29,
+       52,
+       "c"
+      ],
+      [
+       "Gurnoor Brar",
        7,
-       45,
+       18,
        "not out"
       ]
      ],
      "dnb": [
-      "Akash Deep",
-      "Anshul Kamboj",
-      "Jasprit Bumrah",
-      "Gurnoor Brar"
+      "Jasprit Bumrah"
      ],
      "bowl": [
       [
        "Nathan Smith",
-       "12",
-       29,
-       1
+       "17.6",
+       55,
+       2
       ],
       [
        "Kyle Jamieson",
-       "13",
-       33,
+       "20",
+       58,
        2
       ],
       [
        "Matt Henry",
-       "13",
-       29,
-       1
+       "18",
+       43,
+       2
       ],
       [
        "Jacob Duffy",
-       "8",
-       21,
+       "12",
+       44,
        2
       ]
      ]
