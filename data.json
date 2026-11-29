@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:51:14Z",
+ "updated": "2026-11-29T21:53:23Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -8384,22 +8384,22 @@
    "venue": "Hagley Oval, Christchurch",
    "state": "in",
    "statusDetail": "Live",
-   "statusDesc": "Live",
+   "statusDesc": "Stumps",
    "teams": [
     {
      "name": "New Zealand",
      "abbr": "NZ",
-     "score": "356",
+     "score": "356 & 133/3 (46 ov)",
      "winner": false
     },
     {
      "name": "India",
      "abbr": "IND",
-     "score": "204/8 (67.6 ov)",
+     "score": "246",
      "winner": false
     }
    ],
-   "result": "India trail by 152 runs",
+   "result": "New Zealand lead by 243 runs",
    "india": "",
    "xi": {
     "New Zealand": [
@@ -8426,7 +8426,8 @@
      "Anshul Kamboj",
      "Akash Deep",
      "Gurnoor Brar",
-     "Jasprit Bumrah"
+     "Jasprit Bumrah",
+     "Prasidh Krishna"
     ]
    },
    "innings": [
@@ -8537,7 +8538,7 @@
     },
     {
      "t": "India",
-     "total": "204/8",
+     "total": "246",
      "bat": [
       [
        "Yashasvi Jaiswal",
@@ -8577,9 +8578,9 @@
       ],
       [
        "Dhruv Jurel",
-       55,
-       106,
-       "not out"
+       88,
+       170,
+       "c"
       ],
       [
        "Anshul Kamboj",
@@ -8595,38 +8596,126 @@
       ],
       [
        "Gurnoor Brar",
-       7,
-       18,
+       10,
+       46,
+       "b"
+      ],
+      [
+       "Jasprit Bumrah",
+       4,
+       17,
        "not out"
       ]
      ],
      "dnb": [
-      "Jasprit Bumrah"
+      "Prasidh Krishna"
      ],
      "bowl": [
       [
+       "Rachin Ravindra",
+       "3",
+       2,
+       0
+      ],
+      [
        "Nathan Smith",
-       "17.6",
-       55,
+       "18",
+       54,
        2
       ],
       [
        "Kyle Jamieson",
-       "20",
+       "25.1",
+       69,
+       4
+      ],
+      [
+       "Matt Henry",
+       "23",
        58,
        2
       ],
       [
-       "Matt Henry",
-       "18",
-       43,
+       "Jacob Duffy",
+       "17",
+       57,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "New Zealand",
+     "total": "133/3",
+     "bat": [
+      [
+       "Tom Latham",
+       8,
+       15,
+       "b"
+      ],
+      [
+       "Devon Conway",
+       51,
+       97,
+       "c"
+      ],
+      [
+       "Henry Nicholls",
+       22,
+       42,
+       "c"
+      ],
+      [
+       "Rachin Ravindra",
+       46,
+       84,
+       "not out"
+      ],
+      [
+       "Daryl Mitchell",
+       5,
+       38,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Tom Blundell",
+      "Glenn Phillips",
+      "Nathan Smith",
+      "Kyle Jamieson",
+      "Matt Henry",
+      "Jacob Duffy"
+     ],
+     "bowl": [
+      [
+       "Washington Sundar",
+       "10",
+       14,
+       1
+      ],
+      [
+       "Anshul Kamboj",
+       "6",
+       25,
+       0
+      ],
+      [
+       "Gurnoor Brar",
+       "8",
+       30,
+       0
+      ],
+      [
+       "Jasprit Bumrah",
+       "12",
+       34,
        2
       ],
       [
-       "Jacob Duffy",
-       "12",
-       44,
-       2
+       "Prasidh Krishna",
+       "10",
+       29,
+       0
       ]
      ]
     }
@@ -9776,7 +9865,7 @@
       "no": "1",
       "name": "England",
       "team": "England",
-      "rating": "269"
+      "rating": "270"
      },
      {
       "no": "2",
@@ -9788,7 +9877,7 @@
       "no": "3",
       "name": "Australia",
       "team": "Australia",
-      "rating": "259"
+      "rating": "258"
      },
      {
       "no": "4",

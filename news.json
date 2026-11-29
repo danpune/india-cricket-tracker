@@ -1,6 +1,21 @@
 {
  "headlines": [
   {
+   "t": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
+   "u": "https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS",
+   "d": "Sun, 29 Nov 2026"
+  },
+  {
+   "t": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+   "u": "https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS",
+   "d": "Sun, 29 Nov 2026"
+  },
+  {
+   "t": "India fight back but New Zealand build commanding lead",
+   "u": "https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS",
+   "d": "Sun, 29 Nov 2026"
+  },
+  {
    "t": "New Zealand pacers run riot as India stumble on second day",
    "u": "https://www.cricinfo.com/ci/content/story/1564515.html?ex_cid=OTC-RSS",
    "d": "Sat, 28 Nov 2026"
@@ -34,21 +49,6 @@
    "t": "Sooryavanshi smashes List A records to down UAE with whirlwind 204 off 53",
    "u": "https://www.cricinfo.com/ci/content/story/1563818.html?ex_cid=OTC-RSS",
    "d": "Wed, 25 Nov 2026"
-  },
-  {
-   "t": "Vaibhav Sooryavanshi slams fastest 100 and 200 in List A cricket",
-   "u": "https://www.cricinfo.com/ci/content/story/1563814.html?ex_cid=OTC-RSS",
-   "d": "Wed, 25 Nov 2026"
-  },
-  {
-   "t": "Priyansh Arya smashes 181, the second-highest score in T20 history",
-   "u": "https://www.cricinfo.com/ci/content/story/1563756.html?ex_cid=OTC-RSS",
-   "d": "Tue, 24 Nov 2026"
-  },
-  {
-   "t": "PBKS appoint Paras Mhambrey as bowling coach",
-   "u": "https://www.cricinfo.com/ci/content/story/1563727.html?ex_cid=OTC-RSS",
-   "d": "Mon, 23 Nov 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,18 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "t4nVeT0_8h8",
+     "t": "India will keep a tab on Bumrah\u2019s dip in speed: Dinesh Karthik"
+    },
+    {
+     "yt": "hMOQ3Z9kDTQ",
+     "t": "Test cricket hasn\u2019t been too kind to Gautam Gambhir: Dinesh Karthik"
+    },
+    {
+     "yt": "NLDuyDZT3XE",
+     "t": "Form or fitness: What\u2019s keeping Siraj out? Dinesh Karthik answers"
+    },
     {
      "yt": "-MHLErqz_a8",
      "t": "Can India avoid follow-on on Day 3? Dinesh Karthik answers"
@@ -67,18 +79,6 @@
     {
      "yt": "gJWzpRiYTuM",
      "t": "We have to live with Pant\u2019s risk-taking approach: Dinesh Karthik"
-    },
-    {
-     "yt": "hK470DtJBnA",
-     "t": "Rohit Sharma back as Mumbai Indians captain! 6th title loading?"
-    },
-    {
-     "yt": "IELMc3kF8jI",
-     "t": "Why is Siraj being overlooked in Tests? Dinesh Karthik answers"
-    },
-    {
-     "yt": "fCp6GYa9IfY",
-     "t": "Preview: 2nd Test | New Zealand vs India"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T23:52:27Z"
+ "updated": "2026-11-29T21:54:27Z"
 }
