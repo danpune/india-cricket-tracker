@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:53:23Z",
+ "updated": "2026-11-30T03:06:23Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -8384,22 +8384,22 @@
    "venue": "Hagley Oval, Christchurch",
    "state": "in",
    "statusDetail": "Live",
-   "statusDesc": "Stumps",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "New Zealand",
      "abbr": "NZ",
-     "score": "356 & 133/3 (46 ov)",
+     "score": "356 & 307/5d",
      "winner": false
     },
     {
      "name": "India",
      "abbr": "IND",
-     "score": "246",
+     "score": "246 & 48/1 (20.1 ov, target 418)",
      "winner": false
     }
    ],
-   "result": "New Zealand lead by 243 runs",
+   "result": "India require 370 runs",
    "india": "",
    "xi": {
     "New Zealand": [
@@ -8645,7 +8645,7 @@
     },
     {
      "t": "New Zealand",
-     "total": "133/3",
+     "total": "307/5d",
      "bat": [
       [
        "Tom Latham",
@@ -8667,20 +8667,30 @@
       ],
       [
        "Rachin Ravindra",
-       46,
-       84,
-       "not out"
+       120,
+       174,
+       "c"
       ],
       [
        "Daryl Mitchell",
-       5,
-       38,
+       76,
+       111,
+       "not out"
+      ],
+      [
+       "Tom Blundell",
+       14,
+       6,
+       "c"
+      ],
+      [
+       "Glenn Phillips",
+       10,
+       7,
        "not out"
       ]
      ],
      "dnb": [
-      "Tom Blundell",
-      "Glenn Phillips",
       "Nathan Smith",
       "Kyle Jamieson",
       "Matt Henry",
@@ -8689,32 +8699,93 @@
      "bowl": [
       [
        "Washington Sundar",
-       "10",
-       14,
-       1
+       "18",
+       63,
+       2
       ],
       [
        "Anshul Kamboj",
-       "6",
-       25,
-       0
+       "11",
+       62,
+       1
       ],
       [
        "Gurnoor Brar",
-       "8",
-       30,
+       "14",
+       77,
        0
       ],
       [
        "Jasprit Bumrah",
-       "12",
-       34,
+       "16",
+       49,
        2
       ],
       [
        "Prasidh Krishna",
-       "10",
-       29,
+       "16",
+       55,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "48/1",
+     "bat": [
+      [
+       "Yashasvi Jaiswal",
+       22,
+       55,
+       "c"
+      ],
+      [
+       "KL Rahul",
+       23,
+       54,
+       "not out"
+      ],
+      [
+       "Devdutt Padikkal",
+       3,
+       12,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Shubman Gill",
+      "Rishabh Pant",
+      "Washington Sundar",
+      "Dhruv Jurel",
+      "Anshul Kamboj",
+      "Akash Deep",
+      "Gurnoor Brar",
+      "Jasprit Bumrah",
+      "Prasidh Krishna"
+     ],
+     "bowl": [
+      [
+       "Nathan Smith",
+       "5",
+       13,
+       1
+      ],
+      [
+       "Kyle Jamieson",
+       "8",
+       15,
+       0
+      ],
+      [
+       "Matt Henry",
+       "6.2",
+       18,
+       0
+      ],
+      [
+       "Jacob Duffy",
+       "1",
+       2,
        0
       ]
      ]
