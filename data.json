@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:06:23Z",
+ "updated": "2026-11-30T13:24:54Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -876,285 +876,7 @@
     }
    ],
    "result": "IND Women won by 26 runs",
-   "india": "won",
-   "xi": {
-    "India Women": [
-     "Shafali Verma",
-     "Smriti Mandhana (c)",
-     "Jemimah Rodrigues",
-     "Yastika Bhatia",
-     "Bharti Fulmali",
-     "Richa Ghosh",
-     "Radha Yadav",
-     "Shreyanka Patil",
-     "Kranti Gaud",
-     "Shree Charani",
-     "Arundhati Reddy",
-     "Harmanpreet Kaur",
-     "Deepti Sharma",
-     "Renuka Singh",
-     "Nandani Sharma"
-    ],
-    "West Indies Women": [
-     "Deandra Dottin",
-     "Shemaine Campbelle",
-     "Qiana Joseph",
-     "Jahzara Claxton",
-     "Aaliyah Alleyne",
-     "Chinelle Henry (c)",
-     "Jannillea Glasgow",
-     "Zaida James",
-     "Shawnisha Hector",
-     "Afy Fletcher",
-     "Hayley Matthews",
-     "Mandy Mangru",
-     "Ashmini Munisar",
-     "Karishma Ramharack",
-     "Stafanie Taylor"
-    ]
-   },
-   "innings": [
-    {
-     "t": "India Women",
-     "total": "179/8 (20.0 ov)",
-     "bat": [
-      [
-       "Shafali Verma",
-       29,
-       13,
-       "c"
-      ],
-      [
-       "Smriti Mandhana",
-       39,
-       23,
-       "c"
-      ],
-      [
-       "Jemimah Rodrigues",
-       7,
-       7,
-       "c"
-      ],
-      [
-       "Yastika Bhatia",
-       36,
-       26,
-       "retired out"
-      ],
-      [
-       "Bharti Fulmali",
-       56,
-       40,
-       "not out"
-      ],
-      [
-       "Richa Ghosh",
-       0,
-       1,
-       "c"
-      ],
-      [
-       "Radha Yadav",
-       1,
-       2,
-       "c"
-      ],
-      [
-       "Shreyanka Patil",
-       2,
-       5,
-       "c"
-      ],
-      [
-       "Kranti Gaud",
-       4,
-       2,
-       "b"
-      ],
-      [
-       "Shree Charani",
-       2,
-       2,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Arundhati Reddy",
-      "Harmanpreet Kaur",
-      "Deepti Sharma",
-      "Renuka Singh",
-      "Nandani Sharma"
-     ],
-     "bowl": [
-      [
-       "Deandra Dottin",
-       "2",
-       19,
-       1
-      ],
-      [
-       "Qiana Joseph",
-       "2",
-       21,
-       0
-      ],
-      [
-       "Jahzara Claxton",
-       "2",
-       19,
-       0
-      ],
-      [
-       "Aaliyah Alleyne",
-       "2",
-       17,
-       1
-      ],
-      [
-       "Chinelle Henry",
-       "2",
-       21,
-       0
-      ],
-      [
-       "Zaida James",
-       "1",
-       13,
-       0
-      ],
-      [
-       "Afy Fletcher",
-       "4",
-       23,
-       4
-      ],
-      [
-       "Ashmini Munisar",
-       "2",
-       14,
-       0
-      ],
-      [
-       "Karishma Ramharack",
-       "3",
-       32,
-       1
-      ]
-     ]
-    },
-    {
-     "t": "West Indies Women",
-     "total": "153/8 (20.0 ov)",
-     "bat": [
-      [
-       "Deandra Dottin",
-       49,
-       44,
-       "lbw"
-      ],
-      [
-       "Shemaine Campbelle",
-       25,
-       22,
-       "retired out"
-      ],
-      [
-       "Qiana Joseph",
-       5,
-       4,
-       "b"
-      ],
-      [
-       "Jahzara Claxton",
-       6,
-       4,
-       "c"
-      ],
-      [
-       "Aaliyah Alleyne",
-       13,
-       7,
-       "c"
-      ],
-      [
-       "Chinelle Henry",
-       1,
-       2,
-       "c"
-      ],
-      [
-       "Jannillea Glasgow",
-       19,
-       18,
-       "c"
-      ],
-      [
-       "Zaida James",
-       1,
-       2,
-       "b"
-      ],
-      [
-       "Shawnisha Hector",
-       19,
-       11,
-       "not out"
-      ],
-      [
-       "Afy Fletcher",
-       7,
-       6,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Hayley Matthews",
-      "Mandy Mangru",
-      "Ashmini Munisar",
-      "Karishma Ramharack",
-      "Stafanie Taylor"
-     ],
-     "bowl": [
-      [
-       "Shafali Verma",
-       "2",
-       9,
-       0
-      ],
-      [
-       "Radha Yadav",
-       "4",
-       25,
-       3
-      ],
-      [
-       "Shreyanka Patil",
-       "4",
-       36,
-       4
-      ],
-      [
-       "Kranti Gaud",
-       "4",
-       43,
-       0
-      ],
-      [
-       "Shree Charani",
-       "2",
-       9,
-       0
-      ],
-      [
-       "Renuka Singh",
-       "4",
-       30,
-       0
-      ]
-     ]
-    }
-   ]
+   "india": "won"
   },
   {
    "id": "espn_1538617",
@@ -8384,7 +8106,7 @@
    "venue": "Hagley Oval, Christchurch",
    "state": "in",
    "statusDetail": "Live",
-   "statusDesc": "Live",
+   "statusDesc": "Stumps",
    "teams": [
     {
      "name": "New Zealand",
@@ -8395,11 +8117,11 @@
     {
      "name": "India",
      "abbr": "IND",
-     "score": "246 & 48/1 (20.1 ov, target 418)",
+     "score": "246 & 115/1 (52 ov, target 418)",
      "winner": false
     }
    ],
-   "result": "India require 370 runs",
+   "result": "India require 303 runs",
    "india": "",
    "xi": {
     "New Zealand": [
@@ -8731,7 +8453,7 @@
     },
     {
      "t": "India",
-     "total": "48/1",
+     "total": "115/1",
      "bat": [
       [
        "Yashasvi Jaiswal",
@@ -8741,14 +8463,14 @@
       ],
       [
        "KL Rahul",
-       23,
-       54,
+       50,
+       145,
        "not out"
       ],
       [
        "Devdutt Padikkal",
-       3,
-       12,
+       36,
+       114,
        "not out"
       ]
      ],
@@ -8765,27 +8487,33 @@
      ],
      "bowl": [
       [
+       "Glenn Phillips",
+       "6",
+       21,
+       0
+      ],
+      [
        "Nathan Smith",
-       "5",
-       13,
+       "11",
+       26,
        1
       ],
       [
        "Kyle Jamieson",
-       "8",
-       15,
+       "14",
+       28,
        0
       ],
       [
        "Matt Henry",
-       "6.2",
-       18,
+       "11",
+       24,
        0
       ],
       [
        "Jacob Duffy",
-       "1",
-       2,
+       "10",
+       12,
        0
       ]
      ]
@@ -10512,68 +10240,68 @@
     {
      "date": "2026-11-30T03:30Z",
      "desc": "Super League Group B",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "Vidarbha C.A. Ground, Nagpur",
      "teams": [
       {
        "name": "Rajasthan",
-       "score": ""
+       "score": "108/2 (10.4/20 ov, target 105)"
       },
       {
        "name": "Punjab",
-       "score": ""
+       "score": "104"
       }
      ]
     },
     {
      "date": "2026-11-30T05:30Z",
      "desc": "Super League Group A",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
      "teams": [
       {
        "name": "Keralam",
-       "score": ""
+       "score": "134 (18.2/20 ov, target 180)"
       },
       {
        "name": "Vidarbha",
-       "score": ""
+       "score": "179/8"
       }
      ]
     },
     {
      "date": "2026-11-30T08:00Z",
      "desc": "Super League Group B",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "Vidarbha C.A. Ground, Nagpur",
      "teams": [
       {
        "name": "Andhra",
-       "score": ""
+       "score": "194/6 (19.4/20 ov, target 189)"
       },
       {
        "name": "Mumbai",
-       "score": ""
+       "score": "188/8"
       }
      ]
     },
     {
      "date": "2026-11-30T11:00Z",
      "desc": "Super League Group A",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "in",
+     "detail": "Live",
      "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
      "teams": [
       {
        "name": "Baroda",
-       "score": ""
+       "score": "72/1 (7/20 ov, target 151)"
       },
       {
        "name": "Delhi",
-       "score": ""
+       "score": "150"
       }
      ]
     }
