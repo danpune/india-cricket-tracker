@@ -4,13 +4,13 @@
  "finalNote": "Top 2 play the final in 2027",
  "points": "12 for a win \u00b7 6 for a tie \u00b7 4 for a draw \u00b7 deductions for slow over rates",
  "url": "https://www.icc-cricket.com/tournaments/world-test-championship/standings",
- "verified": "2026-11-30",
+ "verified": "2026-12-01",
  "teams": 9,
  "india": {
   "rank": 4,
-  "played": 12,
-  "points": 72,
-  "pct": 50.0
+  "played": 13,
+  "points": 76,
+  "pct": 48.72
  },
  "top": [
   {
@@ -53,25 +53,25 @@
    "rank": 3,
    "abbr": "NZ",
    "name": "New Zealand",
-   "played": 7,
+   "played": 8,
    "won": 4,
    "lost": 1,
-   "drawn": 2,
+   "drawn": 3,
    "deducted": 0,
-   "points": 56,
-   "pct": 66.67
+   "points": 60,
+   "pct": 62.5
   },
   {
    "rank": 4,
    "abbr": "IND",
    "name": "India",
-   "played": 12,
+   "played": 13,
    "won": 5,
    "lost": 4,
-   "drawn": 3,
+   "drawn": 4,
    "deducted": 0,
-   "points": 72,
-   "pct": 50.0
+   "points": 76,
+   "pct": 48.72
   },
   {
    "rank": 5,
