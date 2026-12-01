@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "New Zealand and India play out rare 0-0 series after rain spoils last day",
+   "u": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
+   "d": "Tue, 01 Dec 2026"
+  },
+  {
    "t": "Rain in Christchurch could impede India, New Zealand's push for a result",
    "u": "https://www.cricinfo.com/ci/content/story/1564753.html?ex_cid=OTC-RSS",
    "d": "Mon, 30 Nov 2026"
@@ -43,11 +48,6 @@
   {
    "t": "India bowl in Christchurch; Brar debuts in place of Prasidh",
    "u": "https://www.cricinfo.com/ci/content/story/1564351.html?ex_cid=OTC-RSS",
-   "d": "Thu, 26 Nov 2026"
-  },
-  {
-   "t": "New Zealand and India hope Test cricket is in a giving mood at Hagley Oval",
-   "u": "https://www.cricinfo.com/ci/content/story/1564211.html?ex_cid=OTC-RSS",
    "d": "Thu, 26 Nov 2026"
   }
  ],
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T13:26:13Z"
+ "updated": "2026-12-01T04:03:33Z"
 }
