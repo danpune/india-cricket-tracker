@@ -4,14 +4,6 @@ PRODID:indiacricket
 X-WR-CALNAME:India women's cricket fixtures
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:espn_1543892@india-cricket-tracker
-DTSTART:20261206T080000Z
-DTEND:20261206T163000Z
-SUMMARY:South Africa Emerging Players v India 🏏 Tour Match
-LOCATION:Willowmoore Park  Benoni
-DESCRIPTION:India Women tour of South Africa 2026/27
-END:VEVENT
-BEGIN:VEVENT
 UID:espn_1543896@india-cricket-tracker
 DTSTART:20261209T080000Z
 DTEND:20261209T150000Z

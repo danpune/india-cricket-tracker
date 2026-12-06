@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:30:23Z",
+ "updated": "2026-12-06T16:52:19Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -5810,191 +5810,6 @@
    ]
   },
   {
-   "id": "espn_1559199",
-   "eventId": "1559199",
-   "date": "2026-10-30T06:15Z",
-   "gender": "men",
-   "format": "List A",
-   "series": "Hong Kong International Cricket Sixes",
-   "seriesId": "8768",
-   "matchNo": "Group C",
-   "venue": "Mission Road Ground, Mong Kok, Hong Kong",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "India",
-     "abbr": "IND",
-     "score": "88/5",
-     "winner": false
-    },
-    {
-     "name": "Pakistan",
-     "abbr": "PAK",
-     "score": "91/2 (3.5/6 ov, target 89)",
-     "winner": true
-    }
-   ],
-   "result": "Pakistan won by 4 wkts (13b rem)",
-   "india": "lost",
-   "xi": {
-    "India": [
-     "Rahul Tripathi",
-     "Nitish Rana",
-     "Shashank Singh",
-     "Rahul Tewatia",
-     "Krunal Pandya (c)",
-     "T Natarajan"
-    ],
-    "Pakistan": [
-     "Khawaja Nafay",
-     "Abbas Afridi (c)",
-     "Abdul Samad",
-     "Irfan Khan",
-     "Muhammad Shahzad",
-     "Ahmed Daniyal"
-    ]
-   },
-   "innings": [
-    {
-     "t": "India",
-     "total": "88/5 (6.0 ov)",
-     "bat": [
-      [
-       "Rahul Tripathi",
-       9,
-       5,
-       "c"
-      ],
-      [
-       "Nitish Rana",
-       19,
-       14,
-       "retired out"
-      ],
-      [
-       "Shashank Singh",
-       40,
-       11,
-       "b"
-      ],
-      [
-       "Rahul Tewatia",
-       0,
-       1,
-       "c"
-      ],
-      [
-       "Krunal Pandya",
-       0,
-       1,
-       "c"
-      ],
-      [
-       "T Natarajan",
-       12,
-       6,
-       "not out"
-      ]
-     ],
-     "dnb": [],
-     "bowl": [
-      [
-       "Abbas Afridi",
-       "1",
-       10,
-       0
-      ],
-      [
-       "Abdul Samad",
-       "1",
-       10,
-       2
-      ],
-      [
-       "Irfan Khan",
-       "1",
-       24,
-       0
-      ],
-      [
-       "Muhammad Shahzad",
-       "1",
-       22,
-       1
-      ],
-      [
-       "Ahmed Daniyal",
-       "2",
-       21,
-       1
-      ]
-     ]
-    },
-    {
-     "t": "Pakistan",
-     "total": "91/2 (3.5 ov)",
-     "bat": [
-      [
-       "Khawaja Nafay",
-       41,
-       12,
-       "c"
-      ],
-      [
-       "Abbas Afridi",
-       35,
-       8,
-       "c"
-      ],
-      [
-       "Abdul Samad",
-       7,
-       3,
-       "not out"
-      ],
-      [
-       "Irfan Khan",
-       6,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Muhammad Shahzad",
-      "Ahmed Daniyal"
-     ],
-     "bowl": [
-      [
-       "Shashank Singh",
-       "1",
-       14,
-       1
-      ],
-      [
-       "Rahul Tewatia",
-       "0.5",
-       18,
-       1
-      ],
-      [
-       "Krunal Pandya",
-       "1",
-       31,
-       0
-      ],
-      [
-       "T Natarajan",
-       "1",
-       28,
-       0
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "id": "espn_1539435",
    "eventId": "1539435",
    "date": "2026-10-30T07:00Z",
@@ -6593,197 +6408,6 @@
        "Jack Carson",
        "1",
        18,
-       1
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "espn_1559211",
-   "eventId": "1559211",
-   "date": "2026-11-01T01:40Z",
-   "gender": "men",
-   "format": "List A",
-   "series": "Hong Kong International Cricket Sixes",
-   "seriesId": "8768",
-   "matchNo": "11th Place Play-off",
-   "venue": "Mission Road Ground, Mong Kok, Hong Kong",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "Bangladesh",
-     "abbr": "BAN",
-     "score": "116/5",
-     "winner": false
-    },
-    {
-     "name": "India",
-     "abbr": "IND",
-     "score": "117/1 (6 ov, target 117)",
-     "winner": true
-    }
-   ],
-   "result": "India won by 5 wkts (0b rem)",
-   "india": "won",
-   "xi": {
-    "Bangladesh": [
-     "Habibur Rahman Sohan",
-     "Sabbir Rahman",
-     "Mrittunjoy Chowdhury",
-     "Abu Hider (c)",
-     "Chowdhury Md Rizwan",
-     "Ahrar Amin"
-    ],
-    "India": [
-     "Shashank Singh",
-     "Rahul Tripathi",
-     "Nitish Rana",
-     "Rahul Tewatia",
-     "Krunal Pandya (c)",
-     "Kulwant Khejroliya"
-    ]
-   },
-   "innings": [
-    {
-     "t": "Bangladesh",
-     "total": "116/5 (6.0 ov)",
-     "bat": [
-      [
-       "Habibur Rahman Sohan",
-       18,
-       6,
-       "c"
-      ],
-      [
-       "Sabbir Rahman",
-       13,
-       4,
-       "c"
-      ],
-      [
-       "Mrittunjoy Chowdhury",
-       0,
-       1,
-       "c"
-      ],
-      [
-       "Abu Hider",
-       62,
-       18,
-       "not out"
-      ],
-      [
-       "Chowdhury Md Rizwan",
-       12,
-       5,
-       "b"
-      ],
-      [
-       "Ahrar Amin",
-       2,
-       3,
-       "retired out"
-      ]
-     ],
-     "dnb": [],
-     "bowl": [
-      [
-       "Rahul Tripathi",
-       "1",
-       26,
-       1
-      ],
-      [
-       "Nitish Rana",
-       "1",
-       11,
-       0
-      ],
-      [
-       "Rahul Tewatia",
-       "1",
-       28,
-       0
-      ],
-      [
-       "Krunal Pandya",
-       "2",
-       25,
-       3
-      ],
-      [
-       "Kulwant Khejroliya",
-       "1",
-       24,
-       0
-      ]
-     ]
-    },
-    {
-     "t": "India",
-     "total": "117/1 (6.0 ov)",
-     "bat": [
-      [
-       "Shashank Singh",
-       50,
-       15,
-       "retired not out"
-      ],
-      [
-       "Rahul Tripathi",
-       32,
-       12,
-       "b"
-      ],
-      [
-       "Nitish Rana",
-       10,
-       4,
-       "not out"
-      ],
-      [
-       "Rahul Tewatia",
-       16,
-       5,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Krunal Pandya",
-      "Kulwant Khejroliya"
-     ],
-     "bowl": [
-      [
-       "Habibur Rahman Sohan",
-       "1",
-       23,
-       0
-      ],
-      [
-       "Mrittunjoy Chowdhury",
-       "2",
-       35,
-       0
-      ],
-      [
-       "Abu Hider",
-       "1",
-       16,
-       0
-      ],
-      [
-       "Chowdhury Md Rizwan",
-       "1",
-       18,
-       0
-      ],
-      [
-       "Ahrar Amin",
-       "1",
-       20,
        1
       ]
      ]
@@ -8770,36 +8394,6 @@
    ]
   },
   {
-   "id": "espn_1543892",
-   "eventId": "1543892",
-   "date": "2026-12-06T08:00Z",
-   "gender": "women",
-   "format": "List A",
-   "series": "India Women tour of South Africa 2026/27",
-   "seriesId": "24559",
-   "matchNo": "Tour Match",
-   "venue": "Willowmoore Park, Benoni",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
-   "teams": [
-    {
-     "name": "South Africa Emerging Players Women",
-     "abbr": "SAW-E",
-     "score": "",
-     "winner": false
-    },
-    {
-     "name": "India Women",
-     "abbr": "IND-W",
-     "score": "",
-     "winner": false
-    }
-   ],
-   "result": "",
-   "india": ""
-  },
-  {
    "id": "espn_1543896",
    "eventId": "1543896",
    "date": "2026-12-09T08:00Z",
@@ -9592,7 +9186,7 @@
       "rating": "21"
      }
     ],
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "bat": [
      {
       "no": "1",
@@ -9610,10 +9204,10 @@
       "no": "3",
       "name": "Temba Bavuma",
       "team": "South Africa",
-      "rating": "807"
+      "rating": "799"
      },
      {
-      "no": "4",
+      "no": "=",
       "name": "Travis Head",
       "team": "Australia",
       "rating": "799"
@@ -9628,25 +9222,25 @@
       "no": "6",
       "name": "Rishabh Pant",
       "team": "India",
-      "rating": "744"
+      "rating": "735"
      },
      {
       "no": "7",
-      "name": "Shubman Gill",
-      "team": "India",
-      "rating": "728"
+      "name": "Rachin Ravindra",
+      "team": "New Zealand",
+      "rating": "729"
      },
      {
       "no": "8",
-      "name": "Rachin Ravindra",
+      "name": "Daryl Mitchell",
       "team": "New Zealand",
-      "rating": "716"
+      "rating": "720"
      },
      {
       "no": "9",
-      "name": "Yashasvi Jaiswal",
+      "name": "Shubman Gill",
       "team": "India",
-      "rating": "713"
+      "rating": "716"
      },
      {
       "no": "10",
@@ -9664,33 +9258,33 @@
      },
      {
       "no": "2",
-      "name": "Jasprit Bumrah",
-      "team": "India",
-      "rating": "856"
+      "name": "Marco Jansen",
+      "team": "South Africa",
+      "rating": "859"
      },
      {
-      "no": "=",
+      "no": "3",
       "name": "Ollie Robinson",
       "team": "England",
       "rating": "856"
      },
      {
       "no": "4",
-      "name": "Marco Jansen",
-      "team": "South Africa",
-      "rating": "853"
+      "name": "Jasprit Bumrah",
+      "team": "India",
+      "rating": "845"
      },
      {
       "no": "5",
-      "name": "Matt Henry",
-      "team": "New Zealand",
-      "rating": "846"
+      "name": "Kagiso Rabada",
+      "team": "South Africa",
+      "rating": "843"
      },
      {
       "no": "6",
-      "name": "Kagiso Rabada",
-      "team": "South Africa",
-      "rating": "838"
+      "name": "Matt Henry",
+      "team": "New Zealand",
+      "rating": "832"
      },
      {
       "no": "7",
@@ -9736,7 +9330,7 @@
       "no": "3",
       "name": "South Africa",
       "team": "South Africa",
-      "rating": "105"
+      "rating": "106"
      },
      {
       "no": "4",
@@ -9772,7 +9366,7 @@
       "no": "9",
       "name": "Bangladesh",
       "team": "Bangladesh",
-      "rating": "80"
+      "rating": "79"
      },
      {
       "no": "10",
@@ -9781,7 +9375,7 @@
       "rating": "79"
      }
     ],
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "bat": [
      {
       "no": "1",
@@ -9855,7 +9449,7 @@
       "no": "2",
       "name": "Keshav Maharaj",
       "team": "South Africa",
-      "rating": "660"
+      "rating": "664"
      },
      {
       "no": "3",
@@ -9883,27 +9477,27 @@
      },
      {
       "no": "7",
-      "name": "Mehidy Hasan Miraz",
-      "team": "Bangladesh",
-      "rating": "597"
-     },
-     {
-      "no": "8",
-      "name": "Taskin Ahmed",
-      "team": "Bangladesh",
-      "rating": "595"
-     },
-     {
-      "no": "=",
       "name": "Maheesh Theekshana",
       "team": "Sri Lanka",
       "rating": "595"
      },
      {
-      "no": "10",
+      "no": "8",
       "name": "Bernard Scholtz",
       "team": "Namibia",
       "rating": "593"
+     },
+     {
+      "no": "9",
+      "name": "Matt Henry",
+      "team": "New Zealand",
+      "rating": "591"
+     },
+     {
+      "no": "=",
+      "name": "Jofra Archer",
+      "team": "England",
+      "rating": "591"
      }
     ]
    },
@@ -9913,7 +9507,7 @@
       "no": "1",
       "name": "England",
       "team": "England",
-      "rating": "270"
+      "rating": "269"
      },
      {
       "no": "2",
@@ -9925,7 +9519,7 @@
       "no": "3",
       "name": "Australia",
       "team": "Australia",
-      "rating": "258"
+      "rating": "260"
      },
      {
       "no": "4",
@@ -9970,7 +9564,7 @@
       "rating": "220"
      }
     ],
-    "updated": "2026-11-24",
+    "updated": "2026-12-01",
     "bat": [
      {
       "no": "1",
@@ -9994,7 +9588,7 @@
       "no": "4",
       "name": "Harry Brook",
       "team": "England",
-      "rating": "807"
+      "rating": "791"
      },
      {
       "no": "5",
@@ -10004,47 +9598,47 @@
      },
      {
       "no": "6",
-      "name": "Phil Salt",
-      "team": "England",
-      "rating": "781"
-     },
-     {
-      "no": "7",
       "name": "Shreyas Iyer",
       "team": "India",
       "rating": "777"
      },
      {
-      "no": "8",
-      "name": "Jos Buttler",
-      "team": "England",
-      "rating": "773"
+      "no": "7",
+      "name": "Mitchell Marsh",
+      "team": "Australia",
+      "rating": "760"
      },
      {
-      "no": "9",
+      "no": "8",
       "name": "Shai Hope",
       "team": "West Indies",
       "rating": "759"
      },
      {
+      "no": "9",
+      "name": "Jos Buttler",
+      "team": "England",
+      "rating": "758"
+     },
+     {
       "no": "10",
-      "name": "Pathum Nissanka",
-      "team": "Sri Lanka",
-      "rating": "720"
+      "name": "Phil Salt",
+      "team": "England",
+      "rating": "755"
      }
     ],
     "bowl": [
      {
       "no": "1",
-      "name": "Rashid Khan",
-      "team": "Afghanistan",
+      "name": "Adil Rashid",
+      "team": "England",
       "rating": "731"
      },
      {
-      "no": "2",
-      "name": "Adil Rashid",
-      "team": "England",
-      "rating": "705"
+      "no": "=",
+      "name": "Rashid Khan",
+      "team": "Afghanistan",
+      "rating": "731"
      },
      {
       "no": "3",
@@ -10066,33 +9660,33 @@
      },
      {
       "no": "6",
-      "name": "Nathan Ellis",
-      "team": "Australia",
-      "rating": "662"
+      "name": "Jamie Overton",
+      "team": "England",
+      "rating": "675"
      },
      {
       "no": "7",
+      "name": "Liam Dawson",
+      "team": "England",
+      "rating": "667"
+     },
+     {
+      "no": "8",
       "name": "Nasum Ahmed",
       "team": "Bangladesh",
       "rating": "661"
      },
      {
-      "no": "8",
+      "no": "9",
       "name": "Mahedi Hasan",
       "team": "Bangladesh",
       "rating": "654"
      },
      {
-      "no": "9",
-      "name": "Liam Dawson",
-      "team": "England",
-      "rating": "651"
-     },
-     {
       "no": "10",
-      "name": "Jamie Overton",
-      "team": "England",
-      "rating": "647"
+      "name": "Nathan Ellis",
+      "team": "Australia",
+      "rating": "648"
      }
     ]
    }
@@ -10487,70 +10081,19 @@
    "more": 0,
    "matches": [
     {
-     "date": "2026-12-02T05:30Z",
-     "desc": "Super League Group A",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "Vidarbha C.A. Ground, Nagpur",
+     "date": "2026-12-06T11:00Z",
+     "desc": "Final",
+     "state": "post",
+     "detail": "Final",
+     "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
      "teams": [
       {
        "name": "Baroda",
-       "score": ""
-      },
-      {
-       "name": "Keralam",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02T05:30Z",
-     "desc": "Super League Group B",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
-     "teams": [
-      {
-       "name": "Rajasthan",
-       "score": ""
+       "score": "154/3 (17/20 ov, target 151)"
       },
       {
        "name": "Andhra",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02T11:00Z",
-     "desc": "Super League Group A",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "Vidarbha C.A. Ground, Nagpur",
-     "teams": [
-      {
-       "name": "Delhi",
-       "score": ""
-      },
-      {
-       "name": "Vidarbha",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02T11:00Z",
-     "desc": "Super League Group B",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
-     "teams": [
-      {
-       "name": "Punjab",
-       "score": ""
-      },
-      {
-       "name": "Mumbai",
-       "score": ""
+       "score": "150"
       }
      ]
     }

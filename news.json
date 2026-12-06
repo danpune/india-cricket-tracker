@@ -1,6 +1,31 @@
 {
  "headlines": [
   {
+   "t": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+   "u": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+   "d": "Sat, 05 Dec 2026"
+  },
+  {
+   "t": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
+   "u": "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
+   "d": "Sat, 05 Dec 2026"
+  },
+  {
+   "t": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
+   "u": "https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS",
+   "d": "Fri, 04 Dec 2026"
+  },
+  {
+   "t": "Women's Test between South Africa and India in Gqeberha to have DRS",
+   "u": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
+   "d": "Fri, 04 Dec 2026"
+  },
+  {
+   "t": "Mayank Yadav sidelined for weeks after another injury",
+   "u": "https://www.cricinfo.com/ci/content/story/1565623.html?ex_cid=OTC-RSS",
+   "d": "Fri, 04 Dec 2026"
+  },
+  {
    "t": "Ashwin: IPL really does compensate players 'very, very, very well'",
    "u": "https://www.cricinfo.com/ci/content/story/1564882.html?ex_cid=OTC-RSS",
    "d": "Tue, 01 Dec 2026"
@@ -24,31 +49,6 @@
    "t": "Ashwin: Jadeja will cope with this better than Siraj",
    "u": "https://www.cricinfo.com/ci/content/story/1564891.html?ex_cid=OTC-RSS",
    "d": "Tue, 01 Dec 2026"
-  },
-  {
-   "t": "SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness",
-   "u": "https://www.cricinfo.com/ci/content/story/1564876.html?ex_cid=OTC-RSS",
-   "d": "Tue, 01 Dec 2026"
-  },
-  {
-   "t": "Rain in Christchurch could impede India, New Zealand's push for a result",
-   "u": "https://www.cricinfo.com/ci/content/story/1564753.html?ex_cid=OTC-RSS",
-   "d": "Mon, 30 Nov 2026"
-  },
-  {
-   "t": "Can India chase down 418? 'I would say yes,' says batting coach Kotak",
-   "u": "https://www.cricinfo.com/ci/content/story/1564734.html?ex_cid=OTC-RSS",
-   "d": "Mon, 30 Nov 2026"
-  },
-  {
-   "t": "Rahul, Padikkal lead India's fight to keep win alive",
-   "u": "https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS",
-   "d": "Mon, 30 Nov 2026"
-  },
-  {
-   "t": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
-   "u": "https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS",
-   "d": "Sun, 29 Nov 2026"
   }
  ],
  "talk": [
@@ -57,28 +57,28 @@
    "handle": "@cricbuzz",
    "videos": [
     {
+     "yt": "609TG8asI_I",
+     "t": "IPL 2027: Who can CSK buy at the auction?"
+    },
+    {
+     "yt": "_JBCS9IUwKI",
+     "t": "IPL 2027: Who can Mumbai Indians buy at the auction?"
+    },
+    {
+     "yt": "m80VW5z5-x8",
+     "t": "India vs Sri Lanka: Samson axed, Rahul replaces Iyer as vice-captain"
+    },
+    {
+     "yt": "cuxeVPlbqoc",
+     "t": "India will always depend on KL Rahul to save a Test: Dinesh Karthik"
+    },
+    {
      "yt": "I9NPtvl-OXg",
      "t": "Gill\u2019s captaincy report card; Dinesh Karthik gives his verdict"
     },
     {
      "yt": "dxRlwk_eZ3w",
      "t": "Can India still make the WTC final? Dinesh Karthik answers"
-    },
-    {
-     "yt": "WVe-4oeQx-s",
-     "t": "Indian bowlers haven\u2019t used the NZ surfaces well: Dinesh Karthik"
-    },
-    {
-     "yt": "1595Pasje3c",
-     "t": "Jaiswal\u2019s big drop! What\u2019s gone wrong? Dinesh Karthik answers"
-    },
-    {
-     "yt": "t4nVeT0_8h8",
-     "t": "India will keep a tab on Bumrah\u2019s dip in speed: Dinesh Karthik"
-    },
-    {
-     "yt": "hMOQ3Z9kDTQ",
-     "t": "Test cricket hasn\u2019t been too kind to Gautam Gambhir: Dinesh Karthik"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T22:31:51Z"
+ "updated": "2026-12-06T16:53:47Z"
 }
