@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:52:19Z",
+ "updated": "2026-12-06T23:02:58Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -10074,26 +10074,77 @@
  },
  "domestic": {
   "men": {
-   "name": "Syed Mushtaq Ali Trophy",
-   "leagueId": "8661",
-   "from": "2026-11-14",
-   "to": "2026-12-06",
-   "more": 0,
+   "name": "Vijay Hazare Trophy",
+   "leagueId": "8890",
+   "from": "2026-12-14",
+   "to": "2026-12-29",
+   "more": 15,
    "matches": [
     {
-     "date": "2026-12-06T11:00Z",
-     "desc": "Final",
-     "state": "post",
-     "detail": "Final",
-     "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+     "date": "2026-12-14T03:30Z",
+     "desc": "Plate Group",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Neena Vinod Agarwal Sports Academy, Indore",
+     "teams": [
+      {
+       "name": "Arunachal Pradesh",
+       "score": ""
+      },
+      {
+       "name": "Manipur",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14T03:30Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "JSCA International Stadium Complex, Ranchi",
+     "teams": [
+      {
+       "name": "Assam",
+       "score": ""
+      },
+      {
+       "name": "Keralam",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14T03:30Z",
+     "desc": "Elite, Group A",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Niranjan Shah Stadium, Rajkot",
      "teams": [
       {
        "name": "Baroda",
-       "score": "154/3 (17/20 ov, target 151)"
+       "score": ""
       },
       {
-       "name": "Andhra",
-       "score": "150"
+       "name": "Vidarbha",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14T03:30Z",
+     "desc": "Elite, Group C",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+     "teams": [
+      {
+       "name": "Chandigarh",
+       "score": ""
+      },
+      {
+       "name": "Rajasthan",
+       "score": ""
       }
      ]
     }
