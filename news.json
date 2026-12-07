@@ -57,6 +57,10 @@
    "handle": "@cricbuzz",
    "videos": [
     {
+     "yt": "YCHNV5pIEuU",
+     "t": "IPL 2027: Who can RCB buy at the auction?"
+    },
+    {
      "yt": "609TG8asI_I",
      "t": "IPL 2027: Who can CSK buy at the auction?"
     },
@@ -75,10 +79,6 @@
     {
      "yt": "I9NPtvl-OXg",
      "t": "Gill\u2019s captaincy report card; Dinesh Karthik gives his verdict"
-    },
-    {
-     "yt": "dxRlwk_eZ3w",
-     "t": "Can India still make the WTC final? Dinesh Karthik answers"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T04:12:57Z"
+ "updated": "2026-12-07T15:34:58Z"
 }
