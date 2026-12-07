@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:02:58Z",
+ "updated": "2026-12-07T04:11:34Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -10208,27 +10208,6 @@
      ]
     },
     {
-     "id": "1559207",
-     "date": "2026-10-31T05:20Z",
-     "round": "Plate, 1st Semi-Final",
-     "state": "post",
-     "detail": "Result",
-     "teams": [
-      {
-       "name": "Oman",
-       "abbr": "OMA",
-       "score": "93/1 (4.4/6 ov, target 93)",
-       "winner": true
-      },
-      {
-       "name": "Sri Lanka",
-       "abbr": "SL",
-       "score": "92/5",
-       "winner": false
-      }
-     ]
-    },
-    {
      "id": "1559208",
      "date": "2026-10-31T06:15Z",
      "round": "Plate, 2nd Semi-Final",
@@ -10246,48 +10225,6 @@
        "abbr": "PAK",
        "score": "107/0 (4.3/6 ov, target 107)",
        "winner": true
-      }
-     ]
-    },
-    {
-     "id": "1559209",
-     "date": "2026-10-31T07:10Z",
-     "round": "1st Semi-Final",
-     "state": "post",
-     "detail": "Result",
-     "teams": [
-      {
-       "name": "Australia",
-       "abbr": "AUS",
-       "score": "141/3",
-       "winner": true
-      },
-      {
-       "name": "United Arab Emirates",
-       "abbr": "UAE",
-       "score": "88 (5.3/6 ov, target 142)",
-       "winner": false
-      }
-     ]
-    },
-    {
-     "id": "1559210",
-     "date": "2026-10-31T08:05Z",
-     "round": "2nd Semi-Final",
-     "state": "post",
-     "detail": "Result",
-     "teams": [
-      {
-       "name": "Afghanistan",
-       "abbr": "AFG",
-       "score": "121/4",
-       "winner": true
-      },
-      {
-       "name": "Scotland",
-       "abbr": "SCOT",
-       "score": "100/3 (6 ov, target 122)",
-       "winner": false
       }
      ]
     },
