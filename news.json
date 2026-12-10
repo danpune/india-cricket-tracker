@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
+   "u": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
+   "d": "Thu, 10 Dec 2026"
+  },
+  {
    "t": "South Africa field six debutants, ask India to bowl in Gqeberha",
    "u": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS",
    "d": "Wed, 09 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "Mayank Yadav sidelined for weeks after another injury",
    "u": "https://www.cricinfo.com/ci/content/story/1565623.html?ex_cid=OTC-RSS",
    "d": "Fri, 04 Dec 2026"
-  },
-  {
-   "t": "Ashwin: IPL really does compensate players 'very, very, very well'",
-   "u": "https://www.cricinfo.com/ci/content/story/1564882.html?ex_cid=OTC-RSS",
-   "d": "Tue, 01 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "KL2OCopA2Cw",
+     "t": "IPL 2027: Who can KKR buy at the auction?"
+    },
     {
      "yt": "FCApCXh39Ng",
      "t": "IPL 2027: Who can SRH buy at the auction?"
@@ -75,10 +79,6 @@
     {
      "yt": "m80VW5z5-x8",
      "t": "India vs Sri Lanka: Samson axed, Rahul replaces Iyer as vice-captain"
-    },
-    {
-     "yt": "cuxeVPlbqoc",
-     "t": "India will always depend on KL Rahul to save a Test: Dinesh Karthik"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T13:37:48Z"
+ "updated": "2026-12-10T04:33:35Z"
 }
