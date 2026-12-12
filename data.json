@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:20:41Z",
+ "updated": "2026-12-12T18:43:05Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -265,243 +265,7 @@
     }
    ],
    "result": "IND Women won by 7 wkts (22b rem)",
-   "india": "won",
-   "xi": {
-    "ECB Development Women's XI": [
-     "Tilly Kesteven",
-     "Liberty Heap",
-     "Ariana Dowse",
-     "Bethan Gammon",
-     "Florence Miller",
-     "Joanne Gardner",
-     "Sophia Smale (c)",
-     "Prisha Thanawala",
-     "Sophie Munro",
-     "Ellie Anderson",
-     "Clara Thaker",
-     "Maria Andrews"
-    ],
-    "India Women": [
-     "Smriti Mandhana (c)",
-     "Shafali Verma",
-     "Yastika Bhatia",
-     "Bharti Fulmali",
-     "Arundhati Reddy",
-     "Jemimah Rodrigues",
-     "Shreyanka Patil",
-     "Deepti Sharma",
-     "Richa Ghosh",
-     "Kranti Gaud",
-     "Shree Charani",
-     "Renuka Singh",
-     "Nandani Sharma"
-    ]
-   },
-   "innings": [
-    {
-     "t": "ECB Development Women's XI",
-     "total": "154/6 (20.0 ov)",
-     "bat": [
-      [
-       "Tilly Kesteven",
-       8,
-       10,
-       "c"
-      ],
-      [
-       "Liberty Heap",
-       8,
-       6,
-       "b"
-      ],
-      [
-       "Ariana Dowse",
-       13,
-       17,
-       "b"
-      ],
-      [
-       "Bethan Gammon",
-       0,
-       1,
-       "lbw"
-      ],
-      [
-       "Florence Miller",
-       48,
-       41,
-       "b"
-      ],
-      [
-       "Joanne Gardner",
-       36,
-       27,
-       "c"
-      ],
-      [
-       "Sophia Smale",
-       27,
-       18,
-       "not out"
-      ],
-      [
-       "Prisha Thanawala",
-       3,
-       2,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Sophie Munro",
-      "Ellie Anderson",
-      "Clara Thaker",
-      "Maria Andrews"
-     ],
-     "bowl": [
-      [
-       "Arundhati Reddy",
-       "3",
-       29,
-       3
-      ],
-      [
-       "Shreyanka Patil",
-       "3",
-       31,
-       1
-      ],
-      [
-       "Deepti Sharma",
-       "3",
-       23,
-       1
-      ],
-      [
-       "Kranti Gaud",
-       "2",
-       16,
-       1
-      ],
-      [
-       "Shree Charani",
-       "3",
-       17,
-       0
-      ],
-      [
-       "Renuka Singh",
-       "3",
-       19,
-       0
-      ],
-      [
-       "Nandani Sharma",
-       "3",
-       18,
-       0
-      ]
-     ]
-    },
-    {
-     "t": "India Women",
-     "total": "200/6 (20.0 ov)",
-     "bat": [
-      [
-       "Smriti Mandhana",
-       21,
-       10,
-       "c"
-      ],
-      [
-       "Shafali Verma",
-       50,
-       25,
-       "retired out"
-      ],
-      [
-       "Yastika Bhatia",
-       47,
-       35,
-       "c"
-      ],
-      [
-       "Bharti Fulmali",
-       48,
-       29,
-       "st"
-      ],
-      [
-       "Arundhati Reddy",
-       20,
-       16,
-       "b"
-      ],
-      [
-       "Jemimah Rodrigues",
-       2,
-       2,
-       "not out"
-      ],
-      [
-       "Shreyanka Patil",
-       5,
-       2,
-       "run out"
-      ],
-      [
-       "Deepti Sharma",
-       2,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Richa Ghosh",
-      "Kranti Gaud",
-      "Shree Charani",
-      "Renuka Singh",
-      "Nandani Sharma"
-     ],
-     "bowl": [
-      [
-       "Sophia Smale",
-       "2",
-       26,
-       0
-      ],
-      [
-       "Prisha Thanawala",
-       "4",
-       36,
-       0
-      ],
-      [
-       "Sophie Munro",
-       "4",
-       36,
-       0
-      ],
-      [
-       "Ellie Anderson",
-       "4",
-       39,
-       2
-      ],
-      [
-       "Clara Thaker",
-       "3",
-       32,
-       1
-      ],
-      [
-       "Maria Andrews",
-       "3",
-       30,
-       1
-      ]
-     ]
-    }
-   ]
+   "india": "won"
   },
   {
    "id": "espn_1527150",
@@ -6251,7 +6015,168 @@
     }
    ],
    "result": "England won by 3 runs",
-   "india": "lost"
+   "india": "lost",
+   "xi": {
+    "England": [
+     "Martin Andersson",
+     "John Simpson (c)",
+     "Ed Barnard",
+     "Luke Hollman",
+     "Nathan Gilchrist",
+     "Jack Carson"
+    ],
+    "India": [
+     "Nitish Rana",
+     "Shashank Singh",
+     "Rahul Tripathi",
+     "Rahul Tewatia",
+     "Krunal Pandya (c)",
+     "Kulwant Khejroliya"
+    ]
+   },
+   "innings": [
+    {
+     "t": "England",
+     "total": "124/2 (6.0 ov)",
+     "bat": [
+      [
+       "Martin Andersson",
+       51,
+       13,
+       "retired not out"
+      ],
+      [
+       "John Simpson",
+       7,
+       3,
+       "c"
+      ],
+      [
+       "Ed Barnard",
+       35,
+       14,
+       "not out"
+      ],
+      [
+       "Luke Hollman",
+       13,
+       6,
+       "c"
+      ]
+     ],
+     "dnb": [
+      "Nathan Gilchrist",
+      "Jack Carson"
+     ],
+     "bowl": [
+      [
+       "Nitish Rana",
+       "1",
+       18,
+       1
+      ],
+      [
+       "Rahul Tripathi",
+       "1",
+       22,
+       1
+      ],
+      [
+       "Rahul Tewatia",
+       "1",
+       20,
+       0
+      ],
+      [
+       "Krunal Pandya",
+       "1",
+       19,
+       0
+      ],
+      [
+       "Kulwant Khejroliya",
+       "2",
+       37,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "121/4 (6.0 ov)",
+     "bat": [
+      [
+       "Nitish Rana",
+       4,
+       4,
+       "c"
+      ],
+      [
+       "Shashank Singh",
+       29,
+       9,
+       "c"
+      ],
+      [
+       "Rahul Tripathi",
+       56,
+       14,
+       "not out"
+      ],
+      [
+       "Rahul Tewatia",
+       0,
+       2,
+       "c"
+      ],
+      [
+       "Krunal Pandya",
+       28,
+       7,
+       "not out"
+      ],
+      [
+       "Kulwant Khejroliya",
+       0,
+       0,
+       "retired out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Martin Andersson",
+       "1",
+       30,
+       0
+      ],
+      [
+       "Ed Barnard",
+       "1",
+       17,
+       0
+      ],
+      [
+       "Luke Hollman",
+       "1",
+       30,
+       0
+      ],
+      [
+       "Nathan Gilchrist",
+       "2",
+       25,
+       2
+      ],
+      [
+       "Jack Carson",
+       "1",
+       18,
+       1
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1539436",
@@ -8242,25 +8167,26 @@
    "seriesId": "24559",
    "matchNo": "Only Test",
    "venue": "St George's Park, Gqeberha",
-   "state": "in",
-   "statusDetail": "Live",
-   "statusDesc": "Stumps",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "276 & 159/2 (72 ov)",
+     "score": "276 & 358/6d",
      "winner": false
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "457",
+     "score": "457 & 103/6 (27.3 ov, target 178)",
      "winner": false
     }
    ],
-   "result": "SA Women trail by 22 runs",
-   "india": "",
+   "result": "Match drawn",
+   "india": "draw",
+   "seriesNote": "One-off match drawn",
    "xi": {
     "South Africa Women": [
      "Laura Wolvaardt (c)",
@@ -8532,7 +8458,7 @@
     },
     {
      "t": "South Africa Women",
-     "total": "159/2",
+     "total": "358/6d",
      "bat": [
       [
        "Laura Wolvaardt",
@@ -8548,23 +8474,43 @@
       ],
       [
        "Nondumiso Shangase",
-       19,
-       97,
-       "not out"
+       37,
+       121,
+       "lbw"
       ],
       [
        "Sune Luus",
-       12,
-       50,
+       71,
+       167,
+       "lbw"
+      ],
+      [
+       "Marizanne Kapp",
+       20,
+       34,
+       "lbw"
+      ],
+      [
+       "Annerie Dercksen",
+       60,
+       161,
+       "lbw"
+      ],
+      [
+       "Karabo Meso",
+       34,
+       75,
+       "not out"
+      ],
+      [
+       "Caitlin Wyngaard",
+       2,
+       11,
        "not out"
       ]
      ],
      "dnb": [
-      "Marizanne Kapp",
-      "Annerie Dercksen",
-      "Karabo Meso",
       "Eliz-Mari Marx",
-      "Caitlin Wyngaard",
       "Oluhle Siyo",
       "Nonkululeko Mlaba"
      ],
@@ -8577,33 +8523,118 @@
       ],
       [
        "Deepti Sharma",
-       "20",
-       30,
-       1
+       "41",
+       68,
+       2
       ],
       [
        "Sneh Rana",
-       "21",
-       36,
+       "45",
+       112,
        1
       ],
       [
        "Sayali Satghare",
-       "11",
-       32,
-       0
+       "21",
+       50,
+       1
       ],
       [
        "Jintimani Kalita",
-       "10",
-       16,
-       0
+       "18",
+       49,
+       1
       ],
       [
        "Kranti Gaud",
-       "8",
-       30,
-       0
+       "15",
+       61,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "103/6",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       34,
+       36,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       8,
+       7,
+       "c"
+      ],
+      [
+       "Yastika Bhatia",
+       27,
+       32,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       10,
+       9,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       1,
+       2,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       11,
+       40,
+       "not out"
+      ],
+      [
+       "Deepti Sharma",
+       0,
+       12,
+       "c"
+      ],
+      [
+       "Sneh Rana",
+       10,
+       27,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Sayali Satghare",
+      "Jintimani Kalita",
+      "Kranti Gaud"
+     ],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "5",
+       27,
+       1
+      ],
+      [
+       "Caitlin Wyngaard",
+       "10",
+       35,
+       1
+      ],
+      [
+       "Oluhle Siyo",
+       "5",
+       24,
+       1
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "7.3",
+       16,
+       3
       ]
      ]
     }
@@ -8636,7 +8667,7 @@
      "winner": false
     }
    ],
-   "result": "",
+   "result": "Starts at 14:00 local time",
    "india": ""
   },
   {

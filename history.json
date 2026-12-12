@@ -41255,6 +41255,452 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1543896",
+   "date": "2026-12-09",
+   "gender": "women",
+   "format": "Test",
+   "series": "India Women tour of South Africa 2026/27",
+   "matchNo": "Only Test",
+   "venue": "St George's Park, Gqeberha",
+   "city": "",
+   "teams": [
+    {
+     "name": "South Africa Women",
+     "score": "276 & 358/6d"
+    },
+    {
+     "name": "India Women",
+     "score": "457 & 103/6 (27.3 ov, target 178)"
+    }
+   ],
+   "result": "Match drawn",
+   "india": "draw",
+   "innings": [
+    {
+     "t": "South Africa Women",
+     "total": "276",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       23,
+       32,
+       "c"
+      ],
+      [
+       "Alexandra Candler",
+       41,
+       102,
+       "lbw"
+      ],
+      [
+       "Nondumiso Shangase",
+       0,
+       2,
+       "c"
+      ],
+      [
+       "Sune Luus",
+       51,
+       120,
+       "c"
+      ],
+      [
+       "Marizanne Kapp",
+       60,
+       133,
+       "c"
+      ],
+      [
+       "Annerie Dercksen",
+       29,
+       90,
+       "lbw"
+      ],
+      [
+       "Karabo Meso",
+       10,
+       24,
+       "b"
+      ],
+      [
+       "Eliz-Mari Marx",
+       1,
+       12,
+       "c"
+      ],
+      [
+       "Caitlin Wyngaard",
+       13,
+       16,
+       "b"
+      ],
+      [
+       "Oluhle Siyo",
+       14,
+       31,
+       "not out"
+      ],
+      [
+       "Nonkululeko Mlaba",
+       19,
+       32,
+       "c"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "1",
+       0,
+       0
+      ],
+      [
+       "Deepti Sharma",
+       "17.5",
+       46,
+       2
+      ],
+      [
+       "Sneh Rana",
+       "29",
+       75,
+       3
+      ],
+      [
+       "Sayali Satghare",
+       "18",
+       52,
+       4
+      ],
+      [
+       "Jintimani Kalita",
+       "14",
+       36,
+       1
+      ],
+      [
+       "Kranti Gaud",
+       "19",
+       53,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "457",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       95,
+       145,
+       "b"
+      ],
+      [
+       "Shafali Verma",
+       7,
+       12,
+       "lbw"
+      ],
+      [
+       "Yastika Bhatia",
+       46,
+       80,
+       "lbw"
+      ],
+      [
+       "Jemimah Rodrigues",
+       1,
+       12,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       131,
+       209,
+       "lbw"
+      ],
+      [
+       "Deepti Sharma",
+       5,
+       13,
+       "lbw"
+      ],
+      [
+       "Richa Ghosh",
+       88,
+       110,
+       "c"
+      ],
+      [
+       "Sneh Rana",
+       3,
+       13,
+       "lbw"
+      ],
+      [
+       "Sayali Satghare",
+       35,
+       66,
+       "not out"
+      ],
+      [
+       "Jintimani Kalita",
+       20,
+       40,
+       "c"
+      ],
+      [
+       "Kranti Gaud",
+       2,
+       5,
+       "st"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Alexandra Candler",
+       "7",
+       31,
+       0
+      ],
+      [
+       "Nondumiso Shangase",
+       "5",
+       22,
+       0
+      ],
+      [
+       "Sune Luus",
+       "11",
+       45,
+       2
+      ],
+      [
+       "Marizanne Kapp",
+       "16",
+       36,
+       1
+      ],
+      [
+       "Annerie Dercksen",
+       "9",
+       51,
+       1
+      ],
+      [
+       "Eliz-Mari Marx",
+       "5.1",
+       14,
+       0
+      ],
+      [
+       "Caitlin Wyngaard",
+       "25",
+       77,
+       5
+      ],
+      [
+       "Oluhle Siyo",
+       "10.5",
+       51,
+       0
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "28",
+       112,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "358/6d",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       70,
+       140,
+       "c"
+      ],
+      [
+       "Alexandra Candler",
+       54,
+       145,
+       "c"
+      ],
+      [
+       "Nondumiso Shangase",
+       37,
+       121,
+       "lbw"
+      ],
+      [
+       "Sune Luus",
+       71,
+       167,
+       "lbw"
+      ],
+      [
+       "Marizanne Kapp",
+       20,
+       34,
+       "lbw"
+      ],
+      [
+       "Annerie Dercksen",
+       60,
+       161,
+       "lbw"
+      ],
+      [
+       "Karabo Meso",
+       34,
+       75,
+       "not out"
+      ],
+      [
+       "Caitlin Wyngaard",
+       2,
+       11,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Eliz-Mari Marx",
+      "Oluhle Siyo",
+      "Nonkululeko Mlaba"
+     ],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "2",
+       11,
+       0
+      ],
+      [
+       "Deepti Sharma",
+       "41",
+       68,
+       2
+      ],
+      [
+       "Sneh Rana",
+       "45",
+       112,
+       1
+      ],
+      [
+       "Sayali Satghare",
+       "21",
+       50,
+       1
+      ],
+      [
+       "Jintimani Kalita",
+       "18",
+       49,
+       1
+      ],
+      [
+       "Kranti Gaud",
+       "15",
+       61,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "103/6",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       34,
+       36,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       8,
+       7,
+       "c"
+      ],
+      [
+       "Yastika Bhatia",
+       27,
+       32,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       10,
+       9,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       1,
+       2,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       11,
+       40,
+       "not out"
+      ],
+      [
+       "Deepti Sharma",
+       0,
+       12,
+       "c"
+      ],
+      [
+       "Sneh Rana",
+       10,
+       27,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Sayali Satghare",
+      "Jintimani Kalita",
+      "Kranti Gaud"
+     ],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "5",
+       27,
+       1
+      ],
+      [
+       "Caitlin Wyngaard",
+       "10",
+       35,
+       1
+      ],
+      [
+       "Oluhle Siyo",
+       "5",
+       24,
+       1
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "7.3",
+       16,
+       3
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
