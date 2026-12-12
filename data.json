@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:31:58Z",
+ "updated": "2026-12-12T03:20:41Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -6251,168 +6251,7 @@
     }
    ],
    "result": "England won by 3 runs",
-   "india": "lost",
-   "xi": {
-    "England": [
-     "Martin Andersson",
-     "John Simpson (c)",
-     "Ed Barnard",
-     "Luke Hollman",
-     "Nathan Gilchrist",
-     "Jack Carson"
-    ],
-    "India": [
-     "Nitish Rana",
-     "Shashank Singh",
-     "Rahul Tripathi",
-     "Rahul Tewatia",
-     "Krunal Pandya (c)",
-     "Kulwant Khejroliya"
-    ]
-   },
-   "innings": [
-    {
-     "t": "England",
-     "total": "124/2 (6.0 ov)",
-     "bat": [
-      [
-       "Martin Andersson",
-       51,
-       13,
-       "retired not out"
-      ],
-      [
-       "John Simpson",
-       7,
-       3,
-       "c"
-      ],
-      [
-       "Ed Barnard",
-       35,
-       14,
-       "not out"
-      ],
-      [
-       "Luke Hollman",
-       13,
-       6,
-       "c"
-      ]
-     ],
-     "dnb": [
-      "Nathan Gilchrist",
-      "Jack Carson"
-     ],
-     "bowl": [
-      [
-       "Nitish Rana",
-       "1",
-       18,
-       1
-      ],
-      [
-       "Rahul Tripathi",
-       "1",
-       22,
-       1
-      ],
-      [
-       "Rahul Tewatia",
-       "1",
-       20,
-       0
-      ],
-      [
-       "Krunal Pandya",
-       "1",
-       19,
-       0
-      ],
-      [
-       "Kulwant Khejroliya",
-       "2",
-       37,
-       0
-      ]
-     ]
-    },
-    {
-     "t": "India",
-     "total": "121/4 (6.0 ov)",
-     "bat": [
-      [
-       "Nitish Rana",
-       4,
-       4,
-       "c"
-      ],
-      [
-       "Shashank Singh",
-       29,
-       9,
-       "c"
-      ],
-      [
-       "Rahul Tripathi",
-       56,
-       14,
-       "not out"
-      ],
-      [
-       "Rahul Tewatia",
-       0,
-       2,
-       "c"
-      ],
-      [
-       "Krunal Pandya",
-       28,
-       7,
-       "not out"
-      ],
-      [
-       "Kulwant Khejroliya",
-       0,
-       0,
-       "retired out"
-      ]
-     ],
-     "dnb": [],
-     "bowl": [
-      [
-       "Martin Andersson",
-       "1",
-       30,
-       0
-      ],
-      [
-       "Ed Barnard",
-       "1",
-       17,
-       0
-      ],
-      [
-       "Luke Hollman",
-       "1",
-       30,
-       0
-      ],
-      [
-       "Nathan Gilchrist",
-       "2",
-       25,
-       2
-      ],
-      [
-       "Jack Carson",
-       "1",
-       18,
-       1
-      ]
-     ]
-    }
-   ]
+   "india": "lost"
   },
   {
    "id": "espn_1539436",
@@ -8410,17 +8249,17 @@
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "276 (98.5 ov)",
+     "score": "276 & 159/2 (72 ov)",
      "winner": false
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "",
+     "score": "457",
      "winner": false
     }
    ],
-   "result": "SA Women won toss & batted",
+   "result": "SA Women trail by 22 runs",
    "india": "",
    "xi": {
     "South Africa Women": [
@@ -8440,14 +8279,14 @@
      "Smriti Mandhana (c)",
      "Shafali Verma",
      "Yastika Bhatia",
-     "Harmanpreet Kaur",
      "Jemimah Rodrigues",
-     "Richa Ghosh",
+     "Harmanpreet Kaur",
      "Deepti Sharma",
+     "Richa Ghosh",
      "Sneh Rana",
-     "Kranti Gaud",
      "Sayali Satghare",
-     "Jintimani Kalita"
+     "Jintimani Kalita",
+     "Kranti Gaud"
     ]
    },
    "innings": [
@@ -8543,12 +8382,6 @@
        3
       ],
       [
-       "Kranti Gaud",
-       "19",
-       53,
-       0
-      ],
-      [
        "Sayali Satghare",
        "18",
        52,
@@ -8559,6 +8392,218 @@
        "14",
        36,
        1
+      ],
+      [
+       "Kranti Gaud",
+       "19",
+       53,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "457",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       95,
+       145,
+       "b"
+      ],
+      [
+       "Shafali Verma",
+       7,
+       12,
+       "lbw"
+      ],
+      [
+       "Yastika Bhatia",
+       46,
+       80,
+       "lbw"
+      ],
+      [
+       "Jemimah Rodrigues",
+       1,
+       12,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       131,
+       209,
+       "lbw"
+      ],
+      [
+       "Deepti Sharma",
+       5,
+       13,
+       "lbw"
+      ],
+      [
+       "Richa Ghosh",
+       88,
+       110,
+       "c"
+      ],
+      [
+       "Sneh Rana",
+       3,
+       13,
+       "lbw"
+      ],
+      [
+       "Sayali Satghare",
+       35,
+       66,
+       "not out"
+      ],
+      [
+       "Jintimani Kalita",
+       20,
+       40,
+       "c"
+      ],
+      [
+       "Kranti Gaud",
+       2,
+       5,
+       "st"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Alexandra Candler",
+       "7",
+       31,
+       0
+      ],
+      [
+       "Nondumiso Shangase",
+       "5",
+       22,
+       0
+      ],
+      [
+       "Sune Luus",
+       "11",
+       45,
+       2
+      ],
+      [
+       "Marizanne Kapp",
+       "16",
+       36,
+       1
+      ],
+      [
+       "Annerie Dercksen",
+       "9",
+       51,
+       1
+      ],
+      [
+       "Eliz-Mari Marx",
+       "5.1",
+       14,
+       0
+      ],
+      [
+       "Caitlin Wyngaard",
+       "25",
+       77,
+       5
+      ],
+      [
+       "Oluhle Siyo",
+       "10.5",
+       51,
+       0
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "28",
+       112,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "159/2",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       70,
+       140,
+       "c"
+      ],
+      [
+       "Alexandra Candler",
+       54,
+       145,
+       "c"
+      ],
+      [
+       "Nondumiso Shangase",
+       19,
+       97,
+       "not out"
+      ],
+      [
+       "Sune Luus",
+       12,
+       50,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Marizanne Kapp",
+      "Annerie Dercksen",
+      "Karabo Meso",
+      "Eliz-Mari Marx",
+      "Caitlin Wyngaard",
+      "Oluhle Siyo",
+      "Nonkululeko Mlaba"
+     ],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "2",
+       11,
+       0
+      ],
+      [
+       "Deepti Sharma",
+       "20",
+       30,
+       1
+      ],
+      [
+       "Sneh Rana",
+       "21",
+       36,
+       1
+      ],
+      [
+       "Sayali Satghare",
+       "11",
+       32,
+       0
+      ],
+      [
+       "Jintimani Kalita",
+       "10",
+       16,
+       0
+      ],
+      [
+       "Kranti Gaud",
+       "8",
+       30,
+       0
       ]
      ]
     }
@@ -9516,7 +9561,7 @@
       "rating": "79"
      }
     ],
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "bat": [
      {
       "no": "1",
@@ -9672,7 +9717,7 @@
       "no": "5",
       "name": "South Africa",
       "team": "South Africa",
-      "rating": "243"
+      "rating": "244"
      },
      {
       "no": "6",
@@ -10046,7 +10091,7 @@
       "no": "4",
       "name": "New Zealand",
       "team": "New Zealand",
-      "rating": "248"
+      "rating": "249"
      },
      {
       "no": "5",
@@ -10064,13 +10109,13 @@
       "no": "7",
       "name": "West Indies",
       "team": "West Indies",
-      "rating": "239"
+      "rating": "237"
      },
      {
       "no": "8",
       "name": "Pakistan",
       "team": "Pakistan",
-      "rating": "209"
+      "rating": "210"
      },
      {
       "no": "9",

@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "Nitish Kumar Reddy: I 'really want game time' during ODI series against Sri Lanka",
+   "u": "https://www.cricinfo.com/ci/content/story/1566593.html?ex_cid=OTC-RSS",
+   "d": "Fri, 11 Dec 2026"
+  },
+  {
    "t": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
    "u": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
    "d": "Thu, 10 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "Women's Test between South Africa and India in Gqeberha to have DRS",
    "u": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
    "d": "Fri, 04 Dec 2026"
-  },
-  {
-   "t": "Mayank Yadav sidelined for weeks after another injury",
-   "u": "https://www.cricinfo.com/ci/content/story/1565623.html?ex_cid=OTC-RSS",
-   "d": "Fri, 04 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,18 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "HMPOoqfrWDE",
+     "t": "How CSK beat Mumbai Indians to get MS Dhoni?"
+    },
+    {
+     "yt": "PgsomErBKNs",
+     "t": "IPL 2027: Who can Delhi Capitals buy at the auction?"
+    },
+    {
+     "yt": "F55tUURasa4",
+     "t": "IPL 2027: Who can LSG buy at the auction?"
+    },
     {
      "yt": "KL2OCopA2Cw",
      "t": "IPL 2027: Who can KKR buy at the auction?"
@@ -67,18 +79,6 @@
     {
      "yt": "YCHNV5pIEuU",
      "t": "IPL 2027: Who can RCB buy at the auction?"
-    },
-    {
-     "yt": "609TG8asI_I",
-     "t": "IPL 2027: Who can CSK buy at the auction?"
-    },
-    {
-     "yt": "_JBCS9IUwKI",
-     "t": "IPL 2027: Who can Mumbai Indians buy at the auction?"
-    },
-    {
-     "yt": "m80VW5z5-x8",
-     "t": "India vs Sri Lanka: Samson axed, Rahul replaces Iyer as vice-captain"
     }
    ]
   },
@@ -86,6 +86,14 @@
    "channel": "Harsha Bhogle",
    "handle": "@bhogle_harsha",
    "videos": [
+    {
+     "yt": "oc3Y0umlSUU",
+     "t": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs"
+    },
+    {
+     "yt": "3iqIoznTUUc",
+     "t": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions"
+    },
     {
      "yt": "HMeXZJj7LF4",
      "t": "Harsha Bhogle on the hits and misses of NZ Tests"
@@ -101,17 +109,9 @@
     {
      "yt": "_-Ioh2sCq8g",
      "t": "Narayan Kamthe asks why I don't do blogs in Hindi or Marathi. So here I am explaining why in Marathi"
-    },
-    {
-     "yt": "hBzwILrci60",
-     "t": "Harsha Bhogle looks ahead to the Test series"
-    },
-    {
-     "yt": "UPSxPeabFcE",
-     "t": "Harsha Bhogle on MS Dhoni\u2019s legacy"
     }
    ]
   }
  ],
- "updated": "2026-12-10T04:33:35Z"
+ "updated": "2026-12-12T03:22:23Z"
 }
