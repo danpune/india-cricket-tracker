@@ -1,6 +1,31 @@
 {
  "headlines": [
   {
+   "t": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
+   "u": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
+   "d": "Sun, 13 Dec 2026"
+  },
+  {
+   "t": "PSL-IPL tussle over players heats up",
+   "u": "https://www.cricinfo.com/ci/content/story/1566873.html?ex_cid=OTC-RSS",
+   "d": "Sun, 13 Dec 2026"
+  },
+  {
+   "t": "Gill: Not being able to build on a strong start a 'major dent'",
+   "u": "https://www.cricinfo.com/ci/content/story/1566893.html?ex_cid=OTC-RSS",
+   "d": "Sun, 13 Dec 2026"
+  },
+  {
+   "t": "'No personal remarks' - BCCI's strict directive to India players and support staff for media briefings",
+   "u": "https://www.cricinfo.com/ci/content/story/1566839.html?ex_cid=OTC-RSS",
+   "d": "Sun, 13 Dec 2026"
+  },
+  {
+   "t": "Sri Lanka bowl; India pick Jadeja, Reddy and Kuldeep",
+   "u": "https://www.cricinfo.com/ci/content/story/1566812.html?ex_cid=OTC-RSS",
+   "d": "Sun, 13 Dec 2026"
+  },
+  {
    "t": "Shreyas Iyer dropped for first Sri Lanka ODI; Ishan Kishan to bat at No. 4",
    "u": "https://www.cricinfo.com/ci/content/story/1566683.html?ex_cid=OTC-RSS",
    "d": "Sat, 12 Dec 2026"
@@ -24,31 +49,6 @@
    "t": "South Africa field six debutants, ask India to bowl in Gqeberha",
    "u": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS",
    "d": "Wed, 09 Dec 2026"
-  },
-  {
-   "t": "Mandhana: Playing the longer format helps getting a lot of things right",
-   "u": "https://www.cricinfo.com/ci/content/story/1566068.html?ex_cid=OTC-RSS",
-   "d": "Wed, 09 Dec 2026"
-  },
-  {
-   "t": "'I can only control what I can control' - Jaiswal stresses 'patience' amid white-ball uncertainty",
-   "u": "https://www.cricinfo.com/ci/content/story/1566087.html?ex_cid=OTC-RSS",
-   "d": "Tue, 08 Dec 2026"
-  },
-  {
-   "t": "Rawat included for ODIs in South Africa after Vaishnavi fractures hand",
-   "u": "https://www.cricinfo.com/ci/content/story/1565906.html?ex_cid=OTC-RSS",
-   "d": "Mon, 07 Dec 2026"
-  },
-  {
-   "t": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
-   "u": "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
-   "d": "Sat, 05 Dec 2026"
-  },
-  {
-   "t": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
-   "u": "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
-   "d": "Sat, 05 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,14 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "LlyNFzFxi7k",
+     "t": "Kohli\u2019s \u2018bat-talk\u2019 celebration a statement in itself: Mohit Sharma"
+    },
+    {
+     "yt": "MDBROTPOxbs",
+     "t": "Gambhir\u2019s statement unbecoming of an Indian coach: Ajinkya Rahane"
+    },
     {
      "yt": "3Z_s75ouOCk",
      "t": "IPL 2027: Who can Gujarat Titans buy at the auction?"
@@ -71,14 +79,6 @@
     {
      "yt": "HMPOoqfrWDE",
      "t": "How CSK beat Mumbai Indians to get MS Dhoni?"
-    },
-    {
-     "yt": "PgsomErBKNs",
-     "t": "IPL 2027: Who can Delhi Capitals buy at the auction?"
-    },
-    {
-     "yt": "F55tUURasa4",
-     "t": "IPL 2027: Who can LSG buy at the auction?"
     }
    ]
   },
@@ -86,6 +86,10 @@
    "channel": "Harsha Bhogle",
    "handle": "@bhogle_harsha",
    "videos": [
+    {
+     "yt": "LlU-FyMVrXM",
+     "t": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement"
+    },
     {
      "yt": "TsCRcwa8NLs",
      "t": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans"
@@ -96,7 +100,7 @@
     },
     {
      "yt": "3iqIoznTUUc",
-     "t": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions"
+     "t": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions #RCB #PBKS"
     },
     {
      "yt": "HMeXZJj7LF4",
@@ -105,13 +109,9 @@
     {
      "yt": "3gdXkqvq3QI",
      "t": "Harsha Bhogle on Christchurch Test, Vaibhav Sooryavanshi & Priyansh Arya"
-    },
-    {
-     "yt": "G7YQ2vZGQUY",
-     "t": "Harsha Bhogle on the Wellington Draw"
     }
    ]
   }
  ],
- "updated": "2026-12-13T07:46:46Z"
+ "updated": "2026-12-13T23:13:04Z"
 }
