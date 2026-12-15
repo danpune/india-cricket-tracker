@@ -1,6 +1,16 @@
 {
  "headlines": [
   {
+   "t": "Explainer: How PSL has found a way to poach players from IPL",
+   "u": "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
+   "d": "Tue, 15 Dec 2026"
+  },
+  {
+   "t": "IPL open to reviewing players' salaries to deter overseas talent exodus",
+   "u": "https://www.cricinfo.com/ci/content/story/1566963.html?ex_cid=OTC-RSS",
+   "d": "Mon, 14 Dec 2026"
+  },
+  {
    "t": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
    "u": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
    "d": "Sun, 13 Dec 2026"
@@ -39,16 +49,6 @@
    "t": "Nitish Kumar Reddy: I 'really want game time' during ODI series against Sri Lanka",
    "u": "https://www.cricinfo.com/ci/content/story/1566593.html?ex_cid=OTC-RSS",
    "d": "Fri, 11 Dec 2026"
-  },
-  {
-   "t": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
-   "u": "https://www.cricinfo.com/ci/content/story/1566278.html?ex_cid=OTC-RSS",
-   "d": "Thu, 10 Dec 2026"
-  },
-  {
-   "t": "South Africa field six debutants, ask India to bowl in Gqeberha",
-   "u": "https://www.cricinfo.com/ci/content/story/1566203.html?ex_cid=OTC-RSS",
-   "d": "Wed, 09 Dec 2026"
   }
  ],
  "talk": [
@@ -57,28 +57,28 @@
    "handle": "@cricbuzz",
    "videos": [
     {
+     "yt": "kF-JxT_kJJo",
+     "t": "Preview: India vs Sri Lanka, 2nd ODI"
+    },
+    {
+     "yt": "Fo8zY3uYFug",
+     "t": "Prioritise Indian players, they run the IPL: Rahane on Marsh row"
+    },
+    {
+     "yt": "dkdjjPTA64U",
+     "t": "IPL 2027 Auction ft. Rahane: Most expensive buy? Who gets Ben Stokes?"
+    },
+    {
+     "yt": "Ha4Th1SvlTU",
+     "t": "India\u2019s big bowling problem! Ajinkya Rahane & Mohit Sharma react"
+    },
+    {
+     "yt": "TVJ6HSrVLaE",
+     "t": "341 chased down! Where did Gill & Co. go wrong in the 1st ODI?"
+    },
+    {
      "yt": "LlyNFzFxi7k",
      "t": "Kohli\u2019s \u2018bat-talk\u2019 celebration a statement in itself: Mohit Sharma"
-    },
-    {
-     "yt": "MDBROTPOxbs",
-     "t": "Gambhir\u2019s statement unbecoming of an Indian coach: Ajinkya Rahane"
-    },
-    {
-     "yt": "3Z_s75ouOCk",
-     "t": "IPL 2027: Who can Gujarat Titans buy at the auction?"
-    },
-    {
-     "yt": "1bhWkytMa_w",
-     "t": "IPL 2027: Who can Rajasthan Royals buy at the auction?"
-    },
-    {
-     "yt": "FWcJ4HHwEMw",
-     "t": "IPL 2027: Who can PBKS buy at the auction?"
-    },
-    {
-     "yt": "HMPOoqfrWDE",
-     "t": "How CSK beat Mumbai Indians to get MS Dhoni?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T23:13:04Z"
+ "updated": "2026-12-15T08:02:47Z"
 }

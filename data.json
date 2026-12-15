@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:11:42Z",
+ "updated": "2026-12-15T08:01:17Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -1184,262 +1184,7 @@
     }
    ],
    "result": "ENG Women won by 5 runs",
-   "india": "lost",
-   "xi": {
-    "England Women": [
-     "Amy Jones",
-     "Danni Wyatt-Hodge",
-     "Nat Sciver-Brunt (c)",
-     "Alice Capsey",
-     "Freya Kemp",
-     "Dani Gibson",
-     "Charlie Dean",
-     "Issy Wong",
-     "Lauren Filer",
-     "Tilly Corteen-Coleman",
-     "Sophie Ecclestone",
-     "Lauren Bell",
-     "Linsey Smith",
-     "Heather Knight",
-     "Sophia Dunkley"
-    ],
-    "India Women": [
-     "Smriti Mandhana",
-     "Shafali Verma",
-     "Yastika Bhatia",
-     "Harmanpreet Kaur (c)",
-     "Bharti Fulmali",
-     "Richa Ghosh",
-     "Radha Yadav",
-     "Shreyanka Patil",
-     "Kranti Gaud",
-     "Shree Charani",
-     "Renuka Singh",
-     "Arundhati Reddy",
-     "Deepti Sharma",
-     "Jemimah Rodrigues",
-     "Nandani Sharma"
-    ]
-   },
-   "innings": [
-    {
-     "t": "England Women",
-     "total": "171/6 (20.0 ov)",
-     "bat": [
-      [
-       "Amy Jones",
-       64,
-       45,
-       "b"
-      ],
-      [
-       "Danni Wyatt-Hodge",
-       3,
-       6,
-       "c"
-      ],
-      [
-       "Nat Sciver-Brunt",
-       57,
-       45,
-       "c"
-      ],
-      [
-       "Alice Capsey",
-       2,
-       4,
-       "c"
-      ],
-      [
-       "Freya Kemp",
-       7,
-       6,
-       "c"
-      ],
-      [
-       "Dani Gibson",
-       30,
-       12,
-       "not out"
-      ],
-      [
-       "Charlie Dean",
-       0,
-       1,
-       "st"
-      ],
-      [
-       "Issy Wong",
-       1,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Lauren Filer",
-      "Tilly Corteen-Coleman",
-      "Sophie Ecclestone",
-      "Lauren Bell",
-      "Linsey Smith",
-      "Heather Knight",
-      "Sophia Dunkley"
-     ],
-     "bowl": [
-      [
-       "Shafali Verma",
-       "2",
-       18,
-       1
-      ],
-      [
-       "Radha Yadav",
-       "4",
-       38,
-       1
-      ],
-      [
-       "Shreyanka Patil",
-       "4",
-       29,
-       2
-      ],
-      [
-       "Kranti Gaud",
-       "3",
-       17,
-       0
-      ],
-      [
-       "Shree Charani",
-       "3",
-       24,
-       1
-      ],
-      [
-       "Renuka Singh",
-       "4",
-       44,
-       1
-      ]
-     ]
-    },
-    {
-     "t": "India Women",
-     "total": "166 (19.5 ov)",
-     "bat": [
-      [
-       "Smriti Mandhana",
-       1,
-       6,
-       "c"
-      ],
-      [
-       "Shafali Verma",
-       13,
-       6,
-       "b"
-      ],
-      [
-       "Yastika Bhatia",
-       15,
-       17,
-       "c"
-      ],
-      [
-       "Harmanpreet Kaur",
-       17,
-       18,
-       "c"
-      ],
-      [
-       "Bharti Fulmali",
-       18,
-       17,
-       "c"
-      ],
-      [
-       "Richa Ghosh",
-       68,
-       36,
-       "st"
-      ],
-      [
-       "Radha Yadav",
-       16,
-       9,
-       "c"
-      ],
-      [
-       "Shreyanka Patil",
-       1,
-       5,
-       "c"
-      ],
-      [
-       "Kranti Gaud",
-       1,
-       2,
-       "c"
-      ],
-      [
-       "Shree Charani",
-       6,
-       3,
-       "not out"
-      ],
-      [
-       "Renuka Singh",
-       0,
-       1,
-       "c"
-      ]
-     ],
-     "dnb": [
-      "Arundhati Reddy",
-      "Deepti Sharma",
-      "Jemimah Rodrigues",
-      "Nandani Sharma"
-     ],
-     "bowl": [
-      [
-       "Dani Gibson",
-       "2",
-       17,
-       2
-      ],
-      [
-       "Charlie Dean",
-       "3",
-       16,
-       2
-      ],
-      [
-       "Issy Wong",
-       "4",
-       42,
-       1
-      ],
-      [
-       "Lauren Filer",
-       "3",
-       27,
-       0
-      ],
-      [
-       "Tilly Corteen-Coleman",
-       "4",
-       22,
-       2
-      ],
-      [
-       "Linsey Smith",
-       "3.5",
-       42,
-       3
-      ]
-     ]
-    }
-   ]
+   "india": "lost"
   },
   {
    "id": "espn_1527153",
@@ -5810,245 +5555,6 @@
    ]
   },
   {
-   "id": "espn_1539435",
-   "eventId": "1539435",
-   "date": "2026-10-30T07:00Z",
-   "gender": "men",
-   "format": "T20I",
-   "series": "India tour of New Zealand 2026/27",
-   "seriesId": "24469",
-   "matchNo": "4th T20I",
-   "venue": "Eden Park, Auckland",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "New Zealand",
-     "abbr": "NZ",
-     "score": "259/7",
-     "winner": true
-    },
-    {
-     "name": "India",
-     "abbr": "IND",
-     "score": "172/9 (20 ov, target 260)",
-     "winner": false
-    }
-   ],
-   "result": "New Zealand won by 87 runs",
-   "india": "lost",
-   "innings": [
-    {
-     "t": "New Zealand",
-     "total": "259/7 (20.0 ov)",
-     "bat": [
-      [
-       "Tim Seifert",
-       3,
-       5,
-       "c"
-      ],
-      [
-       "Finn Allen",
-       31,
-       17,
-       "c"
-      ],
-      [
-       "Daryl Mitchell",
-       24,
-       9,
-       "lbw"
-      ],
-      [
-       "Glenn Phillips",
-       107,
-       49,
-       "c"
-      ],
-      [
-       "Bevon Jacobs",
-       7,
-       7,
-       "c"
-      ],
-      [
-       "Michael Bracewell",
-       65,
-       25,
-       "lbw"
-      ],
-      [
-       "Mitchell Santner",
-       5,
-       6,
-       "c"
-      ],
-      [
-       "Nathan Smith",
-       6,
-       3,
-       "not out"
-      ],
-      [
-       "Adam Milne",
-       1,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Jacob Duffy",
-      "Matthew Fisher"
-     ],
-     "bowl": [
-      [
-       "Axar Patel",
-       "3",
-       43,
-       1
-      ],
-      [
-       "Nitish Kumar Reddy",
-       "4",
-       64,
-       1
-      ],
-      [
-       "Naman Dhir",
-       "1",
-       16,
-       0
-      ],
-      [
-       "Arshdeep Singh",
-       "4",
-       38,
-       1
-      ],
-      [
-       "Prince Yadav",
-       "4",
-       49,
-       1
-      ],
-      [
-       "Mayank Yadav",
-       "4",
-       48,
-       3
-      ]
-     ]
-    },
-    {
-     "t": "India",
-     "total": "172/9 (20.0 ov)",
-     "bat": [
-      [
-       "Sanju Samson",
-       4,
-       2,
-       "c"
-      ],
-      [
-       "Abhishek Sharma",
-       27,
-       15,
-       "c"
-      ],
-      [
-       "Ishan Kishan",
-       0,
-       3,
-       "c"
-      ],
-      [
-       "Shreyas Iyer",
-       22,
-       11,
-       "b"
-      ],
-      [
-       "Axar Patel",
-       7,
-       9,
-       "c"
-      ],
-      [
-       "Nitish Kumar Reddy",
-       21,
-       10,
-       "c"
-      ],
-      [
-       "Tilak Varma",
-       35,
-       35,
-       "c"
-      ],
-      [
-       "Naman Dhir",
-       28,
-       13,
-       "c"
-      ],
-      [
-       "Arshdeep Singh",
-       0,
-       1,
-       "c"
-      ],
-      [
-       "Prince Yadav",
-       18,
-       17,
-       "not out"
-      ],
-      [
-       "Mayank Yadav",
-       3,
-       4,
-       "not out"
-      ]
-     ],
-     "dnb": [],
-     "bowl": [
-      [
-       "Mitchell Santner",
-       "4",
-       24,
-       2
-      ],
-      [
-       "Nathan Smith",
-       "4",
-       47,
-       0
-      ],
-      [
-       "Adam Milne",
-       "4",
-       35,
-       1
-      ],
-      [
-       "Jacob Duffy",
-       "4",
-       23,
-       4
-      ],
-      [
-       "Matthew Fisher",
-       "4",
-       40,
-       2
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "id": "espn_1559204",
    "eventId": "1559204",
    "date": "2026-10-31T02:35Z",
@@ -7389,260 +6895,6 @@
    ]
   },
   {
-   "id": "espn_1539441",
-   "eventId": "1539441",
-   "date": "2026-11-15T02:00Z",
-   "gender": "men",
-   "format": "ODI",
-   "series": "India tour of New Zealand 2026/27",
-   "seriesId": "24469",
-   "matchNo": "5th ODI",
-   "venue": "Bay Oval, Mount Maunganui",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "New Zealand",
-     "abbr": "NZ",
-     "score": "187 (48.1/50 ov, target 210)",
-     "winner": false
-    },
-    {
-     "name": "India",
-     "abbr": "IND",
-     "score": "209",
-     "winner": true
-    }
-   ],
-   "result": "India won by 22 runs",
-   "india": "won",
-   "innings": [
-    {
-     "t": "India",
-     "total": "209 (42.1 ov)",
-     "bat": [
-      [
-       "Rohit Sharma",
-       7,
-       13,
-       "c"
-      ],
-      [
-       "Ruturaj Gaikwad",
-       18,
-       27,
-       "c"
-      ],
-      [
-       "Virat Kohli",
-       5,
-       7,
-       "c"
-      ],
-      [
-       "Shreyas Iyer",
-       22,
-       26,
-       "c"
-      ],
-      [
-       "Axar Patel",
-       46,
-       55,
-       "c"
-      ],
-      [
-       "Ishan Kishan",
-       46,
-       58,
-       "c"
-      ],
-      [
-       "Naman Dhir",
-       22,
-       31,
-       "c"
-      ],
-      [
-       "Auqib Nabi",
-       5,
-       9,
-       "c"
-      ],
-      [
-       "Yash Thakur",
-       0,
-       4,
-       "c"
-      ],
-      [
-       "Mohammed Siraj",
-       14,
-       20,
-       "not out"
-      ],
-      [
-       "Arshdeep Singh",
-       14,
-       4,
-       "b"
-      ]
-     ],
-     "dnb": [],
-     "bowl": [
-      [
-       "Michael Bracewell",
-       "10",
-       35,
-       1
-      ],
-      [
-       "Mitchell Santner",
-       "10",
-       47,
-       3
-      ],
-      [
-       "Kristian Clarke",
-       "2",
-       13,
-       0
-      ],
-      [
-       "Blair Tickner",
-       "5",
-       24,
-       1
-      ],
-      [
-       "Jacob Duffy",
-       "8.1",
-       60,
-       3
-      ],
-      [
-       "Matthew Fisher",
-       "7",
-       28,
-       2
-      ]
-     ]
-    },
-    {
-     "t": "New Zealand",
-     "total": "187 (48.1 ov)",
-     "bat": [
-      [
-       "Will Young",
-       22,
-       42,
-       "c"
-      ],
-      [
-       "Tim Seifert",
-       14,
-       21,
-       "c"
-      ],
-      [
-       "Nick Kelly",
-       24,
-       45,
-       "b"
-      ],
-      [
-       "Dean Foxcroft",
-       31,
-       42,
-       "b"
-      ],
-      [
-       "Finn Allen",
-       1,
-       5,
-       "b"
-      ],
-      [
-       "Michael Bracewell",
-       19,
-       33,
-       "c"
-      ],
-      [
-       "Mitchell Santner",
-       24,
-       31,
-       "c"
-      ],
-      [
-       "Kristian Clarke",
-       16,
-       35,
-       "c"
-      ],
-      [
-       "Blair Tickner",
-       14,
-       20,
-       "st"
-      ],
-      [
-       "Jacob Duffy",
-       9,
-       12,
-       "c"
-      ],
-      [
-       "Matthew Fisher",
-       3,
-       6,
-       "not out"
-      ]
-     ],
-     "dnb": [],
-     "bowl": [
-      [
-       "Axar Patel",
-       "6.1",
-       28,
-       2
-      ],
-      [
-       "Naman Dhir",
-       "2",
-       4,
-       1
-      ],
-      [
-       "Auqib Nabi",
-       "10",
-       37,
-       1
-      ],
-      [
-       "Yash Thakur",
-       "10",
-       38,
-       1
-      ],
-      [
-       "Mohammed Siraj",
-       "10",
-       50,
-       2
-      ],
-      [
-       "Arshdeep Singh",
-       "10",
-       30,
-       3
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "id": "espn_1539442",
    "eventId": "1539442",
    "date": "2026-11-18T22:00Z",
@@ -8876,35 +8128,6 @@
    ],
    "result": "Sri Lanka won by 6 wkts (47b rem)",
    "india": "lost",
-   "seriesNote": "Sri Lanka led the 3-match series 1-0",
-   "xi": {
-    "India": [
-     "Rohit Sharma",
-     "Shubman Gill (c)",
-     "Virat Kohli",
-     "Ishan Kishan",
-     "KL Rahul",
-     "Ravindra Jadeja",
-     "Nitish Kumar Reddy",
-     "Gurnoor Brar",
-     "Arshdeep Singh",
-     "Kuldeep Yadav",
-     "Jasprit Bumrah"
-    ],
-    "Sri Lanka": [
-     "Pathum Nissanka",
-     "Avishka Fernando",
-     "Kusal Mendis (c)",
-     "Pavan Rathnayake",
-     "Janith Liyanage",
-     "Dasun Shanaka",
-     "Wanindu Hasaranga",
-     "Dunith Wellalage",
-     "Dushmantha Chameera",
-     "Asitha Fernando",
-     "Dilshan Madushanka"
-    ]
-   },
    "innings": [
     {
      "t": "India",
@@ -9133,7 +8356,7 @@
      "winner": false
     }
    ],
-   "result": "",
+   "result": "Starts at 10:00 local time",
    "india": ""
   },
   {
@@ -9163,7 +8386,7 @@
      "winner": false
     }
    ],
-   "result": "",
+   "result": "Starts at 14:00 local time",
    "india": ""
   },
   {
@@ -10597,7 +9820,7 @@
       "rating": "192"
      }
     ],
-    "updated": "2026-11-30",
+    "updated": "2026-12-14",
     "bat": [
      {
       "no": "1",
@@ -10639,7 +9862,7 @@
       "no": "7",
       "name": "Amelia Kerr",
       "team": "New Zealand",
-      "rating": "682"
+      "rating": "693"
      },
      {
       "no": "8",
@@ -10693,15 +9916,15 @@
      },
      {
       "no": "6",
-      "name": "Linsey Smith",
-      "team": "England",
-      "rating": "704"
+      "name": "Bree Illing",
+      "team": "New Zealand",
+      "rating": "710"
      },
      {
       "no": "7",
-      "name": "Nashra Sundhu",
-      "team": "Pakistan",
-      "rating": "687"
+      "name": "Linsey Smith",
+      "team": "England",
+      "rating": "704"
      },
      {
       "no": "8",
@@ -10734,48 +9957,14 @@
    "more": 15,
    "matches": [
     {
-     "date": "2026-12-14T03:15Z",
+     "date": "2026-12-16T03:15Z",
      "desc": "Elite, Group D",
      "state": "pre",
      "detail": "Scheduled",
-     "venue": "JSCA International Stadium Complex, Ranchi",
+     "venue": "Taurian World School Ground, Ranchi",
      "teams": [
       {
        "name": "Assam",
-       "score": ""
-      },
-      {
-       "name": "Keralam",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "JSCA Oval Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Karnataka",
-       "score": ""
-      },
-      {
-       "name": "Tripura",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "Usha Martin Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Puducherry",
        "score": ""
       },
       {
@@ -10785,18 +9974,52 @@
      ]
     },
     {
-     "date": "2026-12-14T03:15Z",
+     "date": "2026-12-16T03:15Z",
      "desc": "Elite, Group D",
      "state": "pre",
      "detail": "Scheduled",
-     "venue": "Taurian World School Ground, Ranchi",
+     "venue": "JSCA International Stadium Complex, Ranchi",
+     "teams": [
+      {
+       "name": "Karnataka",
+       "score": ""
+      },
+      {
+       "name": "Bengal",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "JSCA Oval Ground, Ranchi",
+     "teams": [
+      {
+       "name": "Tripura",
+       "score": ""
+      },
+      {
+       "name": "Puducherry",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Usha Martin Ground, Ranchi",
      "teams": [
       {
        "name": "Uttar Pradesh",
        "score": ""
       },
       {
-       "name": "Bengal",
+       "name": "Keralam",
        "score": ""
       }
      ]
