@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:01:17Z",
+ "updated": "2026-12-16T14:55:07Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -1155,36 +1155,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "espn_1538617",
-   "eventId": "1538617",
-   "date": "2026-06-10T09:00Z",
-   "gender": "women",
-   "format": "T20",
-   "series": "India Women tour of England 2026",
-   "seriesId": "23814",
-   "matchNo": "Warm-up",
-   "venue": "Sophia Gardens, Cardiff",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "England Women",
-     "abbr": "ENG-W",
-     "score": "171/6",
-     "winner": true
-    },
-    {
-     "name": "India Women",
-     "abbr": "IND-W",
-     "score": "166 (19.5/20 ov, target 172)",
-     "winner": false
-    }
-   ],
-   "result": "ENG Women won by 5 runs",
-   "india": "lost"
   },
   {
    "id": "espn_1527153",
@@ -5555,6 +5525,245 @@
    ]
   },
   {
+   "id": "espn_1539435",
+   "eventId": "1539435",
+   "date": "2026-10-30T07:00Z",
+   "gender": "men",
+   "format": "T20I",
+   "series": "India tour of New Zealand 2026/27",
+   "seriesId": "24469",
+   "matchNo": "4th T20I",
+   "venue": "Eden Park, Auckland",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
+   "teams": [
+    {
+     "name": "New Zealand",
+     "abbr": "NZ",
+     "score": "259/7",
+     "winner": true
+    },
+    {
+     "name": "India",
+     "abbr": "IND",
+     "score": "172/9 (20 ov, target 260)",
+     "winner": false
+    }
+   ],
+   "result": "New Zealand won by 87 runs",
+   "india": "lost",
+   "innings": [
+    {
+     "t": "New Zealand",
+     "total": "259/7 (20.0 ov)",
+     "bat": [
+      [
+       "Tim Seifert",
+       3,
+       5,
+       "c"
+      ],
+      [
+       "Finn Allen",
+       31,
+       17,
+       "c"
+      ],
+      [
+       "Daryl Mitchell",
+       24,
+       9,
+       "lbw"
+      ],
+      [
+       "Glenn Phillips",
+       107,
+       49,
+       "c"
+      ],
+      [
+       "Bevon Jacobs",
+       7,
+       7,
+       "c"
+      ],
+      [
+       "Michael Bracewell",
+       65,
+       25,
+       "lbw"
+      ],
+      [
+       "Mitchell Santner",
+       5,
+       6,
+       "c"
+      ],
+      [
+       "Nathan Smith",
+       6,
+       3,
+       "not out"
+      ],
+      [
+       "Adam Milne",
+       1,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Jacob Duffy",
+      "Matthew Fisher"
+     ],
+     "bowl": [
+      [
+       "Axar Patel",
+       "3",
+       43,
+       1
+      ],
+      [
+       "Nitish Kumar Reddy",
+       "4",
+       64,
+       1
+      ],
+      [
+       "Naman Dhir",
+       "1",
+       16,
+       0
+      ],
+      [
+       "Arshdeep Singh",
+       "4",
+       38,
+       1
+      ],
+      [
+       "Prince Yadav",
+       "4",
+       49,
+       1
+      ],
+      [
+       "Mayank Yadav",
+       "4",
+       48,
+       3
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "172/9 (20.0 ov)",
+     "bat": [
+      [
+       "Sanju Samson",
+       4,
+       2,
+       "c"
+      ],
+      [
+       "Abhishek Sharma",
+       27,
+       15,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       0,
+       3,
+       "c"
+      ],
+      [
+       "Shreyas Iyer",
+       22,
+       11,
+       "b"
+      ],
+      [
+       "Axar Patel",
+       7,
+       9,
+       "c"
+      ],
+      [
+       "Nitish Kumar Reddy",
+       21,
+       10,
+       "c"
+      ],
+      [
+       "Tilak Varma",
+       35,
+       35,
+       "c"
+      ],
+      [
+       "Naman Dhir",
+       28,
+       13,
+       "c"
+      ],
+      [
+       "Arshdeep Singh",
+       0,
+       1,
+       "c"
+      ],
+      [
+       "Prince Yadav",
+       18,
+       17,
+       "not out"
+      ],
+      [
+       "Mayank Yadav",
+       3,
+       4,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Mitchell Santner",
+       "4",
+       24,
+       2
+      ],
+      [
+       "Nathan Smith",
+       "4",
+       47,
+       0
+      ],
+      [
+       "Adam Milne",
+       "4",
+       35,
+       1
+      ],
+      [
+       "Jacob Duffy",
+       "4",
+       23,
+       4
+      ],
+      [
+       "Matthew Fisher",
+       "4",
+       40,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "espn_1559204",
    "eventId": "1559204",
    "date": "2026-10-31T02:35Z",
@@ -6888,6 +7097,260 @@
        "Matthew Fisher",
        "7",
        31,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn_1539441",
+   "eventId": "1539441",
+   "date": "2026-11-15T02:00Z",
+   "gender": "men",
+   "format": "ODI",
+   "series": "India tour of New Zealand 2026/27",
+   "seriesId": "24469",
+   "matchNo": "5th ODI",
+   "venue": "Bay Oval, Mount Maunganui",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
+   "teams": [
+    {
+     "name": "New Zealand",
+     "abbr": "NZ",
+     "score": "187 (48.1/50 ov, target 210)",
+     "winner": false
+    },
+    {
+     "name": "India",
+     "abbr": "IND",
+     "score": "209",
+     "winner": true
+    }
+   ],
+   "result": "India won by 22 runs",
+   "india": "won",
+   "innings": [
+    {
+     "t": "India",
+     "total": "209 (42.1 ov)",
+     "bat": [
+      [
+       "Rohit Sharma",
+       7,
+       13,
+       "c"
+      ],
+      [
+       "Ruturaj Gaikwad",
+       18,
+       27,
+       "c"
+      ],
+      [
+       "Virat Kohli",
+       5,
+       7,
+       "c"
+      ],
+      [
+       "Shreyas Iyer",
+       22,
+       26,
+       "c"
+      ],
+      [
+       "Axar Patel",
+       46,
+       55,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       46,
+       58,
+       "c"
+      ],
+      [
+       "Naman Dhir",
+       22,
+       31,
+       "c"
+      ],
+      [
+       "Auqib Nabi",
+       5,
+       9,
+       "c"
+      ],
+      [
+       "Yash Thakur",
+       0,
+       4,
+       "c"
+      ],
+      [
+       "Mohammed Siraj",
+       14,
+       20,
+       "not out"
+      ],
+      [
+       "Arshdeep Singh",
+       14,
+       4,
+       "b"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Michael Bracewell",
+       "10",
+       35,
+       1
+      ],
+      [
+       "Mitchell Santner",
+       "10",
+       47,
+       3
+      ],
+      [
+       "Kristian Clarke",
+       "2",
+       13,
+       0
+      ],
+      [
+       "Blair Tickner",
+       "5",
+       24,
+       1
+      ],
+      [
+       "Jacob Duffy",
+       "8.1",
+       60,
+       3
+      ],
+      [
+       "Matthew Fisher",
+       "7",
+       28,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "New Zealand",
+     "total": "187 (48.1 ov)",
+     "bat": [
+      [
+       "Will Young",
+       22,
+       42,
+       "c"
+      ],
+      [
+       "Tim Seifert",
+       14,
+       21,
+       "c"
+      ],
+      [
+       "Nick Kelly",
+       24,
+       45,
+       "b"
+      ],
+      [
+       "Dean Foxcroft",
+       31,
+       42,
+       "b"
+      ],
+      [
+       "Finn Allen",
+       1,
+       5,
+       "b"
+      ],
+      [
+       "Michael Bracewell",
+       19,
+       33,
+       "c"
+      ],
+      [
+       "Mitchell Santner",
+       24,
+       31,
+       "c"
+      ],
+      [
+       "Kristian Clarke",
+       16,
+       35,
+       "c"
+      ],
+      [
+       "Blair Tickner",
+       14,
+       20,
+       "st"
+      ],
+      [
+       "Jacob Duffy",
+       9,
+       12,
+       "c"
+      ],
+      [
+       "Matthew Fisher",
+       3,
+       6,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Axar Patel",
+       "6.1",
+       28,
+       2
+      ],
+      [
+       "Naman Dhir",
+       "2",
+       4,
+       1
+      ],
+      [
+       "Auqib Nabi",
+       "10",
+       37,
+       1
+      ],
+      [
+       "Yash Thakur",
+       "10",
+       38,
+       1
+      ],
+      [
+       "Mohammed Siraj",
+       "10",
+       50,
+       2
+      ],
+      [
+       "Arshdeep Singh",
+       "10",
+       30,
        3
       ]
      ]
@@ -8339,25 +8802,283 @@
    "seriesId": "24559",
    "matchNo": "1st ODI",
    "venue": "Boland Park, Paarl",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "in",
+   "statusDetail": "Live",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "",
+     "score": "205/9 (44/50 ov, target 287)",
      "winner": false
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "",
+     "score": "286",
      "winner": false
     }
    ],
-   "result": "Starts at 10:00 local time",
-   "india": ""
+   "result": "SA Women require 82 runs",
+   "india": "",
+   "xi": {
+    "South Africa Women": [
+     "Laura Wolvaardt (c)",
+     "Tazmin Brits",
+     "Anneke Bosch",
+     "Sune Luus",
+     "Marizanne Kapp",
+     "Sinalo Jafta",
+     "Annerie Dercksen",
+     "Nadine de Klerk",
+     "Caitlin Wyngaard",
+     "Ayabonga Khaka",
+     "Nonkululeko Mlaba"
+    ],
+    "India Women": [
+     "Pratika Rawal",
+     "Smriti Mandhana (c)",
+     "Shafali Verma",
+     "Harmanpreet Kaur",
+     "Jemimah Rodrigues",
+     "Deepti Sharma",
+     "Richa Ghosh",
+     "Prema Rawat",
+     "Sayali Satghare",
+     "Shree Charani",
+     "Kranti Gaud"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India Women",
+     "total": "286 (48.2 ov)",
+     "bat": [
+      [
+       "Pratika Rawal",
+       0,
+       1,
+       "b"
+      ],
+      [
+       "Smriti Mandhana",
+       40,
+       40,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       31,
+       36,
+       "b"
+      ],
+      [
+       "Harmanpreet Kaur",
+       110,
+       103,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       48,
+       45,
+       "c"
+      ],
+      [
+       "Deepti Sharma",
+       32,
+       48,
+       "b"
+      ],
+      [
+       "Richa Ghosh",
+       3,
+       8,
+       "c"
+      ],
+      [
+       "Prema Rawat",
+       1,
+       2,
+       "b"
+      ],
+      [
+       "Sayali Satghare",
+       5,
+       4,
+       "run out"
+      ],
+      [
+       "Shree Charani",
+       4,
+       3,
+       "c"
+      ],
+      [
+       "Kranti Gaud",
+       1,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Anneke Bosch",
+       "4",
+       20,
+       0
+      ],
+      [
+       "Sune Luus",
+       "6",
+       34,
+       1
+      ],
+      [
+       "Marizanne Kapp",
+       "10",
+       46,
+       3
+      ],
+      [
+       "Nadine de Klerk",
+       "6.2",
+       47,
+       2
+      ],
+      [
+       "Caitlin Wyngaard",
+       "9",
+       42,
+       2
+      ],
+      [
+       "Ayabonga Khaka",
+       "7",
+       47,
+       1
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "6",
+       48,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "205/9 (43.6 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       8,
+       6,
+       "b"
+      ],
+      [
+       "Tazmin Brits",
+       15,
+       28,
+       "lbw"
+      ],
+      [
+       "Anneke Bosch",
+       42,
+       45,
+       "lbw"
+      ],
+      [
+       "Sune Luus",
+       55,
+       62,
+       "c"
+      ],
+      [
+       "Marizanne Kapp",
+       7,
+       8,
+       "c"
+      ],
+      [
+       "Sinalo Jafta",
+       9,
+       17,
+       "c"
+      ],
+      [
+       "Annerie Dercksen",
+       0,
+       3,
+       "c"
+      ],
+      [
+       "Nadine de Klerk",
+       4,
+       4,
+       "b"
+      ],
+      [
+       "Caitlin Wyngaard",
+       44,
+       68,
+       "c"
+      ],
+      [
+       "Ayabonga Khaka",
+       9,
+       20,
+       "not out"
+      ],
+      [
+       "Nonkululeko Mlaba",
+       4,
+       3,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "3",
+       14,
+       1
+      ],
+      [
+       "Deepti Sharma",
+       "5",
+       37,
+       0
+      ],
+      [
+       "Prema Rawat",
+       "8",
+       29,
+       1
+      ],
+      [
+       "Sayali Satghare",
+       "10",
+       52,
+       3
+      ],
+      [
+       "Shree Charani",
+       "9",
+       27,
+       3
+      ],
+      [
+       "Kranti Gaud",
+       "9",
+       44,
+       1
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1529236",
@@ -8369,25 +9090,253 @@
    "seriesId": "24286",
    "matchNo": "2nd ODI",
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "in",
+   "statusDetail": "Live",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "India",
      "abbr": "IND",
-     "score": "",
+     "score": "397/8",
      "winner": false
     },
     {
      "name": "Sri Lanka",
      "abbr": "SL",
-     "score": "",
+     "score": "145/6 (23.5/50 ov, target 398)",
      "winner": false
     }
    ],
-   "result": "Starts at 14:00 local time",
-   "india": ""
+   "result": "Sri Lanka require 253 runs",
+   "india": "",
+   "xi": {
+    "India": [
+     "Rohit Sharma",
+     "Shubman Gill (c)",
+     "Virat Kohli",
+     "Ishan Kishan",
+     "KL Rahul",
+     "Washington Sundar",
+     "Nitish Kumar Reddy",
+     "Ravindra Jadeja",
+     "Gurnoor Brar",
+     "Mohammed Siraj",
+     "Jasprit Bumrah"
+    ],
+    "Sri Lanka": [
+     "Pathum Nissanka",
+     "Avishka Fernando",
+     "Kusal Mendis (c)",
+     "Pavan Rathnayake",
+     "Janith Liyanage",
+     "Dasun Shanaka",
+     "Wanindu Hasaranga",
+     "Dunith Wellalage",
+     "Dushmantha Chameera",
+     "Asitha Fernando",
+     "Dilshan Madushanka"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India",
+     "total": "397/8 (50.0 ov)",
+     "bat": [
+      [
+       "Rohit Sharma",
+       179,
+       122,
+       "c"
+      ],
+      [
+       "Shubman Gill",
+       52,
+       50,
+       "c"
+      ],
+      [
+       "Virat Kohli",
+       11,
+       12,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       64,
+       46,
+       "c"
+      ],
+      [
+       "KL Rahul",
+       34,
+       27,
+       "b"
+      ],
+      [
+       "Washington Sundar",
+       12,
+       9,
+       "c"
+      ],
+      [
+       "Nitish Kumar Reddy",
+       29,
+       24,
+       "c"
+      ],
+      [
+       "Ravindra Jadeja",
+       6,
+       6,
+       "not out"
+      ],
+      [
+       "Gurnoor Brar",
+       0,
+       3,
+       "b"
+      ],
+      [
+       "Mohammed Siraj",
+       0,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Jasprit Bumrah"
+     ],
+     "bowl": [
+      [
+       "Dasun Shanaka",
+       "6",
+       41,
+       2
+      ],
+      [
+       "Wanindu Hasaranga",
+       "9",
+       79,
+       0
+      ],
+      [
+       "Dunith Wellalage",
+       "5",
+       38,
+       1
+      ],
+      [
+       "Dushmantha Chameera",
+       "10",
+       86,
+       1
+      ],
+      [
+       "Asitha Fernando",
+       "10",
+       73,
+       2
+      ],
+      [
+       "Dilshan Madushanka",
+       "10",
+       78,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "Sri Lanka",
+     "total": "145/6 (23.5 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       43,
+       36,
+       "c"
+      ],
+      [
+       "Avishka Fernando",
+       23,
+       22,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       10,
+       15,
+       "lbw"
+      ],
+      [
+       "Pavan Rathnayake",
+       8,
+       7,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       29,
+       23,
+       "c"
+      ],
+      [
+       "Dasun Shanaka",
+       20,
+       28,
+       "c"
+      ],
+      [
+       "Wanindu Hasaranga",
+       2,
+       5,
+       "not out"
+      ],
+      [
+       "Dunith Wellalage",
+       3,
+       7,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Dushmantha Chameera",
+      "Asitha Fernando",
+      "Dilshan Madushanka"
+     ],
+     "bowl": [
+      [
+       "Nitish Kumar Reddy",
+       "4",
+       24,
+       1
+      ],
+      [
+       "Ravindra Jadeja",
+       "6",
+       33,
+       1
+      ],
+      [
+       "Gurnoor Brar",
+       "4",
+       34,
+       2
+      ],
+      [
+       "Mohammed Siraj",
+       "4",
+       26,
+       1
+      ],
+      [
+       "Jasprit Bumrah",
+       "5.5",
+       28,
+       1
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1529237",
@@ -9083,16 +10032,16 @@
       "rating": "799"
      },
      {
-      "no": "=",
-      "name": "Travis Head",
+      "no": "4",
+      "name": "Steve Smith",
       "team": "Australia",
-      "rating": "799"
+      "rating": "775"
      },
      {
       "no": "5",
-      "name": "Steve Smith",
+      "name": "Travis Head",
       "team": "Australia",
-      "rating": "790"
+      "rating": "766"
      },
      {
       "no": "6",
@@ -9102,27 +10051,27 @@
      },
      {
       "no": "7",
-      "name": "Rachin Ravindra",
-      "team": "New Zealand",
-      "rating": "729"
-     },
-     {
-      "no": "8",
-      "name": "Daryl Mitchell",
-      "team": "New Zealand",
-      "rating": "720"
-     },
-     {
-      "no": "9",
       "name": "Shubman Gill",
       "team": "India",
       "rating": "716"
      },
      {
-      "no": "10",
+      "no": "8",
       "name": "Rahmat Shah",
       "team": "Afghanistan",
       "rating": "712"
+     },
+     {
+      "no": "9",
+      "name": "Rachin Ravindra",
+      "team": "New Zealand",
+      "rating": "711"
+     },
+     {
+      "no": "10",
+      "name": "Daryl Mitchell",
+      "team": "New Zealand",
+      "rating": "710"
      }
     ],
     "bowl": [
@@ -9130,7 +10079,7 @@
       "no": "1",
       "name": "Mitchell Starc",
       "team": "Australia",
-      "rating": "881"
+      "rating": "876"
      },
      {
       "no": "2",
@@ -9158,33 +10107,33 @@
      },
      {
       "no": "6",
-      "name": "Matt Henry",
-      "team": "New Zealand",
-      "rating": "832"
-     },
-     {
-      "no": "7",
       "name": "Simon Harmer",
       "team": "South Africa",
       "rating": "828"
      },
      {
+      "no": "7",
+      "name": "Matt Henry",
+      "team": "New Zealand",
+      "rating": "813"
+     },
+     {
       "no": "8",
       "name": "Scott Boland",
       "team": "Australia",
-      "rating": "821"
+      "rating": "808"
      },
      {
       "no": "9",
-      "name": "Pat Cummins",
+      "name": "Josh Hazlewood",
       "team": "Australia",
-      "rating": "789"
+      "rating": "777"
      },
      {
       "no": "10",
-      "name": "Josh Hazlewood",
+      "name": "Pat Cummins",
       "team": "Australia",
-      "rating": "785"
+      "rating": "773"
      }
     ]
    },
@@ -9251,25 +10200,25 @@
       "rating": "79"
      }
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-14",
     "bat": [
      {
       "no": "1",
       "name": "Shubman Gill",
       "team": "India",
-      "rating": "806"
+      "rating": "794"
      },
      {
       "no": "2",
-      "name": "Daryl Mitchell",
-      "team": "New Zealand",
+      "name": "Virat Kohli",
+      "team": "India",
       "rating": "778"
      },
      {
-      "no": "3",
-      "name": "Virat Kohli",
-      "team": "India",
-      "rating": "757"
+      "no": "=",
+      "name": "Daryl Mitchell",
+      "team": "New Zealand",
+      "rating": "778"
      },
      {
       "no": "4",
@@ -9287,7 +10236,7 @@
       "no": "6",
       "name": "Rohit Sharma",
       "team": "India",
-      "rating": "732"
+      "rating": "745"
      },
      {
       "no": "7",
@@ -9297,21 +10246,21 @@
      },
      {
       "no": "8",
+      "name": "Kusal Mendis",
+      "team": "Sri Lanka",
+      "rating": "674"
+     },
+     {
+      "no": "9",
       "name": "Babar Azam",
       "team": "Pakistan",
       "rating": "661"
      },
      {
-      "no": "9",
-      "name": "Kusal Mendis",
-      "team": "Sri Lanka",
-      "rating": "649"
-     },
-     {
       "no": "10",
-      "name": "Joe Root",
-      "team": "England",
-      "rating": "645"
+      "name": "Pavan Rathnayake",
+      "team": "Sri Lanka",
+      "rating": "657"
      }
     ],
     "bowl": [
@@ -9355,16 +10304,10 @@
       "no": "7",
       "name": "Bernard Scholtz",
       "team": "Namibia",
-      "rating": "597"
+      "rating": "598"
      },
      {
       "no": "8",
-      "name": "Maheesh Theekshana",
-      "team": "Sri Lanka",
-      "rating": "595"
-     },
-     {
-      "no": "9",
       "name": "Matt Henry",
       "team": "New Zealand",
       "rating": "591"
@@ -9373,6 +10316,12 @@
       "no": "=",
       "name": "Jofra Archer",
       "team": "England",
+      "rating": "591"
+     },
+     {
+      "no": "=",
+      "name": "Jayden Seales",
+      "team": "West Indies",
       "rating": "591"
      }
     ]
@@ -9440,7 +10389,7 @@
       "rating": "220"
      }
     ],
-    "updated": "2026-12-08",
+    "updated": "2026-12-15",
     "bat": [
      {
       "no": "1",
@@ -9462,15 +10411,15 @@
      },
      {
       "no": "4",
-      "name": "Mitchell Marsh",
-      "team": "Australia",
-      "rating": "804"
+      "name": "Dewald Brevis",
+      "team": "South Africa",
+      "rating": "826"
      },
      {
       "no": "5",
-      "name": "Dewald Brevis",
-      "team": "South Africa",
-      "rating": "789"
+      "name": "Mitchell Marsh",
+      "team": "Australia",
+      "rating": "804"
      },
      {
       "no": "6",
@@ -9530,39 +10479,39 @@
      },
      {
       "no": "5",
+      "name": "Nasum Ahmed",
+      "team": "Bangladesh",
+      "rating": "683"
+     },
+     {
+      "no": "6",
       "name": "Mitchell Santner",
       "team": "New Zealand",
       "rating": "676"
      },
      {
-      "no": "6",
+      "no": "7",
       "name": "Jamie Overton",
       "team": "England",
       "rating": "671"
      },
      {
-      "no": "7",
+      "no": "8",
       "name": "Liam Dawson",
       "team": "England",
       "rating": "664"
      },
      {
-      "no": "8",
-      "name": "Nasum Ahmed",
-      "team": "Bangladesh",
-      "rating": "661"
-     },
-     {
       "no": "9",
-      "name": "Mahedi Hasan",
-      "team": "Bangladesh",
-      "rating": "654"
-     },
-     {
-      "no": "10",
       "name": "Nathan Ellis",
       "team": "Australia",
       "rating": "642"
+     },
+     {
+      "no": "10",
+      "name": "Mahedi Hasan",
+      "team": "Bangladesh",
+      "rating": "635"
      }
     ]
    }
@@ -9604,25 +10553,25 @@
       "no": "6",
       "name": "Sri Lanka",
       "team": "Sri Lanka",
-      "rating": "89"
+      "rating": "88"
      },
      {
       "no": "7",
       "name": "Pakistan",
       "team": "Pakistan",
-      "rating": "73"
+      "rating": "75"
      },
      {
       "no": "8",
-      "name": "West Indies",
-      "team": "West Indies",
+      "name": "Bangladesh",
+      "team": "Bangladesh",
       "rating": "72"
      },
      {
       "no": "9",
-      "name": "Bangladesh",
-      "team": "Bangladesh",
-      "rating": "72"
+      "name": "West Indies",
+      "team": "West Indies",
+      "rating": "70"
      },
      {
       "no": "10",
@@ -9631,7 +10580,7 @@
       "rating": "45"
      }
     ],
-    "updated": "2026-10-28",
+    "updated": "2026-11-02",
     "bat": [
      {
       "no": "1",
@@ -9959,68 +10908,68 @@
     {
      "date": "2026-12-16T03:15Z",
      "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "Taurian World School Ground, Ranchi",
      "teams": [
       {
        "name": "Assam",
-       "score": ""
+       "score": "321/6 (49.1/50 ov, target 318)"
       },
       {
        "name": "Odisha",
-       "score": ""
+       "score": "317/6"
       }
      ]
     },
     {
      "date": "2026-12-16T03:15Z",
      "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "JSCA International Stadium Complex, Ranchi",
      "teams": [
       {
        "name": "Karnataka",
-       "score": ""
+       "score": "348/8 (49 ov, target 348)"
       },
       {
        "name": "Bengal",
-       "score": ""
+       "score": "355/7 (50 ov)"
       }
      ]
     },
     {
      "date": "2026-12-16T03:15Z",
      "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "JSCA Oval Ground, Ranchi",
      "teams": [
       {
        "name": "Tripura",
-       "score": ""
+       "score": "313/6"
       },
       {
        "name": "Puducherry",
-       "score": ""
+       "score": "318/5 (43.1/50 ov, target 314)"
       }
      ]
     },
     {
      "date": "2026-12-16T03:15Z",
      "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
+     "state": "post",
+     "detail": "Final",
      "venue": "Usha Martin Ground, Ranchi",
      "teams": [
       {
        "name": "Uttar Pradesh",
-       "score": ""
+       "score": "171"
       },
       {
        "name": "Keralam",
-       "score": ""
+       "score": "175/8 (49.3/50 ov, target 172)"
       }
      ]
     }
