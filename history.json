@@ -41923,6 +41923,500 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1529236",
+   "date": "2026-12-16",
+   "gender": "men",
+   "format": "ODI",
+   "series": "Sri Lanka tour of India 2026/27",
+   "matchNo": "2nd ODI",
+   "venue": "M.Chinnaswamy Stadium, Bengaluru",
+   "city": "",
+   "teams": [
+    {
+     "name": "India",
+     "score": "397/8"
+    },
+    {
+     "name": "Sri Lanka",
+     "score": "301 (39.4/50 ov, target 398)"
+    }
+   ],
+   "result": "India won by 96 runs",
+   "india": "won",
+   "innings": [
+    {
+     "t": "India",
+     "total": "397/8 (50.0 ov)",
+     "bat": [
+      [
+       "Rohit Sharma",
+       179,
+       122,
+       "c"
+      ],
+      [
+       "Shubman Gill",
+       52,
+       50,
+       "c"
+      ],
+      [
+       "Virat Kohli",
+       11,
+       12,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       64,
+       46,
+       "c"
+      ],
+      [
+       "KL Rahul",
+       34,
+       27,
+       "b"
+      ],
+      [
+       "Washington Sundar",
+       12,
+       9,
+       "c"
+      ],
+      [
+       "Nitish Kumar Reddy",
+       29,
+       24,
+       "c"
+      ],
+      [
+       "Ravindra Jadeja",
+       6,
+       6,
+       "not out"
+      ],
+      [
+       "Gurnoor Brar",
+       0,
+       3,
+       "b"
+      ],
+      [
+       "Mohammed Siraj",
+       0,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Jasprit Bumrah"
+     ],
+     "bowl": [
+      [
+       "Dasun Shanaka",
+       "6",
+       41,
+       2
+      ],
+      [
+       "Wanindu Hasaranga",
+       "9",
+       79,
+       0
+      ],
+      [
+       "Dunith Wellalage",
+       "5",
+       38,
+       1
+      ],
+      [
+       "Dushmantha Chameera",
+       "10",
+       86,
+       1
+      ],
+      [
+       "Asitha Fernando",
+       "10",
+       73,
+       2
+      ],
+      [
+       "Dilshan Madushanka",
+       "10",
+       78,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "Sri Lanka",
+     "total": "301 (39.4 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       43,
+       36,
+       "c"
+      ],
+      [
+       "Avishka Fernando",
+       23,
+       22,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       10,
+       15,
+       "lbw"
+      ],
+      [
+       "Pavan Rathnayake",
+       8,
+       7,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       29,
+       23,
+       "c"
+      ],
+      [
+       "Dasun Shanaka",
+       20,
+       28,
+       "c"
+      ],
+      [
+       "Wanindu Hasaranga",
+       58,
+       39,
+       "c"
+      ],
+      [
+       "Dunith Wellalage",
+       94,
+       65,
+       "c"
+      ],
+      [
+       "Dushmantha Chameera",
+       0,
+       1,
+       "hit wicket"
+      ],
+      [
+       "Asitha Fernando",
+       0,
+       3,
+       "c"
+      ],
+      [
+       "Dilshan Madushanka",
+       0,
+       0,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Washington Sundar",
+       "2",
+       21,
+       0
+      ],
+      [
+       "Nitish Kumar Reddy",
+       "7",
+       51,
+       2
+      ],
+      [
+       "Ravindra Jadeja",
+       "7",
+       44,
+       1
+      ],
+      [
+       "Gurnoor Brar",
+       "6",
+       65,
+       2
+      ],
+      [
+       "Mohammed Siraj",
+       "9",
+       83,
+       3
+      ],
+      [
+       "Jasprit Bumrah",
+       "8.4",
+       37,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn_1543893",
+   "date": "2026-12-16",
+   "gender": "women",
+   "format": "ODI",
+   "series": "India Women tour of South Africa 2026/27",
+   "matchNo": "1st ODI",
+   "venue": "Boland Park, Paarl",
+   "city": "",
+   "teams": [
+    {
+     "name": "South Africa Women",
+     "score": "206 (44.5/50 ov, target 287)"
+    },
+    {
+     "name": "India Women",
+     "score": "286"
+    }
+   ],
+   "result": "IND Women won by 80 runs",
+   "india": "won",
+   "innings": [
+    {
+     "t": "India Women",
+     "total": "286 (48.2 ov)",
+     "bat": [
+      [
+       "Pratika Rawal",
+       0,
+       1,
+       "b"
+      ],
+      [
+       "Smriti Mandhana",
+       40,
+       40,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       31,
+       36,
+       "b"
+      ],
+      [
+       "Harmanpreet Kaur",
+       110,
+       103,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       48,
+       45,
+       "c"
+      ],
+      [
+       "Deepti Sharma",
+       32,
+       48,
+       "b"
+      ],
+      [
+       "Richa Ghosh",
+       3,
+       8,
+       "c"
+      ],
+      [
+       "Prema Rawat",
+       1,
+       2,
+       "b"
+      ],
+      [
+       "Sayali Satghare",
+       5,
+       4,
+       "run out"
+      ],
+      [
+       "Shree Charani",
+       4,
+       3,
+       "c"
+      ],
+      [
+       "Kranti Gaud",
+       1,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Anneke Bosch",
+       "4",
+       20,
+       0
+      ],
+      [
+       "Sune Luus",
+       "6",
+       34,
+       1
+      ],
+      [
+       "Marizanne Kapp",
+       "10",
+       46,
+       3
+      ],
+      [
+       "Nadine de Klerk",
+       "6.2",
+       47,
+       2
+      ],
+      [
+       "Caitlin Wyngaard",
+       "9",
+       42,
+       2
+      ],
+      [
+       "Ayabonga Khaka",
+       "7",
+       47,
+       1
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "6",
+       48,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "206 (44.5 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       8,
+       6,
+       "b"
+      ],
+      [
+       "Tazmin Brits",
+       15,
+       28,
+       "lbw"
+      ],
+      [
+       "Anneke Bosch",
+       42,
+       45,
+       "lbw"
+      ],
+      [
+       "Sune Luus",
+       55,
+       62,
+       "c"
+      ],
+      [
+       "Marizanne Kapp",
+       7,
+       8,
+       "c"
+      ],
+      [
+       "Sinalo Jafta",
+       9,
+       17,
+       "c"
+      ],
+      [
+       "Annerie Dercksen",
+       0,
+       3,
+       "c"
+      ],
+      [
+       "Nadine de Klerk",
+       4,
+       4,
+       "b"
+      ],
+      [
+       "Caitlin Wyngaard",
+       44,
+       68,
+       "c"
+      ],
+      [
+       "Ayabonga Khaka",
+       10,
+       21,
+       "not out"
+      ],
+      [
+       "Nonkululeko Mlaba",
+       4,
+       7,
+       "run out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "3",
+       14,
+       1
+      ],
+      [
+       "Deepti Sharma",
+       "5",
+       37,
+       0
+      ],
+      [
+       "Prema Rawat",
+       "8.5",
+       30,
+       1
+      ],
+      [
+       "Sayali Satghare",
+       "10",
+       52,
+       3
+      ],
+      [
+       "Shree Charani",
+       "9",
+       27,
+       3
+      ],
+      [
+       "Kranti Gaud",
+       "9",
+       44,
+       1
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

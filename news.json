@@ -1,13 +1,18 @@
 {
  "headlines": [
   {
-   "t": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
-   "u": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+   "t": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+   "u": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
    "d": "Wed, 16 Dec 2026"
   },
   {
-   "t": "Matheesha Pathirana and Siddharth Joon smash IPL auction records",
+   "t": "Matheesha Pathirana becomes most expensive player in IPL auction history",
    "u": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
+   "d": "Wed, 16 Dec 2026"
+  },
+  {
+   "t": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+   "u": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
    "d": "Wed, 16 Dec 2026"
   },
   {
@@ -44,11 +49,6 @@
    "t": "IPL vs PSL: Who are the players to have switched leagues?",
    "u": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
    "d": "Tue, 15 Dec 2026"
-  },
-  {
-   "t": "Morkel: Want to give Gurnoor Brar 'the confidence that we back him' as ODI enforcer",
-   "u": "https://www.cricinfo.com/ci/content/story/1567122.html?ex_cid=OTC-RSS",
-   "d": "Tue, 15 Dec 2026"
   }
  ],
  "talk": [
@@ -57,28 +57,28 @@
    "handle": "@cricbuzz",
    "videos": [
     {
-     "yt": "LIGxOobO8F8",
-     "t": "RCB\u2019s IPL Auction Review: Why did the champions want Ben Stokes?"
+     "yt": "-D80HOftowU",
+     "t": "GT\u2019s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?"
     },
     {
-     "yt": "U3RFU59JUPw",
-     "t": "Mumbai\u2019s IPL Auction Review: ALL IN on Pathirana - Right call?"
+     "yt": "zCbYeAbYY1Q",
+     "t": "DC\u2019s IPL Auction Review: Baker & Beardman to solve Delhi\u2019s pace woes?"
     },
     {
-     "yt": "wB5fyY0vi6I",
-     "t": "CSK\u2019s IPL Auction Review: Do Avesh & Tushar bolster their bowling?"
+     "yt": "Tqbl2ewf_yo",
+     "t": "LSG\u2019s IPL Auction Review: Can Siddharth Joon fill in Marsh\u2019s shoes?"
     },
     {
-     "yt": "rPKptszA0t4",
-     "t": "Mumbai break IPL record! Pathirana for \u20b928 cr: Masterstroke or Mistake?"
+     "yt": "9v9FY9NpeVI",
+     "t": "RR\u2019s IPL Auction Review: Nahid, Archer & Shami - best pace trio?"
     },
     {
-     "yt": "wLwMdDuUy5g",
-     "t": "Stokes sold for 14 cr! KKR\u2019s new Captain? Cricbuzz Live reacts"
+     "yt": "WiZZGEPwBcI",
+     "t": "Punjab\u2019s IPL Auction Review: Can Boult replicate Jansen\u2019s heroics?"
     },
     {
-     "yt": "jvfIQrBsGKw",
-     "t": "To win the IPL, Mumbai need Suryakumar to step up: Ambati Rayudu"
+     "yt": "jS5QiQw5PKo",
+     "t": "SRH\u2019s IPL Auction Review: Were Hope & Hetmyer steal deals?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T14:56:27Z"
+ "updated": "2026-12-16T22:30:04Z"
 }
