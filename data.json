@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:28:45Z",
+ "updated": "2026-12-17T02:42:39Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -9106,35 +9106,6 @@
    ],
    "result": "IND Women won by 80 runs",
    "india": "won",
-   "seriesNote": "India Women led the 3-match series 1-0",
-   "xi": {
-    "South Africa Women": [
-     "Laura Wolvaardt (c)",
-     "Tazmin Brits",
-     "Anneke Bosch",
-     "Sune Luus",
-     "Marizanne Kapp",
-     "Sinalo Jafta",
-     "Annerie Dercksen",
-     "Nadine de Klerk",
-     "Caitlin Wyngaard",
-     "Ayabonga Khaka",
-     "Nonkululeko Mlaba"
-    ],
-    "India Women": [
-     "Pratika Rawal",
-     "Smriti Mandhana (c)",
-     "Shafali Verma",
-     "Harmanpreet Kaur",
-     "Jemimah Rodrigues",
-     "Deepti Sharma",
-     "Richa Ghosh",
-     "Prema Rawat",
-     "Sayali Satghare",
-     "Shree Charani",
-     "Kranti Gaud"
-    ]
-   },
    "innings": [
     {
      "t": "India Women",
@@ -9395,35 +9366,6 @@
    ],
    "result": "India won by 96 runs",
    "india": "won",
-   "seriesNote": "3-match series level 1-1",
-   "xi": {
-    "India": [
-     "Rohit Sharma",
-     "Shubman Gill (c)",
-     "Virat Kohli",
-     "Ishan Kishan",
-     "KL Rahul",
-     "Washington Sundar",
-     "Nitish Kumar Reddy",
-     "Ravindra Jadeja",
-     "Gurnoor Brar",
-     "Mohammed Siraj",
-     "Jasprit Bumrah"
-    ],
-    "Sri Lanka": [
-     "Pathum Nissanka",
-     "Avishka Fernando",
-     "Kusal Mendis (c)",
-     "Pavan Rathnayake",
-     "Janith Liyanage",
-     "Dasun Shanaka",
-     "Wanindu Hasaranga",
-     "Dunith Wellalage",
-     "Dushmantha Chameera",
-     "Asitha Fernando",
-     "Dilshan Madushanka"
-    ]
-   },
    "innings": [
     {
      "t": "India",

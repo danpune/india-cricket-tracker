@@ -57,6 +57,10 @@
    "handle": "@cricbuzz",
    "videos": [
     {
+     "yt": "WhusvL7tr-M",
+     "t": "Rohit\u2019s blistering 179 is a testament to years of mastery: Manoj Tiwary"
+    },
+    {
      "yt": "-D80HOftowU",
      "t": "GT\u2019s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?"
     },
@@ -75,10 +79,6 @@
     {
      "yt": "WiZZGEPwBcI",
      "t": "Punjab\u2019s IPL Auction Review: Can Boult replicate Jansen\u2019s heroics?"
-    },
-    {
-     "yt": "jS5QiQw5PKo",
-     "t": "SRH\u2019s IPL Auction Review: Were Hope & Hetmyer steal deals?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T22:30:04Z"
+ "updated": "2026-12-17T02:44:06Z"
 }
