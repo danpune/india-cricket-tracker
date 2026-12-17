@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'",
+   "u": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
+   "d": "Thu, 17 Dec 2026"
+  },
+  {
    "t": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
    "u": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
    "d": "Wed, 16 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "India look to restore normalcy as Sri Lanka eye milestone win",
    "u": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS",
    "d": "Wed, 16 Dec 2026"
-  },
-  {
-   "t": "IPL vs PSL: Who are the players to have switched leagues?",
-   "u": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
-   "d": "Tue, 15 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "-AuKA7IPk9g",
+     "t": "IPL\u2019s most expensive uncapped buy! Who is Siddharth Joon?"
+    },
     {
      "yt": "WhusvL7tr-M",
      "t": "Rohit\u2019s blistering 179 is a testament to years of mastery: Manoj Tiwary"
@@ -75,10 +79,6 @@
     {
      "yt": "9v9FY9NpeVI",
      "t": "RR\u2019s IPL Auction Review: Nahid, Archer & Shami - best pace trio?"
-    },
-    {
-     "yt": "WiZZGEPwBcI",
-     "t": "Punjab\u2019s IPL Auction Review: Can Boult replicate Jansen\u2019s heroics?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T02:44:06Z"
+ "updated": "2026-12-17T08:56:24Z"
 }
