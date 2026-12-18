@@ -57,6 +57,10 @@
    "handle": "@cricbuzz",
    "videos": [
     {
+     "yt": "iaWG3dNWdMg",
+     "t": "Preview: India vs Sri Lanka, 3rd ODI"
+    },
+    {
      "yt": "VLDKKqHGukc",
      "t": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane"
     },
@@ -75,10 +79,6 @@
     {
      "yt": "-D80HOftowU",
      "t": "GT\u2019s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?"
-    },
-    {
-     "yt": "zCbYeAbYY1Q",
-     "t": "DC\u2019s IPL Auction Review: Baker & Beardman to solve Delhi\u2019s pace woes?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T23:21:59Z"
+ "updated": "2026-12-18T02:35:32Z"
 }
