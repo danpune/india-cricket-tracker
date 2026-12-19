@@ -42417,6 +42417,200 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1529237",
+   "date": "2026-12-19",
+   "gender": "men",
+   "format": "ODI",
+   "series": "Sri Lanka tour of India 2026/27",
+   "matchNo": "3rd ODI",
+   "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
+   "city": "",
+   "teams": [
+    {
+     "name": "India",
+     "score": "314/1 (47.2/50 ov, target 312)"
+    },
+    {
+     "name": "Sri Lanka",
+     "score": "311/5"
+    }
+   ],
+   "result": "India won by 9 wkts (16b rem)",
+   "india": "won",
+   "innings": [
+    {
+     "t": "Sri Lanka",
+     "total": "311/5 (50.0 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       63,
+       72,
+       "c"
+      ],
+      [
+       "Kamindu Mendis",
+       20,
+       22,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       108,
+       113,
+       "c"
+      ],
+      [
+       "Pavan Rathnayake",
+       0,
+       3,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       14,
+       23,
+       "b"
+      ],
+      [
+       "Dasun Shanaka",
+       79,
+       61,
+       "not out"
+      ],
+      [
+       "Wanindu Hasaranga",
+       12,
+       7,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Dunith Wellalage",
+      "Dushmantha Chameera",
+      "Asitha Fernando",
+      "Dilshan Madushanka"
+     ],
+     "bowl": [
+      [
+       "Ravindra Jadeja",
+       "10",
+       30,
+       1
+      ],
+      [
+       "Nitish Kumar Reddy",
+       "2",
+       18,
+       1
+      ],
+      [
+       "Washington Sundar",
+       "9",
+       46,
+       1
+      ],
+      [
+       "Gurnoor Brar",
+       "9",
+       61,
+       0
+      ],
+      [
+       "Mohammed Siraj",
+       "10",
+       87,
+       0
+      ],
+      [
+       "Jasprit Bumrah",
+       "10",
+       63,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "314/1 (47.2 ov)",
+     "bat": [
+      [
+       "Rohit Sharma",
+       25,
+       16,
+       "c"
+      ],
+      [
+       "Shubman Gill",
+       172,
+       157,
+       "not out"
+      ],
+      [
+       "Virat Kohli",
+       107,
+       111,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Ishan Kishan",
+      "KL Rahul",
+      "Ravindra Jadeja",
+      "Nitish Kumar Reddy",
+      "Washington Sundar",
+      "Gurnoor Brar",
+      "Mohammed Siraj",
+      "Jasprit Bumrah"
+     ],
+     "bowl": [
+      [
+       "Janith Liyanage",
+       "4",
+       30,
+       0
+      ],
+      [
+       "Dasun Shanaka",
+       "3",
+       14,
+       0
+      ],
+      [
+       "Wanindu Hasaranga",
+       "10",
+       64,
+       0
+      ],
+      [
+       "Dunith Wellalage",
+       "10",
+       62,
+       0
+      ],
+      [
+       "Dushmantha Chameera",
+       "8.2",
+       42,
+       0
+      ],
+      [
+       "Asitha Fernando",
+       "7",
+       54,
+       1
+      ],
+      [
+       "Dilshan Madushanka",
+       "5",
+       40,
+       0
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

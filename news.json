@@ -1,6 +1,26 @@
 {
  "headlines": [
   {
+   "t": "Gill and Kohli hit tons as India sew up series",
+   "u": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
+   "d": "Sat, 19 Dec 2026"
+  },
+  {
+   "t": "Kohli: 'I got into a template where I just wanted to rotate strike'",
+   "u": "https://www.cricinfo.com/ci/content/story/1567721.html?ex_cid=OTC-RSS",
+   "d": "Sat, 19 Dec 2026"
+  },
+  {
+   "t": "India opt to bat in Cape Town's first women's ODI in 17 years",
+   "u": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
+   "d": "Sat, 19 Dec 2026"
+  },
+  {
+   "t": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis",
+   "u": "https://www.cricinfo.com/ci/content/story/1567650.html?ex_cid=OTC-RSS",
+   "d": "Sat, 19 Dec 2026"
+  },
+  {
    "t": "Sri Lanka seek a slice of history in Ahmedabad decider",
    "u": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
    "d": "Fri, 18 Dec 2026"
@@ -29,26 +49,6 @@
    "t": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
    "u": "https://www.cricinfo.com/ci/content/story/1567273.html?ex_cid=OTC-RSS",
    "d": "Wed, 16 Dec 2026"
-  },
-  {
-   "t": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
-   "u": "https://www.cricinfo.com/ci/content/story/1567268.html?ex_cid=OTC-RSS",
-   "d": "Wed, 16 Dec 2026"
-  },
-  {
-   "t": "Sri Lanka bowl in bid to clinch series; India include Siraj and Washington",
-   "u": "https://www.cricinfo.com/ci/content/story/1567212.html?ex_cid=OTC-RSS",
-   "d": "Wed, 16 Dec 2026"
-  },
-  {
-   "t": "India ask South Africa to field, hand Prema Rawat her ODI debut",
-   "u": "https://www.cricinfo.com/ci/content/story/1567204.html?ex_cid=OTC-RSS",
-   "d": "Wed, 16 Dec 2026"
-  },
-  {
-   "t": "IPL 2027 to be played from March 27 to May 30",
-   "u": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
-   "d": "Wed, 16 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "NsLgNwWnZVA",
+     "t": "Kohli can ace chases even with eyes closed: Ajinkya Rahane"
+    },
     {
      "yt": "iaWG3dNWdMg",
      "t": "Preview: India vs Sri Lanka, 3rd ODI"
@@ -75,10 +79,6 @@
     {
      "yt": "WhusvL7tr-M",
      "t": "Rohit\u2019s blistering 179 is a testament to years of mastery: Manoj Tiwary"
-    },
-    {
-     "yt": "-D80HOftowU",
-     "t": "GT\u2019s IPL Auction Review: Still dependent on Gill, Sudharsan, Buttler?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T08:18:46Z"
+ "updated": "2026-12-19T18:38:17Z"
 }

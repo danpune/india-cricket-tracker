@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:17:30Z",
+ "updated": "2026-12-19T18:36:50Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -610,285 +610,7 @@
     }
    ],
    "result": "IND Women won by 26 runs",
-   "india": "won",
-   "xi": {
-    "India Women": [
-     "Shafali Verma",
-     "Smriti Mandhana (c)",
-     "Jemimah Rodrigues",
-     "Yastika Bhatia",
-     "Bharti Fulmali",
-     "Richa Ghosh",
-     "Radha Yadav",
-     "Shreyanka Patil",
-     "Kranti Gaud",
-     "Shree Charani",
-     "Arundhati Reddy",
-     "Harmanpreet Kaur",
-     "Deepti Sharma",
-     "Renuka Singh",
-     "Nandani Sharma"
-    ],
-    "West Indies Women": [
-     "Deandra Dottin",
-     "Shemaine Campbelle",
-     "Qiana Joseph",
-     "Jahzara Claxton",
-     "Aaliyah Alleyne",
-     "Chinelle Henry (c)",
-     "Jannillea Glasgow",
-     "Zaida James",
-     "Shawnisha Hector",
-     "Afy Fletcher",
-     "Hayley Matthews",
-     "Mandy Mangru",
-     "Ashmini Munisar",
-     "Karishma Ramharack",
-     "Stafanie Taylor"
-    ]
-   },
-   "innings": [
-    {
-     "t": "India Women",
-     "total": "179/8 (20.0 ov)",
-     "bat": [
-      [
-       "Shafali Verma",
-       29,
-       13,
-       "c"
-      ],
-      [
-       "Smriti Mandhana",
-       39,
-       23,
-       "c"
-      ],
-      [
-       "Jemimah Rodrigues",
-       7,
-       7,
-       "c"
-      ],
-      [
-       "Yastika Bhatia",
-       36,
-       26,
-       "retired out"
-      ],
-      [
-       "Bharti Fulmali",
-       56,
-       40,
-       "not out"
-      ],
-      [
-       "Richa Ghosh",
-       0,
-       1,
-       "c"
-      ],
-      [
-       "Radha Yadav",
-       1,
-       2,
-       "c"
-      ],
-      [
-       "Shreyanka Patil",
-       2,
-       5,
-       "c"
-      ],
-      [
-       "Kranti Gaud",
-       4,
-       2,
-       "b"
-      ],
-      [
-       "Shree Charani",
-       2,
-       2,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Arundhati Reddy",
-      "Harmanpreet Kaur",
-      "Deepti Sharma",
-      "Renuka Singh",
-      "Nandani Sharma"
-     ],
-     "bowl": [
-      [
-       "Deandra Dottin",
-       "2",
-       19,
-       1
-      ],
-      [
-       "Qiana Joseph",
-       "2",
-       21,
-       0
-      ],
-      [
-       "Jahzara Claxton",
-       "2",
-       19,
-       0
-      ],
-      [
-       "Aaliyah Alleyne",
-       "2",
-       17,
-       1
-      ],
-      [
-       "Chinelle Henry",
-       "2",
-       21,
-       0
-      ],
-      [
-       "Zaida James",
-       "1",
-       13,
-       0
-      ],
-      [
-       "Afy Fletcher",
-       "4",
-       23,
-       4
-      ],
-      [
-       "Ashmini Munisar",
-       "2",
-       14,
-       0
-      ],
-      [
-       "Karishma Ramharack",
-       "3",
-       32,
-       1
-      ]
-     ]
-    },
-    {
-     "t": "West Indies Women",
-     "total": "153/8 (20.0 ov)",
-     "bat": [
-      [
-       "Deandra Dottin",
-       49,
-       44,
-       "lbw"
-      ],
-      [
-       "Shemaine Campbelle",
-       25,
-       22,
-       "retired out"
-      ],
-      [
-       "Qiana Joseph",
-       5,
-       4,
-       "b"
-      ],
-      [
-       "Jahzara Claxton",
-       6,
-       4,
-       "c"
-      ],
-      [
-       "Aaliyah Alleyne",
-       13,
-       7,
-       "c"
-      ],
-      [
-       "Chinelle Henry",
-       1,
-       2,
-       "c"
-      ],
-      [
-       "Jannillea Glasgow",
-       19,
-       18,
-       "c"
-      ],
-      [
-       "Zaida James",
-       1,
-       2,
-       "b"
-      ],
-      [
-       "Shawnisha Hector",
-       19,
-       11,
-       "not out"
-      ],
-      [
-       "Afy Fletcher",
-       7,
-       6,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Hayley Matthews",
-      "Mandy Mangru",
-      "Ashmini Munisar",
-      "Karishma Ramharack",
-      "Stafanie Taylor"
-     ],
-     "bowl": [
-      [
-       "Shafali Verma",
-       "2",
-       9,
-       0
-      ],
-      [
-       "Radha Yadav",
-       "4",
-       25,
-       3
-      ],
-      [
-       "Shreyanka Patil",
-       "4",
-       36,
-       4
-      ],
-      [
-       "Kranti Gaud",
-       "4",
-       43,
-       0
-      ],
-      [
-       "Shree Charani",
-       "2",
-       9,
-       0
-      ],
-      [
-       "Renuka Singh",
-       "4",
-       30,
-       0
-      ]
-     ]
-    }
-   ]
+   "india": "won"
   },
   {
    "id": "espn_1527153",
@@ -5864,227 +5586,6 @@
    ]
   },
   {
-   "id": "espn_1539436",
-   "eventId": "1539436",
-   "date": "2026-11-01T07:00Z",
-   "gender": "men",
-   "format": "T20I",
-   "series": "India tour of New Zealand 2026/27",
-   "seriesId": "24469",
-   "matchNo": "5th T20I",
-   "venue": "Seddon Park, Hamilton",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "New Zealand",
-     "abbr": "NZ",
-     "score": "195/3 (18/20 ov, target 192)",
-     "winner": true
-    },
-    {
-     "name": "India",
-     "abbr": "IND",
-     "score": "191/8",
-     "winner": false
-    }
-   ],
-   "result": "New Zealand won by 7 wkts (12b rem)",
-   "india": "lost",
-   "innings": [
-    {
-     "t": "India",
-     "total": "191/8 (20.0 ov)",
-     "bat": [
-      [
-       "Sanju Samson",
-       4,
-       10,
-       "c"
-      ],
-      [
-       "Abhishek Sharma",
-       1,
-       2,
-       "c"
-      ],
-      [
-       "Ishan Kishan",
-       61,
-       32,
-       "c"
-      ],
-      [
-       "Shreyas Iyer",
-       50,
-       23,
-       "c"
-      ],
-      [
-       "Tilak Varma",
-       6,
-       8,
-       "c"
-      ],
-      [
-       "Naman Dhir",
-       33,
-       23,
-       "c"
-      ],
-      [
-       "Nitish Kumar Reddy",
-       22,
-       17,
-       "c"
-      ],
-      [
-       "Bhuvneshwar Kumar",
-       6,
-       4,
-       "c"
-      ],
-      [
-       "Prince Yadav",
-       0,
-       1,
-       "not out"
-      ],
-      [
-       "Arshdeep Singh",
-       1,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Varun Chakravarthy"
-     ],
-     "bowl": [
-      [
-       "Michael Bracewell",
-       "2",
-       38,
-       0
-      ],
-      [
-       "Mitchell Santner",
-       "4",
-       39,
-       0
-      ],
-      [
-       "Nathan Smith",
-       "3",
-       28,
-       2
-      ],
-      [
-       "Adam Milne",
-       "4",
-       19,
-       4
-      ],
-      [
-       "Jacob Duffy",
-       "3",
-       27,
-       0
-      ],
-      [
-       "Blair Tickner",
-       "4",
-       38,
-       2
-      ]
-     ]
-    },
-    {
-     "t": "New Zealand",
-     "total": "195/3 (18.0 ov)",
-     "bat": [
-      [
-       "Tim Seifert",
-       93,
-       50,
-       "b"
-      ],
-      [
-       "Finn Allen",
-       2,
-       3,
-       "c"
-      ],
-      [
-       "Daryl Mitchell",
-       29,
-       16,
-       "c"
-      ],
-      [
-       "Glenn Phillips",
-       65,
-       38,
-       "not out"
-      ],
-      [
-       "Bevon Jacobs",
-       1,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Michael Bracewell",
-      "Mitchell Santner",
-      "Nathan Smith",
-      "Adam Milne",
-      "Jacob Duffy",
-      "Blair Tickner"
-     ],
-     "bowl": [
-      [
-       "Abhishek Sharma",
-       "1",
-       13,
-       0
-      ],
-      [
-       "Nitish Kumar Reddy",
-       "2",
-       19,
-       1
-      ],
-      [
-       "Bhuvneshwar Kumar",
-       "4",
-       41,
-       0
-      ],
-      [
-       "Prince Yadav",
-       "3",
-       35,
-       0
-      ],
-      [
-       "Arshdeep Singh",
-       "4",
-       40,
-       1
-      ],
-      [
-       "Varun Chakravarthy",
-       "4",
-       45,
-       1
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "id": "espn_1539437",
    "eventId": "1539437",
    "date": "2026-11-04T02:00Z",
@@ -9046,25 +8547,26 @@
    "seriesId": "24286",
    "matchNo": "3rd ODI",
    "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
    "teams": [
     {
      "name": "India",
      "abbr": "IND",
-     "score": "",
-     "winner": false
+     "score": "314/1 (47.2/50 ov, target 312)",
+     "winner": true
     },
     {
      "name": "Sri Lanka",
      "abbr": "SL",
-     "score": "",
+     "score": "311/5",
      "winner": false
     }
    ],
-   "result": "India won toss & fielded",
-   "india": "",
+   "result": "India won by 9 wkts (16b rem)",
+   "india": "won",
+   "seriesNote": "India won the 3-match series 2-1",
    "xi": {
     "India": [
      "Rohit Sharma",
@@ -9092,7 +8594,179 @@
      "Asitha Fernando",
      "Dilshan Madushanka"
     ]
-   }
+   },
+   "innings": [
+    {
+     "t": "Sri Lanka",
+     "total": "311/5 (50.0 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       63,
+       72,
+       "c"
+      ],
+      [
+       "Kamindu Mendis",
+       20,
+       22,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       108,
+       113,
+       "c"
+      ],
+      [
+       "Pavan Rathnayake",
+       0,
+       3,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       14,
+       23,
+       "b"
+      ],
+      [
+       "Dasun Shanaka",
+       79,
+       61,
+       "not out"
+      ],
+      [
+       "Wanindu Hasaranga",
+       12,
+       7,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Dunith Wellalage",
+      "Dushmantha Chameera",
+      "Asitha Fernando",
+      "Dilshan Madushanka"
+     ],
+     "bowl": [
+      [
+       "Ravindra Jadeja",
+       "10",
+       30,
+       1
+      ],
+      [
+       "Nitish Kumar Reddy",
+       "2",
+       18,
+       1
+      ],
+      [
+       "Washington Sundar",
+       "9",
+       46,
+       1
+      ],
+      [
+       "Gurnoor Brar",
+       "9",
+       61,
+       0
+      ],
+      [
+       "Mohammed Siraj",
+       "10",
+       87,
+       0
+      ],
+      [
+       "Jasprit Bumrah",
+       "10",
+       63,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "314/1 (47.2 ov)",
+     "bat": [
+      [
+       "Rohit Sharma",
+       25,
+       16,
+       "c"
+      ],
+      [
+       "Shubman Gill",
+       172,
+       157,
+       "not out"
+      ],
+      [
+       "Virat Kohli",
+       107,
+       111,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Ishan Kishan",
+      "KL Rahul",
+      "Ravindra Jadeja",
+      "Nitish Kumar Reddy",
+      "Washington Sundar",
+      "Gurnoor Brar",
+      "Mohammed Siraj",
+      "Jasprit Bumrah"
+     ],
+     "bowl": [
+      [
+       "Janith Liyanage",
+       "4",
+       30,
+       0
+      ],
+      [
+       "Dasun Shanaka",
+       "3",
+       14,
+       0
+      ],
+      [
+       "Wanindu Hasaranga",
+       "10",
+       64,
+       0
+      ],
+      [
+       "Dunith Wellalage",
+       "10",
+       62,
+       0
+      ],
+      [
+       "Dushmantha Chameera",
+       "8.2",
+       42,
+       0
+      ],
+      [
+       "Asitha Fernando",
+       "7",
+       54,
+       1
+      ],
+      [
+       "Dilshan Madushanka",
+       "5",
+       40,
+       0
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1543894",
@@ -9104,25 +8778,260 @@
    "seriesId": "24559",
    "matchNo": "2nd ODI",
    "venue": "Newlands, Cape Town",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "in",
+   "statusDetail": "Live",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "",
+     "score": "203/8 (38.3/50 ov, target 367)",
      "winner": false
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "",
+     "score": "366/5",
      "winner": false
     }
    ],
-   "result": "Starts at 14:00 local time",
-   "india": ""
+   "result": "SA Women require 164 runs",
+   "india": "",
+   "xi": {
+    "South Africa Women": [
+     "Laura Wolvaardt (c)",
+     "Tazmin Brits",
+     "Anneke Bosch",
+     "Sune Luus",
+     "Marizanne Kapp",
+     "Sinalo Jafta",
+     "Annerie Dercksen",
+     "Nadine de Klerk",
+     "Caitlin Wyngaard",
+     "Ayabonga Khaka",
+     "Nonkululeko Mlaba"
+    ],
+    "India Women": [
+     "Pratika Rawal",
+     "Smriti Mandhana (c)",
+     "Shafali Verma",
+     "Harmanpreet Kaur",
+     "Jemimah Rodrigues",
+     "Richa Ghosh",
+     "Deepti Sharma",
+     "Prema Rawat",
+     "Sayali Satghare",
+     "Shree Charani",
+     "Kranti Gaud"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India Women",
+     "total": "366/5 (50.0 ov)",
+     "bat": [
+      [
+       "Pratika Rawal",
+       24,
+       41,
+       "c"
+      ],
+      [
+       "Smriti Mandhana",
+       66,
+       46,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       75,
+       56,
+       "b"
+      ],
+      [
+       "Harmanpreet Kaur",
+       98,
+       98,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       9,
+       11,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       79,
+       47,
+       "not out"
+      ],
+      [
+       "Deepti Sharma",
+       1,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Prema Rawat",
+      "Sayali Satghare",
+      "Shree Charani",
+      "Kranti Gaud"
+     ],
+     "bowl": [
+      [
+       "Sune Luus",
+       "3",
+       23,
+       0
+      ],
+      [
+       "Marizanne Kapp",
+       "9",
+       67,
+       1
+      ],
+      [
+       "Annerie Dercksen",
+       "6",
+       47,
+       0
+      ],
+      [
+       "Nadine de Klerk",
+       "7",
+       55,
+       0
+      ],
+      [
+       "Caitlin Wyngaard",
+       "8",
+       58,
+       1
+      ],
+      [
+       "Ayabonga Khaka",
+       "7",
+       62,
+       0
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "10",
+       54,
+       3
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "203/8 (38.3 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       0,
+       1,
+       "st"
+      ],
+      [
+       "Tazmin Brits",
+       9,
+       10,
+       "b"
+      ],
+      [
+       "Anneke Bosch",
+       10,
+       16,
+       "b"
+      ],
+      [
+       "Sune Luus",
+       33,
+       51,
+       "b"
+      ],
+      [
+       "Marizanne Kapp",
+       21,
+       19,
+       "lbw"
+      ],
+      [
+       "Sinalo Jafta",
+       22,
+       15,
+       "c"
+      ],
+      [
+       "Annerie Dercksen",
+       43,
+       48,
+       "c"
+      ],
+      [
+       "Nadine de Klerk",
+       37,
+       48,
+       "not out"
+      ],
+      [
+       "Caitlin Wyngaard",
+       6,
+       8,
+       "run out"
+      ],
+      [
+       "Ayabonga Khaka",
+       14,
+       15,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Nonkululeko Mlaba"
+     ],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "2",
+       10,
+       1
+      ],
+      [
+       "Deepti Sharma",
+       "5",
+       26,
+       0
+      ],
+      [
+       "Prema Rawat",
+       "9",
+       35,
+       1
+      ],
+      [
+       "Sayali Satghare",
+       "9.4",
+       42,
+       4
+      ],
+      [
+       "Shree Charani",
+       "6",
+       45,
+       0
+      ],
+      [
+       "Kranti Gaud",
+       "7",
+       41,
+       1
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1543895",
@@ -9869,7 +9778,7 @@
       "no": "1",
       "name": "India",
       "team": "India",
-      "rating": "115"
+      "rating": "116"
      },
      {
       "no": "2",
@@ -9897,15 +9806,15 @@
      },
      {
       "no": "6",
-      "name": "Sri Lanka",
-      "team": "Sri Lanka",
+      "name": "England",
+      "team": "England",
       "rating": "95"
      },
      {
       "no": "7",
-      "name": "England",
-      "team": "England",
-      "rating": "95"
+      "name": "Sri Lanka",
+      "team": "Sri Lanka",
+      "rating": "94"
      },
      {
       "no": "8",
@@ -10632,70 +10541,70 @@
    "more": 15,
    "matches": [
     {
-     "date": "2026-12-19T03:15Z",
+     "date": "2026-12-21T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
-     "venue": "Taurian World School Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Bengal",
-       "score": "442/4 (50 ov)"
-      },
-      {
-       "name": "Odisha",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
-     "venue": "JSCA Oval Ground, Ranchi",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "JSCA International Stadium Complex, Ranchi",
      "teams": [
       {
        "name": "Karnataka",
        "score": ""
       },
       {
-       "name": "Assam",
-       "score": "326/9 (50 ov)"
+       "name": "Keralam",
+       "score": ""
       }
      ]
     },
     {
-     "date": "2026-12-19T03:15Z",
+     "date": "2026-12-21T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
-     "venue": "JSCA International Stadium Complex, Ranchi",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Usha Martin Ground, Ranchi",
      "teams": [
       {
        "name": "Puducherry",
-       "score": "53/2 (9.3/50 ov, target 360)"
+       "score": ""
       },
       {
-       "name": "Uttar Pradesh",
-       "score": "359/5"
+       "name": "Bengal",
+       "score": ""
       }
      ]
     },
     {
-     "date": "2026-12-19T03:15Z",
+     "date": "2026-12-21T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
-     "venue": "Usha Martin Ground, Ranchi",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Taurian World School Ground, Ranchi",
      "teams": [
       {
        "name": "Tripura",
        "score": ""
       },
       {
-       "name": "Keralam",
-       "score": "237/8 (50 ov)"
+       "name": "Assam",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "JSCA Oval Ground, Ranchi",
+     "teams": [
+      {
+       "name": "Uttar Pradesh",
+       "score": ""
+      },
+      {
+       "name": "Odisha",
+       "score": ""
       }
      ]
     }
