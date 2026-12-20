@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:39:54Z",
+ "updated": "2026-12-20T00:01:01Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -9818,35 +9818,6 @@
    ],
    "result": "IND Women won by 130 runs",
    "india": "won",
-   "seriesNote": "India Women led the 3-match series 2-0",
-   "xi": {
-    "South Africa Women": [
-     "Laura Wolvaardt (c)",
-     "Tazmin Brits",
-     "Anneke Bosch",
-     "Sune Luus",
-     "Marizanne Kapp",
-     "Sinalo Jafta",
-     "Annerie Dercksen",
-     "Nadine de Klerk",
-     "Caitlin Wyngaard",
-     "Ayabonga Khaka",
-     "Nonkululeko Mlaba"
-    ],
-    "India Women": [
-     "Pratika Rawal",
-     "Smriti Mandhana (c)",
-     "Shafali Verma",
-     "Harmanpreet Kaur",
-     "Jemimah Rodrigues",
-     "Richa Ghosh",
-     "Deepti Sharma",
-     "Prema Rawat",
-     "Sayali Satghare",
-     "Shree Charani",
-     "Kranti Gaud"
-    ]
-   },
    "innings": [
     {
      "t": "India Women",
