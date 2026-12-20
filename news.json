@@ -1,18 +1,18 @@
 {
  "headlines": [
   {
-   "t": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
-   "u": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
-   "d": "Sat, 19 Dec 2026"
-  },
-  {
    "t": "Gill and Kohli hit tons as India sew up series",
    "u": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
-   "d": "Sat, 19 Dec 2026"
+   "d": "Sun, 20 Dec 2026"
   },
   {
    "t": "Kohli: 'I got into a template where I just wanted to rotate strike'",
    "u": "https://www.cricinfo.com/ci/content/story/1567721.html?ex_cid=OTC-RSS",
+   "d": "Sun, 20 Dec 2026"
+  },
+  {
+   "t": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+   "u": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
    "d": "Sat, 19 Dec 2026"
   },
   {
@@ -57,6 +57,14 @@
    "handle": "@cricbuzz",
    "videos": [
     {
+     "yt": "D4ib2IIp91Q",
+     "t": "Gill\u2019s flurry of runs will take captaincy pressure off him: Ajinkya Rahane"
+    },
+    {
+     "yt": "P-amO_u3-0k",
+     "t": "88 done - Can Virat Kohli score 100 centuries?"
+    },
+    {
      "yt": "NsLgNwWnZVA",
      "t": "Kohli can ace chases even with eyes closed: Ajinkya Rahane"
     },
@@ -71,14 +79,6 @@
     {
      "yt": "nr29sqosG9E",
      "t": "What makes Bailapudi Yeswanth a rare spinner? Rayudu & Joy explain"
-    },
-    {
-     "yt": "-AuKA7IPk9g",
-     "t": "IPL\u2019s most expensive uncapped buy! Who is Siddharth Joon?"
-    },
-    {
-     "yt": "WhusvL7tr-M",
-     "t": "Rohit\u2019s blistering 179 is a testament to years of mastery: Manoj Tiwary"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T00:02:18Z"
+ "updated": "2026-12-20T04:50:16Z"
 }
