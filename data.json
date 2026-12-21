@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:30:22Z",
+ "updated": "2026-12-21T23:47:31Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11538,70 +11538,70 @@
    "more": 15,
    "matches": [
     {
-     "date": "2026-12-21T03:15Z",
+     "date": "2026-12-24T03:15Z",
      "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "JSCA International Stadium Complex, Ranchi",
-     "teams": [
-      {
-       "name": "Karnataka",
-       "score": "225/4 (47.2/50 ov, target 222)"
-      },
-      {
-       "name": "Keralam",
-       "score": "221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "Usha Martin Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Puducherry",
-       "score": "286/4 (46.4/50 ov, target 286)"
-      },
-      {
-       "name": "Bengal",
-       "score": "285/8"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "Taurian World School Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Tripura",
-       "score": "284/7 (50 ov, target 288)"
-      },
-      {
-       "name": "Assam",
-       "score": "287/9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
+     "state": "pre",
+     "detail": "Scheduled",
      "venue": "JSCA Oval Ground, Ranchi",
      "teams": [
       {
-       "name": "Uttar Pradesh",
-       "score": "350/6 (48.4/50 ov, target 345)"
+       "name": "Bengal",
+       "score": ""
+      },
+      {
+       "name": "Keralam",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Taurian World School Ground, Ranchi",
+     "teams": [
+      {
+       "name": "Karnataka",
+       "score": ""
+      },
+      {
+       "name": "Puducherry",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "JSCA International Stadium Complex, Ranchi",
+     "teams": [
+      {
+       "name": "Tripura",
+       "score": ""
       },
       {
        "name": "Odisha",
-       "score": "344"
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Usha Martin Ground, Ranchi",
+     "teams": [
+      {
+       "name": "Uttar Pradesh",
+       "score": ""
+      },
+      {
+       "name": "Assam",
+       "score": ""
       }
      ]
     }
