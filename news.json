@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "Hamstring injury sidelines Shardul Thakur from Vijay Hazare Trophy",
+   "u": "https://www.cricinfo.com/ci/content/story/1567873.html?ex_cid=OTC-RSS",
+   "d": "Mon, 21 Dec 2026"
+  },
+  {
    "t": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
    "u": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
    "d": "Sun, 20 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
    "u": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
    "d": "Wed, 16 Dec 2026"
-  },
-  {
-   "t": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-   "u": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
-   "d": "Wed, 16 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "_ArjqKpQVpk",
+     "t": "Preview: India vs Sri Lanka, T20I series"
+    },
     {
      "yt": "CZ0Kn_rhd8I",
      "t": "How prepared are India for ODI World Cup 2027? Rahane & Mohit answer"
@@ -75,10 +79,6 @@
     {
      "yt": "iaWG3dNWdMg",
      "t": "Preview: India vs Sri Lanka, 3rd ODI"
-    },
-    {
-     "yt": "VLDKKqHGukc",
-     "t": "High time overseas stars stop taking IPL for granted: Ajinkya Rahane"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T01:37:36Z"
+ "updated": "2026-12-21T07:52:42Z"
 }
