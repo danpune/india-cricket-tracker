@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:48:13Z",
+ "updated": "2026-12-21T01:36:22Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11191,18 +11191,18 @@
       "no": "7",
       "name": "Pakistan",
       "team": "Pakistan",
-      "rating": "73"
+      "rating": "75"
      },
      {
       "no": "8",
-      "name": "West Indies",
-      "team": "West Indies",
-      "rating": "72"
+      "name": "Bangladesh",
+      "team": "Bangladesh",
+      "rating": "71"
      },
      {
       "no": "9",
-      "name": "Bangladesh",
-      "team": "Bangladesh",
+      "name": "West Indies",
+      "team": "West Indies",
       "rating": "71"
      },
      {
@@ -11833,7 +11833,148 @@
      ]
     }
    ],
-   "groups": []
+   "groups": [
+    {
+     "name": "Group A",
+     "rows": [
+      {
+       "team": "Australia",
+       "abbr": "AUS",
+       "p": "2",
+       "w": "2",
+       "l": "0",
+       "nr": "0",
+       "pts": "4",
+       "nrr": "5.5"
+      },
+      {
+       "team": "Hong Kong",
+       "abbr": "HKG",
+       "p": "2",
+       "w": "1",
+       "l": "1",
+       "nr": "0",
+       "pts": "2",
+       "nrr": "2.75"
+      },
+      {
+       "team": "England",
+       "abbr": "ENG",
+       "p": "2",
+       "w": "0",
+       "l": "2",
+       "nr": "0",
+       "pts": "0",
+       "nrr": "-8.25"
+      }
+     ]
+    },
+    {
+     "name": "Group B",
+     "rows": [
+      {
+       "team": "Scotland",
+       "abbr": "SCOT",
+       "p": "2",
+       "w": "2",
+       "l": "0",
+       "nr": "0",
+       "pts": "4",
+       "nrr": "2.417"
+      },
+      {
+       "team": "Sri Lanka",
+       "abbr": "SL",
+       "p": "2",
+       "w": "1",
+       "l": "1",
+       "nr": "0",
+       "pts": "2",
+       "nrr": "-0.789"
+      },
+      {
+       "team": "Bangladesh",
+       "abbr": "BAN",
+       "p": "2",
+       "w": "0",
+       "l": "2",
+       "nr": "0",
+       "pts": "0",
+       "nrr": "-1.525"
+      }
+     ]
+    },
+    {
+     "name": "Group C",
+     "rows": [
+      {
+       "team": "United Arab Emirates",
+       "abbr": "UAE",
+       "p": "2",
+       "w": "2",
+       "l": "0",
+       "nr": "0",
+       "pts": "4",
+       "nrr": "3.269"
+      },
+      {
+       "team": "Pakistan",
+       "abbr": "PAK",
+       "p": "2",
+       "w": "1",
+       "l": "1",
+       "nr": "0",
+       "pts": "2",
+       "nrr": "3.617"
+      },
+      {
+       "team": "India",
+       "abbr": "IND",
+       "p": "2",
+       "w": "0",
+       "l": "2",
+       "nr": "0",
+       "pts": "0",
+       "nrr": "-7.854"
+      }
+     ]
+    },
+    {
+     "name": "Group D",
+     "rows": [
+      {
+       "team": "Afghanistan",
+       "abbr": "AFG",
+       "p": "2",
+       "w": "2",
+       "l": "0",
+       "nr": "0",
+       "pts": "4",
+       "nrr": "1.995"
+      },
+      {
+       "team": "Oman",
+       "abbr": "OMA",
+       "p": "2",
+       "w": "1",
+       "l": "1",
+       "nr": "0",
+       "pts": "2",
+       "nrr": "2.77"
+      },
+      {
+       "team": "South Africa",
+       "abbr": "SA",
+       "p": "2",
+       "w": "0",
+       "l": "2",
+       "nr": "0",
+       "pts": "0",
+       "nrr": "-4.5"
+      }
+     ]
+    }
+   ]
   },
   "women": {
    "name": "Asian Games Women's Cricket Competition",
