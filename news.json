@@ -1,6 +1,16 @@
 {
  "headlines": [
   {
+   "t": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+   "u": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
+   "d": "Tue, 22 Dec 2026"
+  },
+  {
+   "t": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+   "u": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
+   "d": "Tue, 22 Dec 2026"
+  },
+  {
    "t": "Kishan in line to lead India in ODI series against Zimbabwe",
    "u": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
    "d": "Tue, 22 Dec 2026"
@@ -39,16 +49,6 @@
    "t": "India opt to bat in Cape Town's first women's ODI in 17 years",
    "u": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
    "d": "Sat, 19 Dec 2026"
-  },
-  {
-   "t": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis",
-   "u": "https://www.cricinfo.com/ci/content/story/1567650.html?ex_cid=OTC-RSS",
-   "d": "Sat, 19 Dec 2026"
-  },
-  {
-   "t": "Sri Lanka seek a slice of history in Ahmedabad decider",
-   "u": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
-   "d": "Fri, 18 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "-FMYWtu4_fo",
+     "t": "Feel for Sanju Samson but how do you keep Vaibhav out: Harsha Bhogle"
+    },
     {
      "yt": "_dJKu-htvBM",
      "t": "Exclusive: New ownership, renewed vision for IPL 2027 - RCB enters New Era!"
@@ -75,10 +79,6 @@
     {
      "yt": "P-amO_u3-0k",
      "t": "88 done - Can Virat Kohli score 100 centuries?"
-    },
-    {
-     "yt": "NsLgNwWnZVA",
-     "t": "Kohli can ace chases even with eyes closed: Ajinkya Rahane"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T11:57:14Z"
+ "updated": "2026-12-22T18:44:18Z"
 }

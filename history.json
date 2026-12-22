@@ -42844,6 +42844,469 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1529238",
+   "date": "2026-12-22",
+   "gender": "men",
+   "format": "T20I",
+   "series": "Sri Lanka tour of India 2026/27",
+   "matchNo": "1st T20I",
+   "venue": "Niranjan Shah Stadium, Rajkot",
+   "city": "",
+   "teams": [
+    {
+     "name": "India",
+     "score": "169/5 (16.3/20 ov, target 169)"
+    },
+    {
+     "name": "Sri Lanka",
+     "score": "168/8"
+    }
+   ],
+   "result": "India won by 5 wkts (21b rem)",
+   "india": "won",
+   "innings": [
+    {
+     "t": "Sri Lanka",
+     "total": "168/8 (20.0 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       1,
+       5,
+       "c"
+      ],
+      [
+       "Lahiru Udara",
+       45,
+       34,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       0,
+       2,
+       "c"
+      ],
+      [
+       "Kamindu Mendis",
+       58,
+       26,
+       "b"
+      ],
+      [
+       "Dasun Shanaka",
+       9,
+       11,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       27,
+       17,
+       "c"
+      ],
+      [
+       "Chamindu Wickramasinghe",
+       10,
+       14,
+       "c"
+      ],
+      [
+       "Tharindu Ratnayake",
+       15,
+       11,
+       "run out"
+      ],
+      [
+       "Maheesh Theekshana",
+       0,
+       0,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Eshan Malinga",
+      "Nuwan Thushara"
+     ],
+     "bowl": [
+      [
+       "Abhishek Sharma",
+       "2",
+       13,
+       0
+      ],
+      [
+       "Naman Dhir",
+       "1",
+       15,
+       1
+      ],
+      [
+       "Shivam Dube",
+       "1",
+       17,
+       0
+      ],
+      [
+       "Axar Patel",
+       "4",
+       26,
+       4
+      ],
+      [
+       "Prince Yadav",
+       "4",
+       44,
+       1
+      ],
+      [
+       "Arshdeep Singh",
+       "4",
+       30,
+       0
+      ],
+      [
+       "Varun Chakravarthy",
+       "4",
+       20,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "169/5 (16.3 ov)",
+     "bat": [
+      [
+       "Vaibhav Sooryavanshi",
+       23,
+       9,
+       "c"
+      ],
+      [
+       "Abhishek Sharma",
+       48,
+       19,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       41,
+       22,
+       "c"
+      ],
+      [
+       "Shreyas Iyer",
+       2,
+       3,
+       "c"
+      ],
+      [
+       "Tilak Varma",
+       21,
+       22,
+       "c"
+      ],
+      [
+       "Naman Dhir",
+       28,
+       19,
+       "not out"
+      ],
+      [
+       "Shivam Dube",
+       2,
+       5,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Axar Patel",
+      "Prince Yadav",
+      "Arshdeep Singh",
+      "Varun Chakravarthy"
+     ],
+     "bowl": [
+      [
+       "Kamindu Mendis",
+       "0.3",
+       11,
+       0
+      ],
+      [
+       "Dasun Shanaka",
+       "1",
+       5,
+       1
+      ],
+      [
+       "Tharindu Ratnayake",
+       "4",
+       36,
+       2
+      ],
+      [
+       "Maheesh Theekshana",
+       "4",
+       50,
+       1
+      ],
+      [
+       "Eshan Malinga",
+       "3",
+       36,
+       1
+      ],
+      [
+       "Nuwan Thushara",
+       "4",
+       31,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "espn_1543895",
+   "date": "2026-12-22",
+   "gender": "women",
+   "format": "ODI",
+   "series": "India Women tour of South Africa 2026/27",
+   "matchNo": "3rd ODI",
+   "venue": "Mangaung Oval, Bloemfontein",
+   "city": "",
+   "teams": [
+    {
+     "name": "South Africa Women",
+     "score": "224 (38.3/50 ov, target 379)"
+    },
+    {
+     "name": "India Women",
+     "score": "378/5"
+    }
+   ],
+   "result": "IND Women won by 154 runs",
+   "india": "won",
+   "innings": [
+    {
+     "t": "India Women",
+     "total": "378/5 (50.0 ov)",
+     "bat": [
+      [
+       "Pratika Rawal",
+       8,
+       15,
+       "b"
+      ],
+      [
+       "Smriti Mandhana",
+       137,
+       117,
+       "b"
+      ],
+      [
+       "Shafali Verma",
+       131,
+       119,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       9,
+       10,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       7,
+       4,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       37,
+       19,
+       "not out"
+      ],
+      [
+       "Deepti Sharma",
+       27,
+       16,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Prema Rawat",
+      "Sayali Satghare",
+      "Jintimani Kalita",
+      "Shree Charani"
+     ],
+     "bowl": [
+      [
+       "Anneke Bosch",
+       "4",
+       30,
+       0
+      ],
+      [
+       "Sune Luus",
+       "4",
+       26,
+       0
+      ],
+      [
+       "Marizanne Kapp",
+       "8",
+       46,
+       2
+      ],
+      [
+       "Annerie Dercksen",
+       "4",
+       35,
+       0
+      ],
+      [
+       "Nadine de Klerk",
+       "4",
+       32,
+       0
+      ],
+      [
+       "Ayabonga Khaka",
+       "10",
+       57,
+       0
+      ],
+      [
+       "Tumi Sekhukhune",
+       "6",
+       54,
+       1
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "10",
+       93,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "224 (38.3 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       8,
+       9,
+       "c"
+      ],
+      [
+       "Alexandra Candler",
+       37,
+       39,
+       "c"
+      ],
+      [
+       "Anneke Bosch",
+       65,
+       76,
+       "c"
+      ],
+      [
+       "Sune Luus",
+       12,
+       13,
+       "b"
+      ],
+      [
+       "Marizanne Kapp",
+       37,
+       32,
+       "b"
+      ],
+      [
+       "Annerie Dercksen",
+       7,
+       11,
+       "c"
+      ],
+      [
+       "Yasmeen Khan",
+       28,
+       28,
+       "b"
+      ],
+      [
+       "Nadine de Klerk",
+       8,
+       11,
+       "not out"
+      ],
+      [
+       "Ayabonga Khaka",
+       5,
+       8,
+       "run out"
+      ],
+      [
+       "Tumi Sekhukhune",
+       1,
+       4,
+       "run out"
+      ],
+      [
+       "Nonkululeko Mlaba",
+       6,
+       2,
+       "b"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "6.3",
+       31,
+       4
+      ],
+      [
+       "Deepti Sharma",
+       "8",
+       33,
+       1
+      ],
+      [
+       "Prema Rawat",
+       "7",
+       44,
+       1
+      ],
+      [
+       "Sayali Satghare",
+       "6",
+       40,
+       0
+      ],
+      [
+       "Jintimani Kalita",
+       "4",
+       27,
+       1
+      ],
+      [
+       "Shree Charani",
+       "7",
+       43,
+       1
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
