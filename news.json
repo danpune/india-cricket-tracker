@@ -1,9 +1,14 @@
 {
  "headlines": [
   {
+   "t": "Kishan in line to lead India in ODI series against Zimbabwe",
+   "u": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+   "d": "Tue, 22 Dec 2026"
+  },
+  {
    "t": "India and Sri Lanka meet in Rajkot mismatch",
    "u": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
-   "d": "Mon, 21 Dec 2026"
+   "d": "Tue, 22 Dec 2026"
   },
   {
    "t": "Hamstring injury sidelines Shardul Thakur from Vijay Hazare Trophy",
@@ -44,11 +49,6 @@
    "t": "Sri Lanka seek a slice of history in Ahmedabad decider",
    "u": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
    "d": "Fri, 18 Dec 2026"
-  },
-  {
-   "t": "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'",
-   "u": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
-   "d": "Thu, 17 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "_dJKu-htvBM",
+     "t": "Exclusive: New ownership, renewed vision for IPL 2027 - RCB enters New Era!"
+    },
     {
      "yt": "_ArjqKpQVpk",
      "t": "Preview: India vs Sri Lanka, T20I series"
@@ -75,10 +79,6 @@
     {
      "yt": "NsLgNwWnZVA",
      "t": "Kohli can ace chases even with eyes closed: Ajinkya Rahane"
-    },
-    {
-     "yt": "iaWG3dNWdMg",
-     "t": "Preview: India vs Sri Lanka, 3rd ODI"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T04:23:24Z"
+ "updated": "2026-12-22T11:57:14Z"
 }

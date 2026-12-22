@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:22:19Z",
+ "updated": "2026-12-22T11:55:39Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -10057,8 +10057,36 @@
      "winner": false
     }
    ],
-   "result": "Starts at 14:00 local time",
-   "india": ""
+   "result": "IND Women won toss & batted",
+   "india": "",
+   "xi": {
+    "South Africa Women": [
+     "Laura Wolvaardt (c)",
+     "Alexandra Candler",
+     "Anneke Bosch",
+     "Sune Luus",
+     "Marizanne Kapp",
+     "Yasmeen Khan",
+     "Annerie Dercksen",
+     "Nadine de Klerk",
+     "Tumi Sekhukhune",
+     "Ayabonga Khaka",
+     "Nonkululeko Mlaba"
+    ],
+    "India Women": [
+     "Smriti Mandhana (c)",
+     "Pratika Rawal",
+     "Shafali Verma",
+     "Harmanpreet Kaur",
+     "Jemimah Rodrigues",
+     "Deepti Sharma",
+     "Richa Ghosh",
+     "Prema Rawat",
+     "Sayali Satghare",
+     "Jintimani Kalita",
+     "Shree Charani"
+    ]
+   }
   },
   {
    "id": "espn_1529238",
@@ -11212,55 +11240,55 @@
       "rating": "45"
      }
     ],
-    "updated": "2026-11-02",
+    "updated": "2026-12-21",
     "bat": [
      {
       "no": "1",
-      "name": "Laura Wolvaardt",
-      "team": "South Africa",
-      "rating": "782"
+      "name": "Smriti Mandhana",
+      "team": "India",
+      "rating": "761"
      },
      {
       "no": "2",
-      "name": "Smriti Mandhana",
-      "team": "India",
-      "rating": "762"
+      "name": "Laura Wolvaardt",
+      "team": "South Africa",
+      "rating": "747"
      },
      {
       "no": "3",
-      "name": "Hayley Matthews",
-      "team": "West Indies",
-      "rating": "731"
+      "name": "Phoebe Litchfield",
+      "team": "Australia",
+      "rating": "742"
      },
      {
       "no": "4",
-      "name": "Beth Mooney",
-      "team": "Australia",
-      "rating": "723"
+      "name": "Hayley Matthews",
+      "team": "West Indies",
+      "rating": "710"
      },
      {
       "no": "5",
-      "name": "Phoebe Litchfield",
-      "team": "Australia",
-      "rating": "720"
+      "name": "Maddy Green",
+      "team": "New Zealand",
+      "rating": "709"
      },
      {
       "no": "6",
-      "name": "Ashleigh Gardner",
-      "team": "Australia",
-      "rating": "696"
+      "name": "Harmanpreet Kaur",
+      "team": "India",
+      "rating": "704"
      },
      {
       "no": "7",
-      "name": "Maddy Green",
-      "team": "New Zealand",
-      "rating": "685"
+      "name": "Beth Mooney",
+      "team": "Australia",
+      "rating": "699"
      },
      {
       "no": "8",
-      "name": "Harmanpreet Kaur",
-      "team": "India",
-      "rating": "676"
+      "name": "Ellyse Perry",
+      "team": "Australia",
+      "rating": "689"
      },
      {
       "no": "9",
@@ -11270,9 +11298,9 @@
      },
      {
       "no": "10",
-      "name": "Ellyse Perry",
+      "name": "Ashleigh Gardner",
       "team": "Australia",
-      "rating": "664"
+      "rating": "666"
      }
     ],
     "bowl": [
@@ -11280,7 +11308,7 @@
       "no": "1",
       "name": "Alana King",
       "team": "Australia",
-      "rating": "743"
+      "rating": "716"
      },
      {
       "no": "2",
@@ -11292,49 +11320,49 @@
       "no": "3",
       "name": "Ashleigh Gardner",
       "team": "Australia",
-      "rating": "692"
+      "rating": "686"
      },
      {
       "no": "4",
-      "name": "Megan Schutt",
-      "team": "Australia",
-      "rating": "673"
+      "name": "Marizanne Kapp",
+      "team": "South Africa",
+      "rating": "656"
      },
      {
       "no": "5",
       "name": "Annabel Sutherland",
       "team": "Australia",
-      "rating": "667"
+      "rating": "647"
      },
      {
       "no": "6",
-      "name": "Marizanne Kapp",
-      "team": "South Africa",
-      "rating": "650"
+      "name": "Hayley Matthews",
+      "team": "West Indies",
+      "rating": "646"
      },
      {
       "no": "7",
-      "name": "Hayley Matthews",
-      "team": "West Indies",
-      "rating": "639"
+      "name": "Megan Schutt",
+      "team": "Australia",
+      "rating": "641"
      },
      {
       "no": "8",
-      "name": "Deepti Sharma",
-      "team": "India",
-      "rating": "638"
+      "name": "Nashra Sundhu",
+      "team": "Pakistan",
+      "rating": "623"
      },
      {
       "no": "9",
-      "name": "Kim Garth",
-      "team": "Australia",
-      "rating": "619"
+      "name": "Deepti Sharma",
+      "team": "India",
+      "rating": "610"
      },
      {
       "no": "10",
-      "name": "Nashra Sundhu",
-      "team": "Pakistan",
-      "rating": "601"
+      "name": "Charlie Dean",
+      "team": "England",
+      "rating": "599"
      }
     ]
    },
@@ -11401,7 +11429,7 @@
       "rating": "192"
      }
     ],
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "bat": [
      {
       "no": "1",
@@ -11443,7 +11471,7 @@
       "no": "7",
       "name": "Amelia Kerr",
       "team": "New Zealand",
-      "rating": "693"
+      "rating": "685"
      },
      {
       "no": "8",
@@ -11491,15 +11519,15 @@
      },
      {
       "no": "5",
-      "name": "Lauren Bell",
-      "team": "England",
-      "rating": "712"
+      "name": "Bree Illing",
+      "team": "New Zealand",
+      "rating": "714"
      },
      {
       "no": "6",
-      "name": "Bree Illing",
-      "team": "New Zealand",
-      "rating": "710"
+      "name": "Lauren Bell",
+      "team": "England",
+      "rating": "712"
      },
      {
       "no": "7",
@@ -11509,20 +11537,20 @@
      },
      {
       "no": "8",
+      "name": "Jess Kerr",
+      "team": "New Zealand",
+      "rating": "694"
+     },
+     {
+      "no": "9",
       "name": "Kavisha Dilhari",
       "team": "Sri Lanka",
       "rating": "686"
      },
      {
-      "no": "9",
+      "no": "10",
       "name": "Georgia Wareham",
       "team": "Australia",
-      "rating": "683"
-     },
-     {
-      "no": "=",
-      "name": "Nonkululeko Mlaba",
-      "team": "South Africa",
       "rating": "683"
      }
     ]
