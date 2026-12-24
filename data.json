@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:28:19Z",
+ "updated": "2026-12-24T16:44:43Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -10519,25 +10519,259 @@
    "seriesId": "24286",
    "matchNo": "2nd T20I",
    "venue": "Barabati Stadium, Cuttack",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "in",
+   "statusDetail": "Live",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "India",
      "abbr": "IND",
-     "score": "",
+     "score": "191/8",
      "winner": false
     },
     {
      "name": "Sri Lanka",
      "abbr": "SL",
-     "score": "",
+     "score": "99/6 (13.1/20 ov, target 192)",
      "winner": false
     }
    ],
-   "result": "Starts at 19:00 local time",
-   "india": ""
+   "result": "Sri Lanka require 99 runs",
+   "india": "",
+   "xi": {
+    "India": [
+     "Vaibhav Sooryavanshi",
+     "Abhishek Sharma",
+     "Ishan Kishan",
+     "Shreyas Iyer (c)",
+     "Tilak Varma",
+     "Shivam Dube",
+     "Naman Dhir",
+     "Axar Patel",
+     "Prince Yadav",
+     "Arshdeep Singh",
+     "Varun Chakravarthy"
+    ],
+    "Sri Lanka": [
+     "Lahiru Udara",
+     "Sineth Jayawardena",
+     "Kusal Mendis (c)",
+     "Kamindu Mendis",
+     "Janith Liyanage",
+     "Dasun Shanaka",
+     "Tharindu Ratnayake",
+     "Vijayakanth Viyaskanth",
+     "Eshan Malinga",
+     "Nuwan Thushara",
+     "Dushmantha Chameera"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India",
+     "total": "191/8 (20.0 ov)",
+     "bat": [
+      [
+       "Vaibhav Sooryavanshi",
+       26,
+       11,
+       "c"
+      ],
+      [
+       "Abhishek Sharma",
+       2,
+       5,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       82,
+       54,
+       "c"
+      ],
+      [
+       "Shreyas Iyer",
+       0,
+       2,
+       "c"
+      ],
+      [
+       "Tilak Varma",
+       30,
+       21,
+       "c"
+      ],
+      [
+       "Shivam Dube",
+       23,
+       15,
+       "c"
+      ],
+      [
+       "Naman Dhir",
+       13,
+       6,
+       "c"
+      ],
+      [
+       "Axar Patel",
+       1,
+       2,
+       "b"
+      ],
+      [
+       "Prince Yadav",
+       4,
+       2,
+       "not out"
+      ],
+      [
+       "Arshdeep Singh",
+       2,
+       2,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Varun Chakravarthy"
+     ],
+     "bowl": [
+      [
+       "Dasun Shanaka",
+       "3",
+       37,
+       1
+      ],
+      [
+       "Tharindu Ratnayake",
+       "4",
+       37,
+       2
+      ],
+      [
+       "Vijayakanth Viyaskanth",
+       "1",
+       10,
+       0
+      ],
+      [
+       "Eshan Malinga",
+       "4",
+       32,
+       1
+      ],
+      [
+       "Nuwan Thushara",
+       "4",
+       31,
+       2
+      ],
+      [
+       "Dushmantha Chameera",
+       "4",
+       42,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "Sri Lanka",
+     "total": "93/6 (13.0 ov)",
+     "bat": [
+      [
+       "Lahiru Udara",
+       1,
+       3,
+       "c"
+      ],
+      [
+       "Sineth Jayawardena",
+       19,
+       7,
+       "lbw"
+      ],
+      [
+       "Kusal Mendis",
+       4,
+       5,
+       "c"
+      ],
+      [
+       "Kamindu Mendis",
+       36,
+       32,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       0,
+       1,
+       "run out"
+      ],
+      [
+       "Dasun Shanaka",
+       25,
+       20,
+       "c"
+      ],
+      [
+       "Tharindu Ratnayake",
+       2,
+       8,
+       "not out"
+      ],
+      [
+       "Vijayakanth Viyaskanth",
+       2,
+       2,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Eshan Malinga",
+      "Nuwan Thushara",
+      "Dushmantha Chameera"
+     ],
+     "bowl": [
+      [
+       "Shivam Dube",
+       "2",
+       17,
+       1
+      ],
+      [
+       "Naman Dhir",
+       "1",
+       4,
+       1
+      ],
+      [
+       "Axar Patel",
+       "1",
+       5,
+       0
+      ],
+      [
+       "Prince Yadav",
+       "3",
+       22,
+       1
+      ],
+      [
+       "Arshdeep Singh",
+       "3",
+       23,
+       2
+      ],
+      [
+       "Varun Chakravarthy",
+       "3",
+       21,
+       0
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1548868",
@@ -11959,8 +12193,8 @@
     {
      "date": "2026-12-24T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
+     "state": "post",
+     "detail": "Final",
      "venue": "JSCA Oval Ground, Ranchi",
      "teams": [
       {
@@ -11969,15 +12203,15 @@
       },
       {
        "name": "Keralam",
-       "score": "102/3 (13.5/50 ov, target 425)"
+       "score": "276 (35.1/50 ov, target 425)"
       }
      ]
     },
     {
      "date": "2026-12-24T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
+     "state": "post",
+     "detail": "Final",
      "venue": "Taurian World School Ground, Ranchi",
      "teams": [
       {
@@ -11986,15 +12220,15 @@
       },
       {
        "name": "Puducherry",
-       "score": "127/1 (24/50 ov, target 372)"
+       "score": "316/8 (50 ov, target 372)"
       }
      ]
     },
     {
      "date": "2026-12-24T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
+     "state": "post",
+     "detail": "Final",
      "venue": "JSCA International Stadium Complex, Ranchi",
      "teams": [
       {
@@ -12003,15 +12237,15 @@
       },
       {
        "name": "Odisha",
-       "score": "172/4 (26/50 ov, target 322)"
+       "score": "296 (48/50 ov, target 322)"
       }
      ]
     },
     {
      "date": "2026-12-24T03:15Z",
      "desc": "Elite, Group D",
-     "state": "in",
-     "detail": "Live",
+     "state": "post",
+     "detail": "Final",
      "venue": "Usha Martin Ground, Ranchi",
      "teams": [
       {
@@ -12020,7 +12254,7 @@
       },
       {
        "name": "Assam",
-       "score": "127/3 (21/50 ov, target 327)"
+       "score": "274 (45.3/50 ov, target 327)"
       }
      ]
     }
