@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "South Africa bank on T20I pedigree to challenge strong India",
+   "u": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+   "d": "Fri, 25 Dec 2026"
+  },
+  {
    "t": "Kishan's 82 leads India to yet another series win",
    "u": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
    "d": "Fri, 25 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "India and Sri Lanka meet in Rajkot mismatch",
    "u": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
    "d": "Tue, 22 Dec 2026"
-  },
-  {
-   "t": "Hamstring injury sidelines Shardul Thakur from Vijay Hazare Trophy",
-   "u": "https://www.cricinfo.com/ci/content/story/1567873.html?ex_cid=OTC-RSS",
-   "d": "Mon, 21 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "MBsCwVvDnZ0",
+     "t": "True or False: Kohli to get 100 tons? Rohit to open in the World Cup?"
+    },
     {
      "yt": "6lv5L70ZYmU",
      "t": "Sensational Ishan does whatever asked of him: Harsha Bhogle"
@@ -75,10 +79,6 @@
     {
      "yt": "-FMYWtu4_fo",
      "t": "Feel for Sanju Samson but how do you keep Vaibhav out: Harsha Bhogle"
-    },
-    {
-     "yt": "_dJKu-htvBM",
-     "t": "Exclusive: New ownership, renewed vision for IPL 2027 - RCB enters New Era!"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T08:12:05Z"
+ "updated": "2026-12-25T15:48:21Z"
 }
