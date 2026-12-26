@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:58:12Z",
+ "updated": "2026-12-26T18:41:16Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -10760,25 +10760,254 @@
    "seriesId": "24559",
    "matchNo": "1st T20I",
    "venue": "Willowmoore Park, Benoni",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "in",
+   "statusDetail": "Live",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "",
+     "score": "157/9",
      "winner": false
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "",
+     "score": "95/3 (11.1/20 ov, target 158)",
      "winner": false
     }
    ],
-   "result": "Starts at 18:00 local time",
-   "india": ""
+   "result": "IND Women require 63 runs",
+   "india": "",
+   "xi": {
+    "South Africa Women": [
+     "Laura Wolvaardt (c)",
+     "Tazmin Brits",
+     "Faye Tunnicliffe",
+     "Marizanne Kapp",
+     "Annerie Dercksen",
+     "Chloe Tryon",
+     "Nadine de Klerk",
+     "Sinalo Jafta",
+     "Caitlin Wyngaard",
+     "Ayabonga Khaka",
+     "Nonkululeko Mlaba"
+    ],
+    "India Women": [
+     "Smriti Mandhana (c)",
+     "Shafali Verma",
+     "Jemimah Rodrigues",
+     "Harmanpreet Kaur",
+     "Deepti Sharma",
+     "Amanjot Kaur",
+     "Richa Ghosh",
+     "Prema Rawat",
+     "Shree Charani",
+     "Nandani Sharma",
+     "Renuka Singh"
+    ]
+   },
+   "innings": [
+    {
+     "t": "South Africa Women",
+     "total": "157/9 (20.0 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       0,
+       2,
+       "b"
+      ],
+      [
+       "Tazmin Brits",
+       51,
+       38,
+       "c"
+      ],
+      [
+       "Faye Tunnicliffe",
+       24,
+       16,
+       "run out"
+      ],
+      [
+       "Marizanne Kapp",
+       5,
+       3,
+       "run out"
+      ],
+      [
+       "Annerie Dercksen",
+       40,
+       25,
+       "c"
+      ],
+      [
+       "Chloe Tryon",
+       1,
+       5,
+       "run out"
+      ],
+      [
+       "Nadine de Klerk",
+       18,
+       16,
+       "b"
+      ],
+      [
+       "Sinalo Jafta",
+       1,
+       4,
+       "run out"
+      ],
+      [
+       "Caitlin Wyngaard",
+       5,
+       5,
+       "not out"
+      ],
+      [
+       "Ayabonga Khaka",
+       1,
+       3,
+       "b"
+      ],
+      [
+       "Nonkululeko Mlaba",
+       0,
+       3,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "1",
+       15,
+       0
+      ],
+      [
+       "Deepti Sharma",
+       "1",
+       10,
+       0
+      ],
+      [
+       "Amanjot Kaur",
+       "3",
+       26,
+       1
+      ],
+      [
+       "Prema Rawat",
+       "4",
+       25,
+       1
+      ],
+      [
+       "Shree Charani",
+       "3",
+       30,
+       0
+      ],
+      [
+       "Nandani Sharma",
+       "4",
+       21,
+       1
+      ],
+      [
+       "Renuka Singh",
+       "4",
+       23,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "95/3 (11.1 ov)",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       8,
+       6,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       38,
+       27,
+       "not out"
+      ],
+      [
+       "Jemimah Rodrigues",
+       8,
+       8,
+       "lbw"
+      ],
+      [
+       "Harmanpreet Kaur",
+       34,
+       22,
+       "c"
+      ],
+      [
+       "Deepti Sharma",
+       6,
+       5,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Amanjot Kaur",
+      "Richa Ghosh",
+      "Prema Rawat",
+      "Shree Charani",
+      "Nandani Sharma",
+      "Renuka Singh"
+     ],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "3",
+       27,
+       2
+      ],
+      [
+       "Chloe Tryon",
+       "2",
+       15,
+       0
+      ],
+      [
+       "Nadine de Klerk",
+       "1",
+       2,
+       1
+      ],
+      [
+       "Caitlin Wyngaard",
+       "2",
+       15,
+       0
+      ],
+      [
+       "Ayabonga Khaka",
+       "2",
+       22,
+       0
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "1.2",
+       13,
+       0
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1529240",

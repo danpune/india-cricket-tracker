@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "Sri Lanka seek to fix power game as India chase another milestone",
+   "u": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
+   "d": "Sat, 26 Dec 2026"
+  },
+  {
    "t": "South Africa bank on T20I pedigree to challenge strong India",
    "u": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
    "d": "Fri, 25 Dec 2026"
@@ -43,11 +48,6 @@
   {
    "t": "Kishan in line to lead India in ODI series against Zimbabwe",
    "u": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
-   "d": "Tue, 22 Dec 2026"
-  },
-  {
-   "t": "India and Sri Lanka meet in Rajkot mismatch",
-   "u": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
    "d": "Tue, 22 Dec 2026"
   }
  ],
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T13:59:29Z"
+ "updated": "2026-12-26T18:42:20Z"
 }
