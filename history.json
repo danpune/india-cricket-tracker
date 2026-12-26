@@ -43540,6 +43540,239 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1548868",
+   "date": "2026-12-26",
+   "gender": "women",
+   "format": "T20I",
+   "series": "India Women tour of South Africa 2026/27",
+   "matchNo": "1st T20I",
+   "venue": "Willowmoore Park, Benoni",
+   "city": "",
+   "teams": [
+    {
+     "name": "South Africa Women",
+     "score": "157/9"
+    },
+    {
+     "name": "India Women",
+     "score": "159/5 (17.3/20 ov, target 158)"
+    }
+   ],
+   "result": "IND Women won by 5 wkts (15b rem)",
+   "india": "won",
+   "innings": [
+    {
+     "t": "South Africa Women",
+     "total": "157/9 (20.0 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       0,
+       2,
+       "b"
+      ],
+      [
+       "Tazmin Brits",
+       51,
+       38,
+       "c"
+      ],
+      [
+       "Faye Tunnicliffe",
+       24,
+       16,
+       "run out"
+      ],
+      [
+       "Marizanne Kapp",
+       5,
+       3,
+       "run out"
+      ],
+      [
+       "Annerie Dercksen",
+       40,
+       25,
+       "c"
+      ],
+      [
+       "Chloe Tryon",
+       1,
+       5,
+       "run out"
+      ],
+      [
+       "Nadine de Klerk",
+       18,
+       16,
+       "b"
+      ],
+      [
+       "Sinalo Jafta",
+       1,
+       4,
+       "run out"
+      ],
+      [
+       "Caitlin Wyngaard",
+       5,
+       5,
+       "not out"
+      ],
+      [
+       "Ayabonga Khaka",
+       1,
+       3,
+       "b"
+      ],
+      [
+       "Nonkululeko Mlaba",
+       0,
+       3,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "1",
+       15,
+       0
+      ],
+      [
+       "Deepti Sharma",
+       "1",
+       10,
+       0
+      ],
+      [
+       "Amanjot Kaur",
+       "3",
+       26,
+       1
+      ],
+      [
+       "Prema Rawat",
+       "4",
+       25,
+       1
+      ],
+      [
+       "Shree Charani",
+       "3",
+       30,
+       0
+      ],
+      [
+       "Nandani Sharma",
+       "4",
+       21,
+       1
+      ],
+      [
+       "Renuka Singh",
+       "4",
+       23,
+       2
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "159/5 (17.3 ov)",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       8,
+       6,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       61,
+       45,
+       "not out"
+      ],
+      [
+       "Jemimah Rodrigues",
+       8,
+       8,
+       "lbw"
+      ],
+      [
+       "Harmanpreet Kaur",
+       34,
+       22,
+       "c"
+      ],
+      [
+       "Deepti Sharma",
+       11,
+       9,
+       "c"
+      ],
+      [
+       "Amanjot Kaur",
+       5,
+       5,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       26,
+       10,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Prema Rawat",
+      "Shree Charani",
+      "Nandani Sharma",
+      "Renuka Singh"
+     ],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "4",
+       34,
+       2
+      ],
+      [
+       "Chloe Tryon",
+       "4",
+       39,
+       0
+      ],
+      [
+       "Nadine de Klerk",
+       "1",
+       2,
+       1
+      ],
+      [
+       "Caitlin Wyngaard",
+       "3.3",
+       27,
+       1
+      ],
+      [
+       "Ayabonga Khaka",
+       "2",
+       22,
+       0
+      ],
+      [
+       "Nonkululeko Mlaba",
+       "3",
+       32,
+       1
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:41:16Z",
+ "updated": "2026-12-26T22:28:31Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -10760,9 +10760,9 @@
    "seriesId": "24559",
    "matchNo": "1st T20I",
    "venue": "Willowmoore Park, Benoni",
-   "state": "in",
-   "statusDetail": "Live",
-   "statusDesc": "Live",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
    "teams": [
     {
      "name": "South Africa Women",
@@ -10773,12 +10773,13 @@
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "95/3 (11.1/20 ov, target 158)",
-     "winner": false
+     "score": "159/5 (17.3/20 ov, target 158)",
+     "winner": true
     }
    ],
-   "result": "IND Women require 63 runs",
-   "india": "",
+   "result": "IND Women won by 5 wkts (15b rem)",
+   "india": "won",
+   "seriesNote": "India Women led the 3-match series 1-0",
    "xi": {
     "South Africa Women": [
      "Laura Wolvaardt (c)",
@@ -10927,7 +10928,7 @@
     },
     {
      "t": "India Women",
-     "total": "95/3 (11.1 ov)",
+     "total": "159/5 (17.3 ov)",
      "bat": [
       [
        "Smriti Mandhana",
@@ -10937,8 +10938,8 @@
       ],
       [
        "Shafali Verma",
-       38,
-       27,
+       61,
+       45,
        "not out"
       ],
       [
@@ -10955,14 +10956,24 @@
       ],
       [
        "Deepti Sharma",
-       6,
+       11,
+       9,
+       "c"
+      ],
+      [
+       "Amanjot Kaur",
        5,
+       5,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       26,
+       10,
        "not out"
       ]
      ],
      "dnb": [
-      "Amanjot Kaur",
-      "Richa Ghosh",
       "Prema Rawat",
       "Shree Charani",
       "Nandani Sharma",
@@ -10971,14 +10982,14 @@
      "bowl": [
       [
        "Marizanne Kapp",
-       "3",
-       27,
+       "4",
+       34,
        2
       ],
       [
        "Chloe Tryon",
-       "2",
-       15,
+       "4",
+       39,
        0
       ],
       [
@@ -10989,9 +11000,9 @@
       ],
       [
        "Caitlin Wyngaard",
-       "2",
-       15,
-       0
+       "3.3",
+       27,
+       1
       ],
       [
        "Ayabonga Khaka",
@@ -11001,9 +11012,9 @@
       ],
       [
        "Nonkululeko Mlaba",
-       "1.2",
-       13,
-       0
+       "3",
+       32,
+       1
       ]
      ]
     }
@@ -12215,7 +12226,7 @@
       "no": "3",
       "name": "India",
       "team": "India",
-      "rating": "265"
+      "rating": "266"
      },
      {
       "no": "4",
@@ -12260,7 +12271,7 @@
       "rating": "192"
      }
     ],
-    "updated": "2026-12-15",
+    "updated": "2026-12-21",
     "bat": [
      {
       "no": "1",
