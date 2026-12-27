@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:47:49Z",
+ "updated": "2026-12-27T19:39:16Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -232,272 +232,6 @@
        "2",
        20,
        0
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "espn_1538226",
-   "eventId": "1538226",
-   "date": "2026-05-25T10:00Z",
-   "gender": "women",
-   "format": "T20",
-   "series": "India Women tour of England 2026",
-   "seriesId": "23814",
-   "matchNo": "Tour Match",
-   "venue": "The Ambassador Cruise Line Ground, Chelmsford",
-   "state": "post",
-   "statusDetail": "Final",
-   "statusDesc": "Result",
-   "teams": [
-    {
-     "name": "ECB Development Women's XI",
-     "abbr": "ECB-D",
-     "score": "154/6",
-     "winner": false
-    },
-    {
-     "name": "India Women",
-     "abbr": "IND-W",
-     "score": "200/6 (20 ov, target 155)",
-     "winner": true
-    }
-   ],
-   "result": "IND Women won by 7 wkts (22b rem)",
-   "india": "won",
-   "xi": {
-    "ECB Development Women's XI": [
-     "Tilly Kesteven",
-     "Liberty Heap",
-     "Ariana Dowse",
-     "Bethan Gammon",
-     "Florence Miller",
-     "Joanne Gardner",
-     "Sophia Smale (c)",
-     "Prisha Thanawala",
-     "Sophie Munro",
-     "Ellie Anderson",
-     "Clara Thaker",
-     "Maria Andrews"
-    ],
-    "India Women": [
-     "Smriti Mandhana (c)",
-     "Shafali Verma",
-     "Yastika Bhatia",
-     "Bharti Fulmali",
-     "Arundhati Reddy",
-     "Jemimah Rodrigues",
-     "Shreyanka Patil",
-     "Deepti Sharma",
-     "Richa Ghosh",
-     "Kranti Gaud",
-     "Shree Charani",
-     "Renuka Singh",
-     "Nandani Sharma"
-    ]
-   },
-   "innings": [
-    {
-     "t": "ECB Development Women's XI",
-     "total": "154/6 (20.0 ov)",
-     "bat": [
-      [
-       "Tilly Kesteven",
-       8,
-       10,
-       "c"
-      ],
-      [
-       "Liberty Heap",
-       8,
-       6,
-       "b"
-      ],
-      [
-       "Ariana Dowse",
-       13,
-       17,
-       "b"
-      ],
-      [
-       "Bethan Gammon",
-       0,
-       1,
-       "lbw"
-      ],
-      [
-       "Florence Miller",
-       48,
-       41,
-       "b"
-      ],
-      [
-       "Joanne Gardner",
-       36,
-       27,
-       "c"
-      ],
-      [
-       "Sophia Smale",
-       27,
-       18,
-       "not out"
-      ],
-      [
-       "Prisha Thanawala",
-       3,
-       2,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Sophie Munro",
-      "Ellie Anderson",
-      "Clara Thaker",
-      "Maria Andrews"
-     ],
-     "bowl": [
-      [
-       "Arundhati Reddy",
-       "3",
-       29,
-       3
-      ],
-      [
-       "Shreyanka Patil",
-       "3",
-       31,
-       1
-      ],
-      [
-       "Deepti Sharma",
-       "3",
-       23,
-       1
-      ],
-      [
-       "Kranti Gaud",
-       "2",
-       16,
-       1
-      ],
-      [
-       "Shree Charani",
-       "3",
-       17,
-       0
-      ],
-      [
-       "Renuka Singh",
-       "3",
-       19,
-       0
-      ],
-      [
-       "Nandani Sharma",
-       "3",
-       18,
-       0
-      ]
-     ]
-    },
-    {
-     "t": "India Women",
-     "total": "200/6 (20.0 ov)",
-     "bat": [
-      [
-       "Smriti Mandhana",
-       21,
-       10,
-       "c"
-      ],
-      [
-       "Shafali Verma",
-       50,
-       25,
-       "retired out"
-      ],
-      [
-       "Yastika Bhatia",
-       47,
-       35,
-       "c"
-      ],
-      [
-       "Bharti Fulmali",
-       48,
-       29,
-       "st"
-      ],
-      [
-       "Arundhati Reddy",
-       20,
-       16,
-       "b"
-      ],
-      [
-       "Jemimah Rodrigues",
-       2,
-       2,
-       "not out"
-      ],
-      [
-       "Shreyanka Patil",
-       5,
-       2,
-       "run out"
-      ],
-      [
-       "Deepti Sharma",
-       2,
-       1,
-       "not out"
-      ]
-     ],
-     "dnb": [
-      "Richa Ghosh",
-      "Kranti Gaud",
-      "Shree Charani",
-      "Renuka Singh",
-      "Nandani Sharma"
-     ],
-     "bowl": [
-      [
-       "Sophia Smale",
-       "2",
-       26,
-       0
-      ],
-      [
-       "Prisha Thanawala",
-       "4",
-       36,
-       0
-      ],
-      [
-       "Sophie Munro",
-       "4",
-       36,
-       0
-      ],
-      [
-       "Ellie Anderson",
-       "4",
-       39,
-       2
-      ],
-      [
-       "Clara Thaker",
-       "3",
-       32,
-       1
-      ],
-      [
-       "Maria Andrews",
-       "3",
-       30,
-       1
       ]
      ]
     }
@@ -876,7 +610,285 @@
     }
    ],
    "result": "IND Women won by 26 runs",
-   "india": "won"
+   "india": "won",
+   "xi": {
+    "India Women": [
+     "Shafali Verma",
+     "Smriti Mandhana (c)",
+     "Jemimah Rodrigues",
+     "Yastika Bhatia",
+     "Bharti Fulmali",
+     "Richa Ghosh",
+     "Radha Yadav",
+     "Shreyanka Patil",
+     "Kranti Gaud",
+     "Shree Charani",
+     "Arundhati Reddy",
+     "Harmanpreet Kaur",
+     "Deepti Sharma",
+     "Renuka Singh",
+     "Nandani Sharma"
+    ],
+    "West Indies Women": [
+     "Deandra Dottin",
+     "Shemaine Campbelle",
+     "Qiana Joseph",
+     "Jahzara Claxton",
+     "Aaliyah Alleyne",
+     "Chinelle Henry (c)",
+     "Jannillea Glasgow",
+     "Zaida James",
+     "Shawnisha Hector",
+     "Afy Fletcher",
+     "Hayley Matthews",
+     "Mandy Mangru",
+     "Ashmini Munisar",
+     "Karishma Ramharack",
+     "Stafanie Taylor"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India Women",
+     "total": "179/8 (20.0 ov)",
+     "bat": [
+      [
+       "Shafali Verma",
+       29,
+       13,
+       "c"
+      ],
+      [
+       "Smriti Mandhana",
+       39,
+       23,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       7,
+       7,
+       "c"
+      ],
+      [
+       "Yastika Bhatia",
+       36,
+       26,
+       "retired out"
+      ],
+      [
+       "Bharti Fulmali",
+       56,
+       40,
+       "not out"
+      ],
+      [
+       "Richa Ghosh",
+       0,
+       1,
+       "c"
+      ],
+      [
+       "Radha Yadav",
+       1,
+       2,
+       "c"
+      ],
+      [
+       "Shreyanka Patil",
+       2,
+       5,
+       "c"
+      ],
+      [
+       "Kranti Gaud",
+       4,
+       2,
+       "b"
+      ],
+      [
+       "Shree Charani",
+       2,
+       2,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Arundhati Reddy",
+      "Harmanpreet Kaur",
+      "Deepti Sharma",
+      "Renuka Singh",
+      "Nandani Sharma"
+     ],
+     "bowl": [
+      [
+       "Deandra Dottin",
+       "2",
+       19,
+       1
+      ],
+      [
+       "Qiana Joseph",
+       "2",
+       21,
+       0
+      ],
+      [
+       "Jahzara Claxton",
+       "2",
+       19,
+       0
+      ],
+      [
+       "Aaliyah Alleyne",
+       "2",
+       17,
+       1
+      ],
+      [
+       "Chinelle Henry",
+       "2",
+       21,
+       0
+      ],
+      [
+       "Zaida James",
+       "1",
+       13,
+       0
+      ],
+      [
+       "Afy Fletcher",
+       "4",
+       23,
+       4
+      ],
+      [
+       "Ashmini Munisar",
+       "2",
+       14,
+       0
+      ],
+      [
+       "Karishma Ramharack",
+       "3",
+       32,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "West Indies Women",
+     "total": "153/8 (20.0 ov)",
+     "bat": [
+      [
+       "Deandra Dottin",
+       49,
+       44,
+       "lbw"
+      ],
+      [
+       "Shemaine Campbelle",
+       25,
+       22,
+       "retired out"
+      ],
+      [
+       "Qiana Joseph",
+       5,
+       4,
+       "b"
+      ],
+      [
+       "Jahzara Claxton",
+       6,
+       4,
+       "c"
+      ],
+      [
+       "Aaliyah Alleyne",
+       13,
+       7,
+       "c"
+      ],
+      [
+       "Chinelle Henry",
+       1,
+       2,
+       "c"
+      ],
+      [
+       "Jannillea Glasgow",
+       19,
+       18,
+       "c"
+      ],
+      [
+       "Zaida James",
+       1,
+       2,
+       "b"
+      ],
+      [
+       "Shawnisha Hector",
+       19,
+       11,
+       "not out"
+      ],
+      [
+       "Afy Fletcher",
+       7,
+       6,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Hayley Matthews",
+      "Mandy Mangru",
+      "Ashmini Munisar",
+      "Karishma Ramharack",
+      "Stafanie Taylor"
+     ],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "2",
+       9,
+       0
+      ],
+      [
+       "Radha Yadav",
+       "4",
+       25,
+       3
+      ],
+      [
+       "Shreyanka Patil",
+       "4",
+       36,
+       4
+      ],
+      [
+       "Kranti Gaud",
+       "4",
+       43,
+       0
+      ],
+      [
+       "Shree Charani",
+       "2",
+       9,
+       0
+      ],
+      [
+       "Renuka Singh",
+       "4",
+       30,
+       0
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1538617",
@@ -2537,7 +2549,514 @@
     }
    ],
    "result": "India won by 6 wkts",
-   "india": "won"
+   "india": "won",
+   "xi": {
+    "Sri Lanka Cricket XI": [
+     "Nishan Madushka",
+     "Ravindu Rasantha",
+     "Pasindu Sooriyabandara",
+     "Pavan Rathnayake",
+     "Ahan Wickramasinghe",
+     "Sonal Dinusha (c)",
+     "Anjala Bandara",
+     "Ramesh Mendis",
+     "Keshara Nuwantha",
+     "Dilum Sudeera",
+     "Isitha Wijesundara",
+     "Nipun Dhananjaya",
+     "Asanka Manoj",
+     "Lahiru Kumara",
+     "Vishwa Fernando"
+    ],
+    "India": [
+     "Yashasvi Jaiswal",
+     "KL Rahul (c)",
+     "Devdutt Padikkal",
+     "Ravindra Jadeja",
+     "Rishabh Pant",
+     "Dhruv Jurel",
+     "Manav Suthar",
+     "Kuldeep Yadav",
+     "Mohammed Siraj",
+     "Saransh Jain",
+     "Gurnoor Brar",
+     "Prasidh Krishna",
+     "Shubman Gill",
+     "Sai Sudharsan",
+     "Auqib Nabi"
+    ]
+   },
+   "innings": [
+    {
+     "t": "Sri Lanka Cricket XI",
+     "total": "363/8 (90.0 ov)",
+     "bat": [
+      [
+       "Nishan Madushka",
+       66,
+       65,
+       "run out"
+      ],
+      [
+       "Ravindu Rasantha",
+       71,
+       143,
+       "c"
+      ],
+      [
+       "Pasindu Sooriyabandara",
+       35,
+       63,
+       "b"
+      ],
+      [
+       "Pavan Rathnayake",
+       39,
+       47,
+       "c"
+      ],
+      [
+       "Ahan Wickramasinghe",
+       31,
+       43,
+       "c"
+      ],
+      [
+       "Sonal Dinusha",
+       52,
+       72,
+       "lbw"
+      ],
+      [
+       "Anjala Bandara",
+       13,
+       35,
+       "lbw"
+      ],
+      [
+       "Ramesh Mendis",
+       32,
+       49,
+       "c"
+      ],
+      [
+       "Keshara Nuwantha",
+       9,
+       20,
+       "not out"
+      ],
+      [
+       "Dilum Sudeera",
+       1,
+       5,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Isitha Wijesundara",
+      "Nipun Dhananjaya",
+      "Asanka Manoj",
+      "Lahiru Kumara",
+      "Vishwa Fernando"
+     ],
+     "bowl": [
+      [
+       "Ravindra Jadeja",
+       "15",
+       64,
+       2
+      ],
+      [
+       "Manav Suthar",
+       "13",
+       33,
+       2
+      ],
+      [
+       "Kuldeep Yadav",
+       "18",
+       76,
+       2
+      ],
+      [
+       "Mohammed Siraj",
+       "13",
+       44,
+       0
+      ],
+      [
+       "Saransh Jain",
+       "11",
+       54,
+       0
+      ],
+      [
+       "Gurnoor Brar",
+       "12",
+       49,
+       1
+      ],
+      [
+       "Prasidh Krishna",
+       "8",
+       32,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "357/6 (90.0 ov)",
+     "bat": [
+      [
+       "Yashasvi Jaiswal",
+       0,
+       2,
+       "c"
+      ],
+      [
+       "KL Rahul",
+       40,
+       67,
+       "b"
+      ],
+      [
+       "Devdutt Padikkal",
+       142,
+       164,
+       "not out"
+      ],
+      [
+       "Ravindra Jadeja",
+       63,
+       117,
+       "retired not out"
+      ],
+      [
+       "Rishabh Pant",
+       2,
+       5,
+       "c"
+      ],
+      [
+       "Dhruv Jurel",
+       1,
+       9,
+       "c"
+      ],
+      [
+       "Manav Suthar",
+       41,
+       90,
+       "lbw"
+      ],
+      [
+       "Kuldeep Yadav",
+       1,
+       15,
+       "retired not out"
+      ],
+      [
+       "Mohammed Siraj",
+       1,
+       8,
+       "c"
+      ],
+      [
+       "Saransh Jain",
+       22,
+       45,
+       "retired not out"
+      ],
+      [
+       "Gurnoor Brar",
+       36,
+       18,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Prasidh Krishna",
+      "Shubman Gill",
+      "Sai Sudharsan",
+      "Auqib Nabi"
+     ],
+     "bowl": [
+      [
+       "Sonal Dinusha",
+       "4",
+       9,
+       0
+      ],
+      [
+       "Ramesh Mendis",
+       "18",
+       77,
+       2
+      ],
+      [
+       "Keshara Nuwantha",
+       "17",
+       40,
+       1
+      ],
+      [
+       "Dilum Sudeera",
+       "9",
+       58,
+       0
+      ],
+      [
+       "Isitha Wijesundara",
+       "8",
+       51,
+       0
+      ],
+      [
+       "Asanka Manoj",
+       "8",
+       32,
+       2
+      ],
+      [
+       "Lahiru Kumara",
+       "12",
+       42,
+       0
+      ],
+      [
+       "Vishwa Fernando",
+       "14",
+       42,
+       1
+      ]
+     ]
+    },
+    {
+     "t": "Sri Lanka Cricket XI",
+     "total": "200/6 (45.0 ov)",
+     "bat": [
+      [
+       "Nishan Madushka",
+       63,
+       73,
+       "retired not out"
+      ],
+      [
+       "Ravindu Rasantha",
+       8,
+       16,
+       "lbw"
+      ],
+      [
+       "Pasindu Sooriyabandara",
+       4,
+       7,
+       "b"
+      ],
+      [
+       "Pavan Rathnayake",
+       16,
+       32,
+       "c"
+      ],
+      [
+       "Anjala Bandara",
+       35,
+       48,
+       "c"
+      ],
+      [
+       "Nipun Dhananjaya",
+       46,
+       56,
+       "st"
+      ],
+      [
+       "Sonal Dinusha",
+       9,
+       14,
+       "c"
+      ],
+      [
+       "Ramesh Mendis",
+       16,
+       19,
+       "not out"
+      ],
+      [
+       "Keshara Nuwantha",
+       1,
+       5,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Ahan Wickramasinghe",
+      "Dilum Sudeera",
+      "Isitha Wijesundara",
+      "Asanka Manoj",
+      "Lahiru Kumara",
+      "Vishwa Fernando"
+     ],
+     "bowl": [
+      [
+       "Ravindra Jadeja",
+       "7",
+       33,
+       2
+      ],
+      [
+       "Manav Suthar",
+       "5",
+       26,
+       0
+      ],
+      [
+       "Mohammed Siraj",
+       "8",
+       25,
+       1
+      ],
+      [
+       "Saransh Jain",
+       "4",
+       16,
+       0
+      ],
+      [
+       "Gurnoor Brar",
+       "8",
+       37,
+       2
+      ],
+      [
+       "Prasidh Krishna",
+       "8",
+       35,
+       1
+      ],
+      [
+       "Auqib Nabi",
+       "5",
+       27,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India",
+     "total": "214/4 (45.0 ov)",
+     "bat": [
+      [
+       "Yashasvi Jaiswal",
+       61,
+       46,
+       "retired not out"
+      ],
+      [
+       "Shubman Gill",
+       44,
+       54,
+       "c"
+      ],
+      [
+       "Rishabh Pant",
+       28,
+       68,
+       "c"
+      ],
+      [
+       "Dhruv Jurel",
+       17,
+       20,
+       "c"
+      ],
+      [
+       "Ravindra Jadeja",
+       22,
+       32,
+       "retired not out"
+      ],
+      [
+       "Manav Suthar",
+       4,
+       24,
+       "retired not out"
+      ],
+      [
+       "Gurnoor Brar",
+       2,
+       5,
+       "c"
+      ],
+      [
+       "Saransh Jain",
+       2,
+       7,
+       "not out"
+      ],
+      [
+       "Mohammed Siraj",
+       32,
+       15,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "KL Rahul",
+      "Devdutt Padikkal",
+      "Kuldeep Yadav",
+      "Prasidh Krishna",
+      "Sai Sudharsan",
+      "Auqib Nabi"
+     ],
+     "bowl": [
+      [
+       "Sonal Dinusha",
+       "5",
+       22,
+       0
+      ],
+      [
+       "Ramesh Mendis",
+       "13",
+       53,
+       1
+      ],
+      [
+       "Keshara Nuwantha",
+       "10",
+       57,
+       2
+      ],
+      [
+       "Dilum Sudeera",
+       "4",
+       9,
+       0
+      ],
+      [
+       "Isitha Wijesundara",
+       "3",
+       9,
+       0
+      ],
+      [
+       "Lahiru Kumara",
+       "4",
+       29,
+       0
+      ],
+      [
+       "Vishwa Fernando",
+       "6",
+       34,
+       1
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1544001",
@@ -10216,25 +10735,264 @@
    "seriesId": "24286",
    "matchNo": "3rd T20I",
    "venue": "Maharashtra Cricket Association Stadium, Pune",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
    "teams": [
     {
      "name": "India",
      "abbr": "IND",
-     "score": "",
-     "winner": false
+     "score": "259/6",
+     "winner": true
     },
     {
      "name": "Sri Lanka",
      "abbr": "SL",
-     "score": "",
+     "score": "242 (19.4/20 ov, target 260)",
      "winner": false
     }
    ],
-   "result": "Starts at 19:00 local time",
-   "india": ""
+   "result": "India won by 17 runs",
+   "india": "won",
+   "seriesNote": "India won the 3-match series 3-0",
+   "xi": {
+    "India": [
+     "Vaibhav Sooryavanshi",
+     "Abhishek Sharma",
+     "Ishan Kishan",
+     "Shreyas Iyer (c)",
+     "Tilak Varma",
+     "Naman Dhir",
+     "Shivam Dube",
+     "Axar Patel",
+     "Gurnoor Brar",
+     "Varun Chakravarthy",
+     "Mohammed Siraj"
+    ],
+    "Sri Lanka": [
+     "Pathum Nissanka",
+     "Sineth Jayawardena",
+     "Kusal Mendis (c)",
+     "Kamindu Mendis",
+     "Dasun Shanaka",
+     "Janith Liyanage",
+     "Chamindu Wickramasinghe",
+     "Tharindu Ratnayake",
+     "Vijayakanth Viyaskanth",
+     "Eshan Malinga",
+     "Nuwan Thushara"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India",
+     "total": "259/6 (20.0 ov)",
+     "bat": [
+      [
+       "Vaibhav Sooryavanshi",
+       66,
+       25,
+       "lbw"
+      ],
+      [
+       "Abhishek Sharma",
+       6,
+       4,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       15,
+       7,
+       "c"
+      ],
+      [
+       "Shreyas Iyer",
+       51,
+       26,
+       "c"
+      ],
+      [
+       "Tilak Varma",
+       54,
+       31,
+       "c"
+      ],
+      [
+       "Naman Dhir",
+       30,
+       15,
+       "not out"
+      ],
+      [
+       "Shivam Dube",
+       28,
+       13,
+       "c"
+      ],
+      [
+       "Axar Patel",
+       1,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Gurnoor Brar",
+      "Varun Chakravarthy",
+      "Mohammed Siraj"
+     ],
+     "bowl": [
+      [
+       "Dasun Shanaka",
+       "2",
+       23,
+       1
+      ],
+      [
+       "Janith Liyanage",
+       "1",
+       17,
+       0
+      ],
+      [
+       "Chamindu Wickramasinghe",
+       "1",
+       33,
+       0
+      ],
+      [
+       "Tharindu Ratnayake",
+       "4",
+       51,
+       2
+      ],
+      [
+       "Vijayakanth Viyaskanth",
+       "4",
+       33,
+       1
+      ],
+      [
+       "Eshan Malinga",
+       "4",
+       55,
+       2
+      ],
+      [
+       "Nuwan Thushara",
+       "4",
+       46,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "Sri Lanka",
+     "total": "242 (19.4 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       1,
+       4,
+       "b"
+      ],
+      [
+       "Sineth Jayawardena",
+       41,
+       24,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       2,
+       4,
+       "c"
+      ],
+      [
+       "Kamindu Mendis",
+       6,
+       8,
+       "c"
+      ],
+      [
+       "Dasun Shanaka",
+       76,
+       29,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       28,
+       15,
+       "c"
+      ],
+      [
+       "Chamindu Wickramasinghe",
+       48,
+       18,
+       "c"
+      ],
+      [
+       "Tharindu Ratnayake",
+       0,
+       1,
+       "c"
+      ],
+      [
+       "Vijayakanth Viyaskanth",
+       34,
+       15,
+       "b"
+      ],
+      [
+       "Eshan Malinga",
+       0,
+       0,
+       "run out"
+      ],
+      [
+       "Nuwan Thushara",
+       0,
+       0,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shivam Dube",
+       "4",
+       56,
+       2
+      ],
+      [
+       "Axar Patel",
+       "3.4",
+       52,
+       2
+      ],
+      [
+       "Gurnoor Brar",
+       "4",
+       38,
+       1
+      ],
+      [
+       "Varun Chakravarthy",
+       "4",
+       57,
+       2
+      ],
+      [
+       "Mohammed Siraj",
+       "4",
+       35,
+       2
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1548869",
@@ -11068,7 +11826,7 @@
       "no": "9",
       "name": "Sri Lanka",
       "team": "Sri Lanka",
-      "rating": "221"
+      "rating": "220"
      },
      {
       "no": "10",
@@ -11591,34 +12349,34 @@
    "leagueId": "8890",
    "from": "2026-12-14",
    "to": "2026-12-29",
-   "more": 13,
+   "more": 12,
    "matches": [
     {
-     "date": "2026-12-27T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "pre",
-     "detail": "Scheduled",
-     "venue": "Taurian World School Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Karnataka",
-       "score": ""
-      },
-      {
-       "name": "Uttar Pradesh",
-       "score": ""
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27T03:15Z",
+     "date": "2026-12-29T03:15Z",
      "desc": "Elite, Group D",
      "state": "pre",
      "detail": "Scheduled",
      "venue": "JSCA Oval Ground, Ranchi",
      "teams": [
       {
-       "name": "Keralam",
+       "name": "Assam",
+       "score": ""
+      },
+      {
+       "name": "Bengal",
+       "score": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29T03:15Z",
+     "desc": "Elite, Group D",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Usha Martin Ground, Ranchi",
+     "teams": [
+      {
+       "name": "Karnataka",
        "score": ""
       },
       {
@@ -11628,35 +12386,35 @@
      ]
     },
     {
-     "date": "2026-12-27T03:15Z",
+     "date": "2026-12-29T03:15Z",
      "desc": "Elite, Group D",
      "state": "pre",
      "detail": "Scheduled",
-     "venue": "JSCA International Stadium Complex, Ranchi",
+     "venue": "Taurian World School Ground, Ranchi",
      "teams": [
       {
        "name": "Puducherry",
        "score": ""
       },
       {
-       "name": "Assam",
+       "name": "Keralam",
        "score": ""
       }
      ]
     },
     {
-     "date": "2026-12-27T03:15Z",
+     "date": "2026-12-29T03:15Z",
      "desc": "Elite, Group D",
      "state": "pre",
      "detail": "Scheduled",
-     "venue": "Usha Martin Ground, Ranchi",
+     "venue": "JSCA International Stadium Complex, Ranchi",
      "teams": [
       {
        "name": "Tripura",
        "score": ""
       },
       {
-       "name": "Bengal",
+       "name": "Uttar Pradesh",
        "score": ""
       }
      ]

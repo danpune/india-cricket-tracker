@@ -43773,6 +43773,238 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1529240",
+   "date": "2026-12-27",
+   "gender": "men",
+   "format": "T20I",
+   "series": "Sri Lanka tour of India 2026/27",
+   "matchNo": "3rd T20I",
+   "venue": "Maharashtra Cricket Association Stadium, Pune",
+   "city": "",
+   "teams": [
+    {
+     "name": "India",
+     "score": "259/6"
+    },
+    {
+     "name": "Sri Lanka",
+     "score": "242 (19.4/20 ov, target 260)"
+    }
+   ],
+   "result": "India won by 17 runs",
+   "india": "won",
+   "innings": [
+    {
+     "t": "India",
+     "total": "259/6 (20.0 ov)",
+     "bat": [
+      [
+       "Vaibhav Sooryavanshi",
+       66,
+       25,
+       "lbw"
+      ],
+      [
+       "Abhishek Sharma",
+       6,
+       4,
+       "c"
+      ],
+      [
+       "Ishan Kishan",
+       15,
+       7,
+       "c"
+      ],
+      [
+       "Shreyas Iyer",
+       51,
+       26,
+       "c"
+      ],
+      [
+       "Tilak Varma",
+       54,
+       31,
+       "c"
+      ],
+      [
+       "Naman Dhir",
+       30,
+       15,
+       "not out"
+      ],
+      [
+       "Shivam Dube",
+       28,
+       13,
+       "c"
+      ],
+      [
+       "Axar Patel",
+       1,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Gurnoor Brar",
+      "Varun Chakravarthy",
+      "Mohammed Siraj"
+     ],
+     "bowl": [
+      [
+       "Dasun Shanaka",
+       "2",
+       23,
+       1
+      ],
+      [
+       "Janith Liyanage",
+       "1",
+       17,
+       0
+      ],
+      [
+       "Chamindu Wickramasinghe",
+       "1",
+       33,
+       0
+      ],
+      [
+       "Tharindu Ratnayake",
+       "4",
+       51,
+       2
+      ],
+      [
+       "Vijayakanth Viyaskanth",
+       "4",
+       33,
+       1
+      ],
+      [
+       "Eshan Malinga",
+       "4",
+       55,
+       2
+      ],
+      [
+       "Nuwan Thushara",
+       "4",
+       46,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "Sri Lanka",
+     "total": "242 (19.4 ov)",
+     "bat": [
+      [
+       "Pathum Nissanka",
+       1,
+       4,
+       "b"
+      ],
+      [
+       "Sineth Jayawardena",
+       41,
+       24,
+       "c"
+      ],
+      [
+       "Kusal Mendis",
+       2,
+       4,
+       "c"
+      ],
+      [
+       "Kamindu Mendis",
+       6,
+       8,
+       "c"
+      ],
+      [
+       "Dasun Shanaka",
+       76,
+       29,
+       "c"
+      ],
+      [
+       "Janith Liyanage",
+       28,
+       15,
+       "c"
+      ],
+      [
+       "Chamindu Wickramasinghe",
+       48,
+       18,
+       "c"
+      ],
+      [
+       "Tharindu Ratnayake",
+       0,
+       1,
+       "c"
+      ],
+      [
+       "Vijayakanth Viyaskanth",
+       34,
+       15,
+       "b"
+      ],
+      [
+       "Eshan Malinga",
+       0,
+       0,
+       "run out"
+      ],
+      [
+       "Nuwan Thushara",
+       0,
+       0,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Shivam Dube",
+       "4",
+       56,
+       2
+      ],
+      [
+       "Axar Patel",
+       "3.4",
+       52,
+       2
+      ],
+      [
+       "Gurnoor Brar",
+       "4",
+       38,
+       1
+      ],
+      [
+       "Varun Chakravarthy",
+       "4",
+       57,
+       2
+      ],
+      [
+       "Mohammed Siraj",
+       "4",
+       35,
+       2
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
