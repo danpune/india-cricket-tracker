@@ -1,13 +1,18 @@
 {
  "headlines": [
   {
-   "t": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
-   "u": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
-   "d": "Sun, 27 Dec 2026"
+   "t": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
+   "u": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
+   "d": "Mon, 28 Dec 2026"
   },
   {
-   "t": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
+   "t": "Sooryavanshi pips Shanaka as India survive sixer shower and whitewash Sri Lanka",
    "u": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+   "d": "Mon, 28 Dec 2026"
+  },
+  {
+   "t": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
+   "u": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
    "d": "Sun, 27 Dec 2026"
   },
   {
@@ -44,11 +49,6 @@
    "t": "India look for more of the same in Cuttack, Sri Lanka need much more",
    "u": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
    "d": "Wed, 23 Dec 2026"
-  },
-  {
-   "t": "Root, Robinson go top of Test rankings after Johannesburg triumph",
-   "u": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
-   "d": "Wed, 23 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "qM7QLkklrFc",
+     "t": "Vaibhav defying everything we have learnt about cricket: Ambati Rayudu"
+    },
     {
      "yt": "YbKB5oVt91M",
      "t": "Can we compare Vaibhav Sooryavanshi to Sachin Tendulkar? Cricbuzz Live reacts"
@@ -75,10 +79,6 @@
     {
      "yt": "NCfj1BV3BiY",
      "t": "Rating IPL\u2019s Biggest Buys: Pathirana at \u20b928 Cr, Stokes to KKR & more!"
-    },
-    {
-     "yt": "-TLT4Fi2HXM",
-     "t": "India vs Sri Lanka, 2nd T20I: Preview"
     }
    ]
   },
@@ -86,6 +86,10 @@
    "channel": "Harsha Bhogle",
    "handle": "@bhogle_harsha",
    "videos": [
+    {
+     "yt": "-jKsa6kAxrQ",
+     "t": "Harsha Bhogle picks his Test XI of 2026"
+    },
     {
      "yt": "46_G3-UP0hI",
      "t": "Harsha Bhogle breaks down the economics of PSL poaching IPL foreign players"
@@ -105,13 +109,9 @@
     {
      "yt": "oc3Y0umlSUU",
      "t": "Harsha Bhogle on MI and SRH's IPL 2027 auctions shopping needs"
-    },
-    {
-     "yt": "3iqIoznTUUc",
-     "t": "Harsha Bhogle on what RCB and PK need at the IPL 2027 auctions"
     }
    ]
   }
  ],
- "updated": "2026-12-28T02:55:03Z"
+ "updated": "2026-12-28T21:12:52Z"
 }
