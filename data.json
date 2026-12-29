@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:43:43Z",
+ "updated": "2026-12-29T19:13:12Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11241,25 +11241,253 @@
    "seriesId": "24559",
    "matchNo": "2nd T20I",
    "venue": "Senwes Park, Potchefstroom",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "in",
+   "statusDetail": "Live",
+   "statusDesc": "Live",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "",
+     "score": "179/6",
      "winner": false
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "",
+     "score": "121/8 (17/20 ov, target 180)",
      "winner": false
     }
    ],
-   "result": "Starts at 18:00 local time",
-   "india": ""
+   "result": "IND Women require 59 runs",
+   "india": "",
+   "xi": {
+    "South Africa Women": [
+     "Laura Wolvaardt (c)",
+     "Tazmin Brits",
+     "Sune Luus",
+     "Marizanne Kapp",
+     "Faye Tunnicliffe",
+     "Annerie Dercksen",
+     "Chloe Tryon",
+     "Yasmeen Khan",
+     "Caitlin Wyngaard",
+     "Seshnie Naidu",
+     "Ayabonga Khaka"
+    ],
+    "India Women": [
+     "Smriti Mandhana (c)",
+     "Shafali Verma",
+     "Jemimah Rodrigues",
+     "Harmanpreet Kaur",
+     "Amanjot Kaur",
+     "Deepti Sharma",
+     "Richa Ghosh",
+     "Prema Rawat",
+     "Shree Charani",
+     "Nandani Sharma",
+     "Renuka Singh"
+    ]
+   },
+   "innings": [
+    {
+     "t": "South Africa Women",
+     "total": "179/6 (20.0 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       2,
+       6,
+       "b"
+      ],
+      [
+       "Tazmin Brits",
+       11,
+       13,
+       "b"
+      ],
+      [
+       "Sune Luus",
+       26,
+       14,
+       "b"
+      ],
+      [
+       "Marizanne Kapp",
+       71,
+       39,
+       "c"
+      ],
+      [
+       "Faye Tunnicliffe",
+       19,
+       16,
+       "c"
+      ],
+      [
+       "Annerie Dercksen",
+       20,
+       20,
+       "c"
+      ],
+      [
+       "Chloe Tryon",
+       17,
+       9,
+       "not out"
+      ],
+      [
+       "Yasmeen Khan",
+       7,
+       3,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Caitlin Wyngaard",
+      "Seshnie Naidu",
+      "Ayabonga Khaka"
+     ],
+     "bowl": [
+      [
+       "Amanjot Kaur",
+       "3",
+       24,
+       1
+      ],
+      [
+       "Deepti Sharma",
+       "2",
+       27,
+       0
+      ],
+      [
+       "Prema Rawat",
+       "4",
+       23,
+       2
+      ],
+      [
+       "Shree Charani",
+       "4",
+       44,
+       1
+      ],
+      [
+       "Nandani Sharma",
+       "4",
+       36,
+       2
+      ],
+      [
+       "Renuka Singh",
+       "3",
+       24,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "121/8 (17.0 ov)",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       27,
+       15,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       11,
+       10,
+       "b"
+      ],
+      [
+       "Jemimah Rodrigues",
+       17,
+       16,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       7,
+       11,
+       "c"
+      ],
+      [
+       "Amanjot Kaur",
+       20,
+       18,
+       "not out"
+      ],
+      [
+       "Deepti Sharma",
+       8,
+       11,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       2,
+       5,
+       "c"
+      ],
+      [
+       "Prema Rawat",
+       2,
+       3,
+       "c"
+      ],
+      [
+       "Shree Charani",
+       12,
+       10,
+       "c"
+      ],
+      [
+       "Nandani Sharma",
+       1,
+       3,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Renuka Singh"
+     ],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "4",
+       32,
+       2
+      ],
+      [
+       "Chloe Tryon",
+       "4",
+       16,
+       5
+      ],
+      [
+       "Caitlin Wyngaard",
+       "3",
+       16,
+       0
+      ],
+      [
+       "Seshnie Naidu",
+       "4",
+       34,
+       1
+      ],
+      [
+       "Ayabonga Khaka",
+       "2",
+       15,
+       0
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1548870",
@@ -12585,74 +12813,40 @@
    "name": "Vijay Hazare Trophy",
    "leagueId": "8890",
    "from": "2026-12-14",
-   "to": "2026-12-29",
-   "more": 12,
+   "to": "2027-01-08",
+   "more": 0,
    "matches": [
     {
-     "date": "2026-12-29T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "JSCA Oval Ground, Ranchi",
+     "date": "2027-01-02T03:30Z",
+     "desc": "2nd quarter final",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram",
      "teams": [
       {
-       "name": "Assam",
-       "score": "346 (44.4/50 ov, target 453)"
-      },
-      {
-       "name": "Bengal",
-       "score": "452/7"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "Usha Martin Ground, Ranchi",
-     "teams": [
-      {
-       "name": "Karnataka",
-       "score": "285/9"
-      },
-      {
-       "name": "Odisha",
-       "score": "279 (49.3/50 ov, target 286)"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "JSCA International Stadium Complex, Ranchi",
-     "teams": [
-      {
-       "name": "Tripura",
-       "score": "276/8"
+       "name": "Mumbai",
+       "score": ""
       },
       {
        "name": "Uttar Pradesh",
-       "score": "280/5 (48/50 ov, target 277)"
+       "score": ""
       }
      ]
     },
     {
-     "date": "2026-12-29T03:15Z",
-     "desc": "Elite, Group D",
-     "state": "post",
-     "detail": "Final",
-     "venue": "Taurian World School Ground, Ranchi",
+     "date": "2027-01-02T03:30Z",
+     "desc": "1st quarter final",
+     "state": "pre",
+     "detail": "Scheduled",
+     "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
      "teams": [
       {
-       "name": "Puducherry",
-       "score": "285 (48.4/50 ov, target 306)"
+       "name": "Vidarbha",
+       "score": ""
       },
       {
-       "name": "Keralam",
-       "score": "305/7"
+       "name": "Chhattisgarh",
+       "score": ""
       }
      ]
     }
