@@ -345,7 +345,8 @@
     "1546908",
     "1546909",
     "1546910",
-    "1546911"
+    "1546911",
+    "1546913"
    ],
    "appearances": [
     {
@@ -730,6 +731,27 @@
      "bowl": null,
      "bowl2": null,
      "won": false
+    },
+    {
+     "date": "2026-12-29",
+     "comp": "Vijay Hazare Trophy",
+     "label": "Elite, Group A",
+     "team": "Bihar",
+     "vs": "Railways",
+     "city": "",
+     "bat": [
+      45,
+      37,
+      "c"
+     ],
+     "bat2": null,
+     "bowl": [
+      "3",
+      15,
+      0
+     ],
+     "bowl2": null,
+     "won": null
     }
    ]
   }
