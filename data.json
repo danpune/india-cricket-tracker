@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:13:12Z",
+ "updated": "2026-12-30T00:45:57Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11241,25 +11241,26 @@
    "seriesId": "24559",
    "matchNo": "2nd T20I",
    "venue": "Senwes Park, Potchefstroom",
-   "state": "in",
-   "statusDetail": "Live",
-   "statusDesc": "Live",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
      "score": "179/6",
-     "winner": false
+     "winner": true
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "121/8 (17/20 ov, target 180)",
+     "score": "150/9 (20 ov, target 180)",
      "winner": false
     }
    ],
-   "result": "IND Women require 59 runs",
-   "india": "",
+   "result": "SA Women won by 29 runs",
+   "india": "lost",
+   "seriesNote": "3-match series level 1-1",
    "xi": {
     "South Africa Women": [
      "Laura Wolvaardt (c)",
@@ -11388,7 +11389,7 @@
     },
     {
      "t": "India Women",
-     "total": "121/8 (17.0 ov)",
+     "total": "150/9 (20.0 ov)",
      "bat": [
       [
        "Smriti Mandhana",
@@ -11416,8 +11417,8 @@
       ],
       [
        "Amanjot Kaur",
-       20,
-       18,
+       39,
+       32,
        "not out"
       ],
       [
@@ -11446,14 +11447,18 @@
       ],
       [
        "Nandani Sharma",
-       1,
-       3,
+       10,
+       7,
+       "run out"
+      ],
+      [
+       "Renuka Singh",
+       0,
+       0,
        "not out"
       ]
      ],
-     "dnb": [
-      "Renuka Singh"
-     ],
+     "dnb": [],
      "bowl": [
       [
        "Marizanne Kapp",
@@ -11469,8 +11474,8 @@
       ],
       [
        "Caitlin Wyngaard",
-       "3",
-       16,
+       "4",
+       25,
        0
       ],
       [
@@ -11481,8 +11486,8 @@
       ],
       [
        "Ayabonga Khaka",
-       "2",
-       15,
+       "4",
+       34,
        0
       ]
      ]
@@ -12635,7 +12640,7 @@
       "no": "3",
       "name": "India",
       "team": "India",
-      "rating": "266"
+      "rating": "264"
      },
      {
       "no": "4",
@@ -12647,7 +12652,7 @@
       "no": "5",
       "name": "South Africa",
       "team": "South Africa",
-      "rating": "246"
+      "rating": "247"
      },
      {
       "no": "6",

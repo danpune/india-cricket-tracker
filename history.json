@@ -44005,6 +44005,232 @@
      ]
     }
    ]
+  },
+  {
+   "id": "espn_1548869",
+   "date": "2026-12-29",
+   "gender": "women",
+   "format": "T20I",
+   "series": "India Women tour of South Africa 2026/27",
+   "matchNo": "2nd T20I",
+   "venue": "Senwes Park, Potchefstroom",
+   "city": "",
+   "teams": [
+    {
+     "name": "South Africa Women",
+     "score": "179/6"
+    },
+    {
+     "name": "India Women",
+     "score": "150/9 (20 ov, target 180)"
+    }
+   ],
+   "result": "SA Women won by 29 runs",
+   "india": "lost",
+   "innings": [
+    {
+     "t": "South Africa Women",
+     "total": "179/6 (20.0 ov)",
+     "bat": [
+      [
+       "Laura Wolvaardt",
+       2,
+       6,
+       "b"
+      ],
+      [
+       "Tazmin Brits",
+       11,
+       13,
+       "b"
+      ],
+      [
+       "Sune Luus",
+       26,
+       14,
+       "b"
+      ],
+      [
+       "Marizanne Kapp",
+       71,
+       39,
+       "c"
+      ],
+      [
+       "Faye Tunnicliffe",
+       19,
+       16,
+       "c"
+      ],
+      [
+       "Annerie Dercksen",
+       20,
+       20,
+       "c"
+      ],
+      [
+       "Chloe Tryon",
+       17,
+       9,
+       "not out"
+      ],
+      [
+       "Yasmeen Khan",
+       7,
+       3,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Caitlin Wyngaard",
+      "Seshnie Naidu",
+      "Ayabonga Khaka"
+     ],
+     "bowl": [
+      [
+       "Amanjot Kaur",
+       "3",
+       24,
+       1
+      ],
+      [
+       "Deepti Sharma",
+       "2",
+       27,
+       0
+      ],
+      [
+       "Prema Rawat",
+       "4",
+       23,
+       2
+      ],
+      [
+       "Shree Charani",
+       "4",
+       44,
+       1
+      ],
+      [
+       "Nandani Sharma",
+       "4",
+       36,
+       2
+      ],
+      [
+       "Renuka Singh",
+       "3",
+       24,
+       0
+      ]
+     ]
+    },
+    {
+     "t": "India Women",
+     "total": "150/9 (20.0 ov)",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       27,
+       15,
+       "c"
+      ],
+      [
+       "Shafali Verma",
+       11,
+       10,
+       "b"
+      ],
+      [
+       "Jemimah Rodrigues",
+       17,
+       16,
+       "c"
+      ],
+      [
+       "Harmanpreet Kaur",
+       7,
+       11,
+       "c"
+      ],
+      [
+       "Amanjot Kaur",
+       39,
+       32,
+       "not out"
+      ],
+      [
+       "Deepti Sharma",
+       8,
+       11,
+       "c"
+      ],
+      [
+       "Richa Ghosh",
+       2,
+       5,
+       "c"
+      ],
+      [
+       "Prema Rawat",
+       2,
+       3,
+       "c"
+      ],
+      [
+       "Shree Charani",
+       12,
+       10,
+       "c"
+      ],
+      [
+       "Nandani Sharma",
+       10,
+       7,
+       "run out"
+      ],
+      [
+       "Renuka Singh",
+       0,
+       0,
+       "not out"
+      ]
+     ],
+     "dnb": [],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "4",
+       32,
+       2
+      ],
+      [
+       "Chloe Tryon",
+       "4",
+       16,
+       5
+      ],
+      [
+       "Caitlin Wyngaard",
+       "4",
+       25,
+       0
+      ],
+      [
+       "Seshnie Naidu",
+       "4",
+       34,
+       1
+      ],
+      [
+       "Ayabonga Khaka",
+       "4",
+       34,
+       0
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
