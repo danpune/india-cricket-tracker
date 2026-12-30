@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:24:11Z",
+ "updated": "2026-12-30T21:32:28Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11475,25 +11475,246 @@
    "seriesId": "24559",
    "matchNo": "3rd T20I",
    "venue": "Senwes Park, Potchefstroom",
-   "state": "pre",
-   "statusDetail": "Scheduled",
-   "statusDesc": "Scheduled",
+   "state": "post",
+   "statusDetail": "Final",
+   "statusDesc": "Result",
    "teams": [
     {
      "name": "South Africa Women",
      "abbr": "SA-W",
-     "score": "",
-     "winner": false
+     "score": "136/3 (17.2/20 ov, target 135)",
+     "winner": true
     },
     {
      "name": "India Women",
      "abbr": "IND-W",
-     "score": "",
+     "score": "134/7",
      "winner": false
     }
    ],
-   "result": "Starts at 18:00 local time",
-   "india": ""
+   "result": "SA Women won by 7 wkts (16b rem)",
+   "india": "lost",
+   "seriesNote": "South Africa Women won the 3-match series 2-1",
+   "xi": {
+    "South Africa Women": [
+     "Sune Luus",
+     "Tazmin Brits",
+     "Laura Wolvaardt (c)",
+     "Marizanne Kapp",
+     "Anneke Bosch",
+     "Annerie Dercksen",
+     "Chloe Tryon",
+     "Yasmeen Khan",
+     "Caitlin Wyngaard",
+     "Seshnie Naidu",
+     "Tumi Sekhukhune"
+    ],
+    "India Women": [
+     "Smriti Mandhana (c)",
+     "Shafali Verma",
+     "Jemimah Rodrigues",
+     "Harmanpreet Kaur",
+     "Amanjot Kaur",
+     "Deepti Sharma",
+     "Richa Ghosh",
+     "Prema Rawat",
+     "Shree Charani",
+     "Nandani Sharma",
+     "Renuka Singh"
+    ]
+   },
+   "innings": [
+    {
+     "t": "India Women",
+     "total": "134/7 (20.0 ov)",
+     "bat": [
+      [
+       "Smriti Mandhana",
+       37,
+       28,
+       "lbw"
+      ],
+      [
+       "Shafali Verma",
+       11,
+       14,
+       "c"
+      ],
+      [
+       "Jemimah Rodrigues",
+       6,
+       10,
+       "st"
+      ],
+      [
+       "Harmanpreet Kaur",
+       1,
+       2,
+       "c"
+      ],
+      [
+       "Amanjot Kaur",
+       23,
+       25,
+       "b"
+      ],
+      [
+       "Deepti Sharma",
+       29,
+       27,
+       "b"
+      ],
+      [
+       "Richa Ghosh",
+       12,
+       6,
+       "c"
+      ],
+      [
+       "Prema Rawat",
+       7,
+       7,
+       "not out"
+      ],
+      [
+       "Shree Charani",
+       0,
+       1,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Nandani Sharma",
+      "Renuka Singh"
+     ],
+     "bowl": [
+      [
+       "Marizanne Kapp",
+       "4",
+       25,
+       1
+      ],
+      [
+       "Annerie Dercksen",
+       "2",
+       14,
+       0
+      ],
+      [
+       "Chloe Tryon",
+       "3",
+       20,
+       1
+      ],
+      [
+       "Caitlin Wyngaard",
+       "4",
+       33,
+       1
+      ],
+      [
+       "Seshnie Naidu",
+       "3",
+       20,
+       0
+      ],
+      [
+       "Tumi Sekhukhune",
+       "4",
+       20,
+       4
+      ]
+     ]
+    },
+    {
+     "t": "South Africa Women",
+     "total": "136/3 (17.2 ov)",
+     "bat": [
+      [
+       "Sune Luus",
+       66,
+       51,
+       "not out"
+      ],
+      [
+       "Tazmin Brits",
+       6,
+       7,
+       "c"
+      ],
+      [
+       "Laura Wolvaardt",
+       54,
+       37,
+       "c"
+      ],
+      [
+       "Marizanne Kapp",
+       0,
+       1,
+       "c"
+      ],
+      [
+       "Anneke Bosch",
+       8,
+       8,
+       "not out"
+      ]
+     ],
+     "dnb": [
+      "Annerie Dercksen",
+      "Chloe Tryon",
+      "Yasmeen Khan",
+      "Caitlin Wyngaard",
+      "Seshnie Naidu",
+      "Tumi Sekhukhune"
+     ],
+     "bowl": [
+      [
+       "Shafali Verma",
+       "2",
+       15,
+       0
+      ],
+      [
+       "Amanjot Kaur",
+       "2",
+       16,
+       0
+      ],
+      [
+       "Deepti Sharma",
+       "4",
+       28,
+       2
+      ],
+      [
+       "Prema Rawat",
+       "2",
+       18,
+       0
+      ],
+      [
+       "Shree Charani",
+       "2",
+       18,
+       0
+      ],
+      [
+       "Nandani Sharma",
+       "1.2",
+       12,
+       0
+      ],
+      [
+       "Renuka Singh",
+       "4",
+       27,
+       1
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "espn_1529241",
@@ -12611,7 +12832,7 @@
       "no": "3",
       "name": "India",
       "team": "India",
-      "rating": "264"
+      "rating": "263"
      },
      {
       "no": "4",
@@ -12623,7 +12844,7 @@
       "no": "5",
       "name": "South Africa",
       "team": "South Africa",
-      "rating": "247"
+      "rating": "249"
      },
      {
       "no": "6",
