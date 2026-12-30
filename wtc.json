@@ -4,7 +4,7 @@
  "finalNote": "Top 2 play the final in 2027",
  "points": "12 for a win \u00b7 6 for a tie \u00b7 4 for a draw \u00b7 deductions for slow over rates",
  "url": "https://www.icc-cricket.com/tournaments/world-test-championship/standings",
- "verified": "2026-12-29",
+ "verified": "2026-12-30",
  "teams": 9,
  "india": {
   "rank": 4,
@@ -16,12 +16,12 @@
   {
    "abbr": "SA",
    "name": "South Africa",
-   "pct": 70.0
+   "pct": 72.73
   },
   {
    "abbr": "NZ",
    "name": "New Zealand",
-   "pct": 63.33
+   "pct": 60.61
   }
  ],
  "table": [
@@ -29,37 +29,37 @@
    "rank": 1,
    "abbr": "SA",
    "name": "South Africa",
-   "played": 10,
-   "won": 7,
+   "played": 11,
+   "won": 8,
    "lost": 3,
    "drawn": 0,
    "deducted": 0,
-   "points": 84,
-   "pct": 70.0
+   "points": 96,
+   "pct": 72.73
   },
   {
    "rank": 2,
    "abbr": "NZ",
    "name": "New Zealand",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "lost": 1,
-   "drawn": 4,
+   "drawn": 5,
    "deducted": 0,
-   "points": 76,
-   "pct": 63.33
+   "points": 80,
+   "pct": 60.61
   },
   {
    "rank": 3,
    "abbr": "AUS",
    "name": "Australia",
-   "played": 15,
+   "played": 16,
    "won": 9,
    "lost": 5,
-   "drawn": 1,
+   "drawn": 2,
    "deducted": 0,
-   "points": 112,
-   "pct": 62.22
+   "points": 116,
+   "pct": 60.42
   },
   {
    "rank": 4,
@@ -77,13 +77,13 @@
    "rank": 5,
    "abbr": "ENG",
    "name": "England",
-   "played": 17,
+   "played": 18,
    "won": 8,
-   "lost": 8,
+   "lost": 9,
    "drawn": 1,
    "deducted": 14,
    "points": 86,
-   "pct": 42.16
+   "pct": 39.81
   },
   {
    "rank": 6,
