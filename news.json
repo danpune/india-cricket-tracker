@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "Umpire SK Bansal dies aged 86",
+   "u": "https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS",
+   "d": "Wed, 30 Dec 2026"
+  },
+  {
    "t": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
    "u": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
    "d": "Mon, 28 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "Sri Lanka bowl, make three changes against unchanged India",
    "u": "https://www.cricinfo.com/ci/content/story/1568233.html?ex_cid=OTC-RSS",
    "d": "Thu, 24 Dec 2026"
-  },
-  {
-   "t": "India look for more of the same in Cuttack, Sri Lanka need much more",
-   "u": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
-   "d": "Wed, 23 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "DA6uwlt791Q",
+     "t": "2026 Review: The GOOD & The BAD of Indian cricket"
+    },
     {
      "yt": "eKrtC5Osbwo",
      "t": "India\u2019s T20I bowling sans Bumrah still questionable: Harsha Bhogle"
@@ -75,10 +79,6 @@
     {
      "yt": "vKRIoOsF6H8",
      "t": "India vs Sri Lanka, 3rd T20I: Preview"
-    },
-    {
-     "yt": "MBsCwVvDnZ0",
-     "t": "True or False: Kohli to get 100 tons? Rohit to open in the World Cup?"
     }
    ]
   },
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T00:47:15Z"
+ "updated": "2026-12-30T07:23:14Z"
 }

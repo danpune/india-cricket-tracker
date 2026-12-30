@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:45:57Z",
+ "updated": "2026-12-30T07:22:22Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11260,35 +11260,6 @@
    ],
    "result": "SA Women won by 29 runs",
    "india": "lost",
-   "seriesNote": "3-match series level 1-1",
-   "xi": {
-    "South Africa Women": [
-     "Laura Wolvaardt (c)",
-     "Tazmin Brits",
-     "Sune Luus",
-     "Marizanne Kapp",
-     "Faye Tunnicliffe",
-     "Annerie Dercksen",
-     "Chloe Tryon",
-     "Yasmeen Khan",
-     "Caitlin Wyngaard",
-     "Seshnie Naidu",
-     "Ayabonga Khaka"
-    ],
-    "India Women": [
-     "Smriti Mandhana (c)",
-     "Shafali Verma",
-     "Jemimah Rodrigues",
-     "Harmanpreet Kaur",
-     "Amanjot Kaur",
-     "Deepti Sharma",
-     "Richa Ghosh",
-     "Prema Rawat",
-     "Shree Charani",
-     "Nandani Sharma",
-     "Renuka Singh"
-    ]
-   },
    "innings": [
     {
      "t": "South Africa Women",
