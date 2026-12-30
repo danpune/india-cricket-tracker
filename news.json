@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
+   "u": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
+   "d": "Wed, 30 Dec 2026"
+  },
+  {
    "t": "Umpire SK Bansal dies aged 86",
    "u": "https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS",
    "d": "Wed, 30 Dec 2026"
@@ -44,11 +49,6 @@
    "t": "Kishan's 82 leads India to yet another series win",
    "u": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
    "d": "Fri, 25 Dec 2026"
-  },
-  {
-   "t": "Sri Lanka bowl, make three changes against unchanged India",
-   "u": "https://www.cricinfo.com/ci/content/story/1568233.html?ex_cid=OTC-RSS",
-   "d": "Thu, 24 Dec 2026"
   }
  ],
  "talk": [
@@ -56,6 +56,10 @@
    "channel": "Cricbuzz",
    "handle": "@cricbuzz",
    "videos": [
+    {
+     "yt": "6dNokXB-QAo",
+     "t": "Best of 2026: Top Indian cricketer? Top cricket moment?"
+    },
     {
      "yt": "DA6uwlt791Q",
      "t": "2026 Review: The GOOD & The BAD of Indian cricket"
@@ -75,10 +79,6 @@
     {
      "yt": "YbKB5oVt91M",
      "t": "Can we compare Vaibhav Sooryavanshi to Sachin Tendulkar? Cricbuzz Live reacts"
-    },
-    {
-     "yt": "vKRIoOsF6H8",
-     "t": "India vs Sri Lanka, 3rd T20I: Preview"
     }
    ]
   },
@@ -86,6 +86,10 @@
    "channel": "Harsha Bhogle",
    "handle": "@bhogle_harsha",
    "videos": [
+    {
+     "yt": "GezWkbU5dZg",
+     "t": "Harsha Bhogle looks back at 2026"
+    },
     {
      "yt": "pJi4fthCZGI",
      "t": "Harsha Bhogle picks his ODI XI of 2026"
@@ -105,13 +109,9 @@
     {
      "yt": "LlU-FyMVrXM",
      "t": "Harsha Bhogle on KKR & GT's IPL 2027 auction requirement"
-    },
-    {
-     "yt": "TsCRcwa8NLs",
-     "t": "Harsha Bhogle on CSK and LSG's IPL 2027 auction plans"
     }
    ]
   }
  ],
- "updated": "2026-12-30T07:23:14Z"
+ "updated": "2026-12-30T15:25:42Z"
 }

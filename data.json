@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:22:22Z",
+ "updated": "2026-12-30T15:24:11Z",
  "matches": [
   {
    "id": "espn_1527257",
@@ -11904,31 +11904,31 @@
       "no": "1",
       "name": "Joe Root",
       "team": "England",
-      "rating": "875"
+      "rating": "871"
      },
      {
       "no": "2",
-      "name": "Harry Brook",
-      "team": "England",
-      "rating": "816"
+      "name": "Temba Bavuma",
+      "team": "South Africa",
+      "rating": "839"
      },
      {
       "no": "3",
       "name": "Travis Head",
       "team": "Australia",
-      "rating": "803"
+      "rating": "804"
      },
      {
       "no": "4",
-      "name": "Temba Bavuma",
-      "team": "South Africa",
-      "rating": "802"
+      "name": "Harry Brook",
+      "team": "England",
+      "rating": "791"
      },
      {
       "no": "5",
       "name": "Steve Smith",
       "team": "Australia",
-      "rating": "774"
+      "rating": "785"
      },
      {
       "no": "6",
@@ -11938,27 +11938,27 @@
      },
      {
       "no": "7",
-      "name": "Glenn Phillips",
-      "team": "New Zealand",
-      "rating": "721"
-     },
-     {
-      "no": "8",
       "name": "Shubman Gill",
       "team": "India",
       "rating": "716"
      },
      {
-      "no": "9",
-      "name": "Devon Conway",
-      "team": "New Zealand",
-      "rating": "714"
-     },
-     {
-      "no": "10",
+      "no": "8",
       "name": "Rahmat Shah",
       "team": "Afghanistan",
       "rating": "712"
+     },
+     {
+      "no": "9",
+      "name": "Devon Conway",
+      "team": "New Zealand",
+      "rating": "708"
+     },
+     {
+      "no": "10",
+      "name": "Rachin Ravindra",
+      "team": "New Zealand",
+      "rating": "707"
      }
     ],
     "bowl": [
@@ -11966,13 +11966,13 @@
       "no": "1",
       "name": "Ollie Robinson",
       "team": "England",
-      "rating": "877"
+      "rating": "866"
      },
      {
       "no": "2",
       "name": "Mitchell Starc",
       "team": "Australia",
-      "rating": "869"
+      "rating": "860"
      },
      {
       "no": "3",
@@ -11982,19 +11982,19 @@
      },
      {
       "no": "4",
-      "name": "Scott Boland",
-      "team": "Australia",
-      "rating": "842"
+      "name": "Kagiso Rabada",
+      "team": "South Africa",
+      "rating": "839"
      },
      {
       "no": "5",
-      "name": "Marco Jansen",
-      "team": "South Africa",
-      "rating": "837"
+      "name": "Scott Boland",
+      "team": "Australia",
+      "rating": "817"
      },
      {
       "no": "6",
-      "name": "Kagiso Rabada",
+      "name": "Marco Jansen",
       "team": "South Africa",
       "rating": "815"
      },
@@ -12002,25 +12002,25 @@
       "no": "7",
       "name": "Simon Harmer",
       "team": "South Africa",
-      "rating": "814"
+      "rating": "806"
      },
      {
       "no": "8",
       "name": "Matt Henry",
       "team": "New Zealand",
-      "rating": "805"
+      "rating": "799"
      },
      {
       "no": "9",
       "name": "Josh Hazlewood",
       "team": "Australia",
-      "rating": "769"
+      "rating": "762"
      },
      {
       "no": "10",
-      "name": "Pat Cummins",
-      "team": "Australia",
-      "rating": "765"
+      "name": "Noman Ali",
+      "team": "Pakistan",
+      "rating": "761"
      }
     ]
    },
@@ -12276,25 +12276,25 @@
       "rating": "220"
      }
     ],
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "bat": [
      {
       "no": "1",
-      "name": "Abhishek Sharma",
-      "team": "India",
-      "rating": "893"
-     },
-     {
-      "no": "2",
       "name": "Sahibzada Farhan",
       "team": "Pakistan",
+      "rating": "883"
+     },
+     {
+      "no": "=",
+      "name": "Abhishek Sharma",
+      "team": "India",
       "rating": "883"
      },
      {
       "no": "3",
       "name": "Ishan Kishan",
       "team": "India",
-      "rating": "869"
+      "rating": "882"
      },
      {
       "no": "4",
@@ -12330,7 +12330,7 @@
       "no": "9",
       "name": "Shreyas Iyer",
       "team": "India",
-      "rating": "749"
+      "rating": "748"
      },
      {
       "no": "10",
@@ -12390,15 +12390,15 @@
      },
      {
       "no": "9",
-      "name": "Axar Patel",
-      "team": "India",
-      "rating": "652"
-     },
-     {
-      "no": "10",
       "name": "Nathan Ellis",
       "team": "Australia",
       "rating": "642"
+     },
+     {
+      "no": "10",
+      "name": "Axar Patel",
+      "team": "India",
+      "rating": "637"
      }
     ]
    }
