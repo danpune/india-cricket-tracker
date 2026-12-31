@@ -1,6 +1,11 @@
 {
  "headlines": [
   {
+   "t": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+   "u": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+   "d": "Thu, 31 Dec 2026"
+  },
+  {
    "t": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
    "u": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
    "d": "Wed, 30 Dec 2026"
@@ -43,11 +48,6 @@
   {
    "t": "South Africa bank on T20I pedigree to challenge strong India",
    "u": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
-   "d": "Fri, 25 Dec 2026"
-  },
-  {
-   "t": "Kishan's 82 leads India to yet another series win",
-   "u": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
    "d": "Fri, 25 Dec 2026"
   }
  ],
@@ -113,5 +113,5 @@
    ]
   }
  ],
- "updated": "2026-12-31T08:56:53Z"
+ "updated": "2026-12-31T16:58:04Z"
 }
